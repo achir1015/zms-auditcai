@@ -103,7 +103,10 @@ SIZE_MB=$(( $(du -sm "$STAGE" | cut -f1) + 80 ))
 DMG="dist-mac/$APPID-$VER-mac.dmg"
 rm -f "$DMG"
 for i in 1 2 3; do
-  hdiutil create -volname "$NAME $VER" -srcfolder "$STAGE" -ov -format UDZO -size ${SIZE_MB}m "$DMG" && break
+  # 大檔（影片 500 MB）直接 UDZO 常出現「資源忙碌中」：先建可寫入映像再轉壓縮
+  rm -f build-mac/rw.dmg
+  hdiutil create -volname "$NAME $VER" -srcfolder "$STAGE" -ov -format UDRW -size ${SIZE_MB}m build-mac/rw.dmg &&
+    hdiutil convert build-mac/rw.dmg -format UDZO -ov -o "$DMG" && rm -f build-mac/rw.dmg && break
   echo "hdiutil 重試 $i"; sleep 5
 done
 if [ -n "$IDENT" ]; then codesign --force --timestamp -s "$IDENT" "$DMG"; fi
