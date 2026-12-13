@@ -1,4 +1,16 @@
 # 資料助秘照顧服務員稽核動漫CAI
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/fb48cf97-1951-4d14-84fb-682494a1f4fc" />
+
+<img width="2720" height="1530" alt="image" src="https://github.com/user-attachments/assets/516e3d84-3b9f-47b1-b5b4-21288d1137fc" />
+說明
+
+
+https://github.com/user-attachments/assets/67b2de3f-0848-49fc-9a0f-d8307e460d5a
+
+
+https://github.com/user-attachments/assets/00104149-c667-47cf-a6f9-fca6e365dc18
+
+
 
 把「照顧服務員技術稽核」17 個單元的稽核表，改寫成醫院裡的小故事，配上寫實影片、教學圖、真人語音與測驗，讓照服員一邊看故事一邊學會每個稽核重點。
 
