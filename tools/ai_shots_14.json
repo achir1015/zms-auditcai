@@ -1,0 +1,116 @@
+{
+ "unit": "14",
+ "scenes": {
+  "s1": {
+   "wide": "In the dim night ward, the elderly man lies in the hospital bed under the blanket looking confused and restless, one hand gripping the bed rail; the male caregiver stands on one side of the bed and the young male nurse stands on the other side, both calm and concerned.",
+   "wide_motion": "the old man shifts restlessly and reaches toward the bed rail, the young male nurse speaks gently and points toward the patient, the caregiver watches attentively, slow camera push-in, lamp light glows",
+   "pose": {
+    "patient_m": "lying in bed propped on a pillow, confused and restless, pleading, one hand on the bed rail",
+    "nurse_m": "standing at the bedside at night, calm and professional, explaining gently"
+   },
+   "inserts": {
+    "2": {
+     "ref": {
+      "file": "保護性約束.mp4",
+      "start": 81.3,
+      "end": 86,
+      "crop": [
+       0.2,
+       0.04,
+       0.76,
+       0.76
+      ]
+     }
+    }
+   }
+  },
+  "s2": {
+   "wide": "At the nursing station counter, the male caregiver looks eager and a little hasty while the young male nurse calmly shakes his head and points to a record sheet on the counter.",
+   "wide_motion": "the caregiver gestures impatiently, the nurse raises a hand to slow him down and taps the record sheet, the caregiver then nods thoughtfully, gentle camera pan",
+   "pose": {
+    "cg_m": "standing at the counter, eager but then listening and nodding, taking mental notes, alone in frame, no other person visible",
+    "nurse_m": "standing at the counter, firm but kind, tapping the record sheet"
+   },
+   "retakes": {
+    "cg_m": 1
+   }
+  },
+  "s3": {
+   "wide": "In a bright hospital corridor, the young man stands hesitating with a worried look while the young male nurse faces him respectfully holding a consent form on a clipboard.",
+   "wide_motion": "the nurse explains gently with open hand gestures, the young man listens, takes the pen and signs the form on the clipboard, soft camera push-in",
+   "pose": {
+    "family_m": "standing in the corridor, hesitant and worried, then resolved",
+    "nurse_m": "holding a clipboard with a form, empathetic and gentle, explaining"
+   }
+  },
+  "s4": {
+   "wide": "At the nursing station, the young male nurse, the female caregiver and the male caregiver stand together near the counter with a wall clock and a record sheet; the male caregiver asks a question while the others answer.",
+   "wide_motion": "the nurse points at the wall clock, the female caregiver holds up one finger then raises more fingers, the male caregiver repeats and nods, gentle camera arc",
+   "pose": {
+    "cg_m": "standing at the counter, asking a question then confidently repeating the key points",
+    "nurse_m": "standing near a wall clock, explaining clearly, pointing at the clock",
+    "cg_f": "standing at the counter, supplementing with a helpful nod and raised finger"
+   },
+   "inserts": {
+    "1": {
+     "svg": "u14_emergency"
+    }
+   }
+  },
+  "s5": {
+   "wide": "At the hand-washing sink, the male caregiver washes his hands with soap under running water while the young male nurse stands beside him watching approvingly.",
+   "wide_motion": "the caregiver rubs soap over his palms and fingers under the faucet, the nurse nods with a smile, then the caregiver dries his hands, gentle camera push-in",
+   "pose": {
+    "cg_m": "washing his hands at the sink, focused and diligent",
+    "nurse_m": "standing beside the sink, approving, smiling slightly"
+   }
+  },
+  "s6": {
+   "wide": "In the night ward, the elderly man lies calmly in bed under the blanket; the young male nurse and the male caregiver stand at the bedside inspecting the surroundings of the bed and a folded soft padded restraint in the caregiver's hands.",
+   "wide_motion": "the nurse points around the bed area, the caregiver turns the soft padded restraint over in his hands checking it carefully and nods, slow camera push-in",
+   "pose": {
+    "nurse_m": "at the bedside at night, serious but patient, pointing at the bed frame",
+    "cg_m": "at the bedside holding a soft padded wrist strap, realizing his mistake then correcting it"
+   },
+   "inserts": {}
+  },
+  "s7": {
+   "wide": "In the night ward, the male caregiver sits close beside the bed looking gently at the elderly man, who lies resting calmly with a soft padded wrist restraint loosely on his wrist; a wall clock and a clipboard are nearby.",
+   "wide_motion": "the caregiver watches the old man attentively, speaks softly to him as he relaxes, then writes on the clipboard, slow camera push-in, warm lamp light",
+   "pose": {
+    "cg_m": "beside the bed at night, speaking warmly and reassuringly, holding a clipboard",
+    "patient_m": "lying in bed propped on a pillow, calm and settled"
+   },
+   "inserts": {
+    "0": {
+     "svg": "u14_observe"
+    }
+   }
+  },
+  "s8": {
+   "wide": "In the night ward, the male caregiver gently holds the elderly man's hand to check his fingers while the young male nurse listens attentively beside him; a soft padded wrist restraint rests on the bed frame and a stethoscope hangs on the nurse's neck.",
+   "wide_motion": "the caregiver lifts and examines the old man's fingertips with concern, then turns to the nurse who nods and starts loosening the soft strap, gentle camera push-in",
+   "pose": {
+    "cg_m": "at the bedside holding the old man's hand, concerned and alert",
+    "nurse_m": "at the bedside with a stethoscope around the neck, calm and appreciative, nodding"
+   }
+  },
+  "s9": {
+   "wide": "In the daytime ward, the male caregiver sits at the bedside feeding the elderly man sips of water from a cup with a spoon, while the female caregiver stands at the foot of the bed beside a folding privacy screen, smiling.",
+   "wide_motion": "the caregiver brings a spoon of water slowly to the old man's lips, the old man drinks gratefully, the female caregiver nods, soft daylight, gentle camera push-in",
+   "pose": {
+    "patient_m": "lying in bed propped up on pillows, thirsty and gentle, asking politely",
+    "cg_m": "seated by the bed holding a cup and spoon, kind and patient",
+    "cg_f": "standing by a privacy screen, warm and instructive"
+   }
+  },
+  "s10": {
+   "wide": "At the nursing station, the young male nurse and the male caregiver stand facing each other beside the counter with a record sheet between them, reviewing key points.",
+   "wide_motion": "the nurse counts points on his fingers while the caregiver nods and writes notes, gentle camera arc",
+   "pose": {
+    "nurse_m": "at the counter, summarizing key points clearly, counting on fingers",
+    "cg_m": "at the counter, attentive, nodding and confident"
+   }
+  }
+ }
+}

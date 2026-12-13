@@ -1,0 +1,333 @@
+{
+ "unit": "15",
+ "scenes": {
+  "s1": {
+   "wide": "In a bright daytime ward, the young male nurse stands next to an empty hospital bed with a folded towel on it and quizzes the male caregiver, who stands opposite him answering thoughtfully.",
+   "wide_motion": "the nurse asks a question with an open hand, the caregiver answers confidently, the nurse nods approvingly, gentle camera push-in with soft window light",
+   "pose": {
+    "nurse_m": "standing by the bed, friendly teacher, asking a question",
+    "cg_m": "standing by the bed, answering thoughtfully then relieved by the praise"
+   }
+  },
+  "s2": {
+   "wide": "In a clean utility room, the male caregiver loads a trolley with a water pitcher, a bedpan, a pack of cotton swabs, tissue and a waterproof pad while the female caregiver stands beside him checking the items. Each person appears only ONCE; only one female caregiver.",
+   "wide_motion": "the caregiver places items on the trolley one by one, the female caregiver nods and points to a missing item, he fetches a pack of dry swabs, gentle camera pan",
+   "pose": {
+    "cg_f": "standing by the trolley, supervising, asking kindly",
+    "cg_m": "placing supplies on a trolley, careful and proud"
+   },
+   "inserts": {
+    "0": {
+     "ref": {
+      "file": "女性會陰沖洗及尿管清潔法.mp4",
+      "start": 99,
+      "end": 107,
+      "crop": [
+       0.05,
+       0.02,
+       0.78,
+       0.78
+      ]
+     }
+    },
+    "1": {
+     "ref": {
+      "file": "女性會陰沖洗及尿管清潔法.mp4",
+      "start": 141,
+      "end": 156,
+      "crop": [
+       0.1,
+       0,
+       0.78,
+       0.78
+      ]
+     }
+    },
+    "2": {
+     "ref": {
+      "file": "女性會陰沖洗及尿管清潔法.mp4",
+      "start": 190,
+      "end": 197,
+      "crop": [
+       0.1,
+       0,
+       0.78,
+       0.78
+      ]
+     }
+    },
+    "3": {
+     "ref": {
+      "file": "女性會陰沖洗及尿管清潔法.mp4",
+      "start": 87,
+      "end": 97,
+      "crop": [
+       0.1,
+       0,
+       0.78,
+       0.78
+      ]
+     }
+    }
+   },
+   "retake": 1
+  },
+  "s3": {
+   "wide": "At the hand-washing sink, the male caregiver stops with a trolley and then turns to wash his hands with soap, while the female caregiver points at the sink and holds a patient identity wristband card.",
+   "wide_motion": "the female caregiver raises a hand to stop him, he apologizes, then lathers his hands with soap under running water, gentle camera push-in",
+   "pose": {
+    "cg_f": "pointing at the sink, firm but kind",
+    "cg_m": "embarrassed, apologizing and rushing to wash his hands"
+   },
+   "inserts": {
+    "2": {
+     "ref": {
+      "file": "女性會陰沖洗及尿管清潔法.mp4",
+      "start": 38,
+      "end": 52,
+      "crop": [
+       0.15,
+       0,
+       0.78,
+       0.78
+      ]
+     }
+    },
+    "1": {
+     "ref": {
+      "file": "女性會陰沖洗及尿管清潔法.mp4",
+      "start": 15,
+      "end": 27,
+      "crop": [
+       0.1,
+       0,
+       0.78,
+       0.78
+      ]
+     }
+    }
+   }
+  },
+  "s4": {
+   "wide": "In the daytime ward, the elderly woman lies in the hospital bed fully covered up to her shoulders with a blanket, while the male caregiver stands at the bedside checking her wristband and starting to draw the privacy curtain around the bed.",
+   "wide_motion": "the caregiver gently reads the wristband then pulls the privacy curtain closed around the bed, the old woman smiles and relaxes, slow camera push-in",
+   "pose": {
+    "cg_m": "bending politely by the bed, reading a patient wristband, respectful",
+    "patient_f": "lying in bed propped on a pillow, blanket up to her shoulders, curious then relieved and smiling"
+   },
+   "inserts": {
+    "2": {
+     "ref": {
+      "file": "女性會陰沖洗及尿管清潔法.mp4",
+      "start": 203.8,
+      "end": 207.8,
+      "crop": [
+       0,
+       0.05,
+       0.66,
+       0.66
+      ]
+     }
+    }
+   }
+  },
+  "s5": {
+   "wide": "Inside a closed privacy curtain, the elderly woman lies in bed with her whole body covered by a bath blanket; the male caregiver stands at the bedside wearing gloves holding a water pitcher while the female caregiver stands on the other side guiding him and a bedpan sits on a trolley.",
+   "wide_motion": "the female caregiver gently corrects him with a hand gesture, the male caregiver nods and carefully tucks the bath blanket around the patient, the curtain gently sways, slow camera push-in",
+   "pose": {
+    "cg_m": "at the bedside wearing gloves, attentive and thoughtful, listening",
+    "patient_f": "lying in bed propped on a pillow, covered by a blanket, calm and trusting",
+    "cg_f": "standing by the bed, guiding and explaining, pointing"
+   },
+   "inserts": {
+    "2": {
+     "svg": "u15_bedpan"
+    },
+    "3": {
+     "svg": "u15_rinse"
+    }
+   }
+  },
+  "s6": {
+   "wide": "Inside a closed privacy curtain, the elderly woman lies in bed completely covered by a bath blanket; the male caregiver stands wearing gloves holding a sterile cotton swab and a water pitcher while the female caregiver guides him from the other side, a basin and a tray of swabs on the trolley.",
+   "wide_motion": "the male caregiver lifts a cotton swab from the tray and nods, the female caregiver points to the tray in order, the old woman smiles gently, slow camera push-in, soft light",
+   "pose": {
+    "cg_f": "standing by the bed, instructing step by step, holding up one finger",
+    "cg_m": "wearing gloves holding a cotton swab, focused and careful",
+    "patient_f": "lying in bed propped on a pillow, blanket covering her, gentle and appreciative smile"
+   },
+   "inserts": {
+    "0": {
+     "svg": "u15_swabs"
+    },
+    "1": {
+     "ref": {
+      "file": "女性會陰沖洗及尿管清潔法.mp4",
+      "start": 378,
+      "end": 387,
+      "crop": [
+       0.1,
+       0,
+       0.78,
+       0.78
+      ]
+     }
+    }
+   }
+  },
+  "s7": {
+   "wide": "Inside a closed privacy curtain, the elderly woman lies in bed covered by a bath blanket; the male caregiver wearing gloves holds a cotton swab over a waste container and the female caregiver stands opposite him giving instructions with a towel in her hand.",
+   "wide_motion": "the male caregiver drops a used cotton swab into the waste container and takes a fresh dry swab, the female caregiver nods approvingly, gentle camera push-in",
+   "pose": {
+    "cg_m": "wearing gloves holding a dry cotton swab, concentrating and explaining",
+    "patient_f": "lying in bed under a blanket, relaxed and comfortable",
+    "cg_f": "holding a folded towel, supervising and approving, thumbs-up nod"
+   },
+   "inserts": {
+    "1": {
+     "ref": {
+      "file": "女性會陰沖洗及尿管清潔法.mp4",
+      "start": 384,
+      "end": 389.5,
+      "crop": [
+       0.1,
+       0,
+       0.78,
+       0.78
+      ]
+     }
+    }
+   }
+  },
+  "s8": {
+   "wide": "At the nursing station, the young male nurse holds a pair of gloves and a cotton swab while explaining to the male caregiver who stands opposite taking notes on a small notepad.",
+   "wide_motion": "the nurse lays the gloves and swab on the counter in order and explains, the caregiver writes notes and nods, gentle camera pan",
+   "pose": {
+    "cg_m": "at the counter holding a notepad, curious and attentive",
+    "nurse_m": "at the counter holding gloves and a cotton swab, explaining calmly"
+   }
+  },
+  "s9": {
+   "wide": "Inside a closed privacy curtain, the elderly woman lies in bed with a blanket pulled up to her shoulders; the male caregiver stands beside the bed wearing gloves, holding tissue paper, and gently adjusts the blanket over her.",
+   "wide_motion": "the caregiver smooths and tucks the blanket carefully around the patient and asks if she is warm, the old woman smiles and nods, slow camera push-in",
+   "pose": {
+    "cg_m": "at the bedside, polite and caring, adjusting the blanket",
+    "patient_f": "lying in bed propped on a pillow, blanket up to her shoulders, cooperative and smiling"
+   },
+   "inserts": {
+    "3": {
+     "ref": {
+      "file": "女性會陰沖洗及尿管清潔法.mp4",
+      "start": 839,
+      "end": 845,
+      "crop": [
+       0.1,
+       0,
+       0.78,
+       0.78
+      ]
+     }
+    }
+   }
+  },
+  "s10": {
+   "wide": "In a clean utility room, the female caregiver points to a lidded infectious-waste bin while the male caregiver rinses a bedpan in a basin at the counter; soap sits beside the sink. Each person appears only ONCE; only one female caregiver.",
+   "wide_motion": "the male caregiver drops used swabs into the lidded bin, rinses the basin and then washes his hands with soap while the female caregiver watches and nods, gentle camera pan",
+   "pose": {
+    "cg_f": "standing by a lidded waste bin, instructing kindly",
+    "cg_m": "at the sink tidying up, diligent, nodding"
+   },
+   "inserts": {
+    "0": {
+     "ref": {
+      "file": "女性會陰沖洗及尿管清潔法.mp4",
+      "start": 860,
+      "end": 866.5,
+      "crop": [
+       0.1,
+       0,
+       0.78,
+       0.78
+      ]
+     }
+    },
+    "1": {
+     "ref": {
+      "file": "女性會陰沖洗及尿管清潔法.mp4",
+      "start": 869,
+      "end": 875,
+      "crop": [
+       0.1,
+       0,
+       0.78,
+       0.78
+      ]
+     }
+    },
+    "2": {
+     "ref": {
+      "file": "女性會陰沖洗及尿管清潔法.mp4",
+      "start": 60,
+      "end": 69,
+      "crop": [
+       0.1,
+       0,
+       0.78,
+       0.78
+      ]
+     }
+    },
+    "3": {
+     "ref": {
+      "file": "女性會陰沖洗及尿管清潔法.mp4",
+      "start": 70,
+      "end": 77,
+      "crop": [
+       0.1,
+       0,
+       0.78,
+       0.78
+      ]
+     }
+    }
+   },
+   "retake": 1
+  },
+  "s11": {
+   "wide": "At the nursing station, the male caregiver writes a care record on a clipboard while the young male nurse looks over his shoulder; a wall clock hangs behind them.",
+   "wide_motion": "the caregiver finishes writing and shows the record, the nurse reads it and gives an approving nod, gentle camera arc",
+   "pose": {
+    "nurse_m": "at the counter, reviewing the record, encouraging",
+    "cg_m": "writing a care record, then looking up determined"
+   },
+   "inserts": {
+    "1": {
+     "ref": {
+      "file": "女性會陰沖洗及尿管清潔法.mp4",
+      "start": 779,
+      "end": 785.5,
+      "crop": [
+       0.1,
+       0,
+       0.78,
+       0.78
+      ]
+     }
+    },
+    "0": {
+     "ref": {
+      "file": "女性會陰沖洗及尿管清潔法.mp4",
+      "start": 773.5,
+      "end": 779,
+      "crop": [
+       0.1,
+       0,
+       0.78,
+       0.78
+      ]
+     }
+    }
+   }
+  }
+ }
+}

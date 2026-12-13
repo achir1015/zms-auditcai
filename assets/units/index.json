@@ -1,0 +1,321 @@
+{
+ "units": [
+  {
+   "id": "01",
+   "title": "冰枕(袋)使用技術",
+   "story_title": "阿公發燒的那一夜",
+   "summary": "李阿公半夜發高燒，孫子李俊傑急壞了。新進照服員王建民在黃美玲帶領下，學會從洗手、包毛巾到記錄的每個步驟，讓阿公安心退燒。",
+   "cast": [
+    "cg_f",
+    "cg_m",
+    "patient_m",
+    "family_m",
+    "nurse_f"
+   ],
+   "chapters": 5,
+   "scenes": 10,
+   "quiz": 12,
+   "items": 10,
+   "lines": 42,
+   "cover": ""
+  },
+  {
+   "id": "02",
+   "title": "口腔護理技術",
+   "story_title": "阿嬤嘴巴不痛了",
+   "summary": "中風住院的張阿嬤嘴巴乾裂不想吃飯，孫女雅婷很擔心。新進照服員王建民在護理師陳宇翔與黃美玲的指導下，從姿勢、檢查到潤唇與假牙，一步步做好口腔護理。",
+   "cast": [
+    "cg_m",
+    "cg_f",
+    "patient_f",
+    "family_f",
+    "nurse_m"
+   ],
+   "chapters": 6,
+   "scenes": 11,
+   "quiz": 12,
+   "items": 15,
+   "lines": 48,
+   "cover": ""
+  },
+  {
+   "id": "03",
+   "title": "床上洗頭技術",
+   "story_title": "阿公的洗頭大作戰",
+   "summary": "李阿公開刀後十天沒洗頭，癢得難受。王建民在黃美玲帶領下，從佈置床鋪、問水溫到吹乾梳整齊，完成十七個步驟，讓阿公清爽出院。",
+   "cast": [
+    "cg_m",
+    "cg_f",
+    "patient_m",
+    "family_m",
+    "nurse_f"
+   ],
+   "chapters": 5,
+   "scenes": 11,
+   "quiz": 12,
+   "items": 17,
+   "lines": 47,
+   "cover": ""
+  },
+  {
+   "id": "04",
+   "title": "床上使用便盆技術",
+   "story_title": "阿公不好意思按鈴",
+   "summary": "偏癱的李阿公怕麻煩，不敢開口要上廁所。孫子李俊傑發現後求助，王建民在陳宇翔與黃美玲指導下，用尊重與安全的方式完成便盆照護。",
+   "cast": [
+    "cg_m",
+    "cg_f",
+    "patient_m",
+    "family_m",
+    "nurse_m"
+   ],
+   "chapters": 4,
+   "scenes": 11,
+   "quiz": 12,
+   "items": 14,
+   "lines": 47,
+   "cover": ""
+  },
+  {
+   "id": "05",
+   "title": "床上擦澡技術",
+   "story_title": "阿嬤的第一次擦澡",
+   "summary": "張阿嬤開刀後臥床，覺得擦澡很不好意思。新進照服員王建民在黃美玲帶領下，一步步用圍簾、大單與正確順序，守護阿嬤的尊嚴，完成十六個步驟。",
+   "cast": [
+    "cg_m",
+    "cg_f",
+    "patient_f",
+    "family_f"
+   ],
+   "chapters": 4,
+   "scenes": 9,
+   "quiz": 12,
+   "items": 16,
+   "lines": 39,
+   "cover": ""
+  },
+  {
+   "id": "06",
+   "title": "更換清潔衣服技術",
+   "story_title": "阿公的藍色睡衣",
+   "summary": "中風的李阿公左手無力又打著點滴，睡衣被汗水濕透。新進照服員王建民在護理師陳宇翔的提醒下，學會脫健穿患的順序，讓阿公舒舒服服換上乾淨衣褲。",
+   "cast": [
+    "cg_m",
+    "nurse_m",
+    "patient_m",
+    "family_m"
+   ],
+   "chapters": 4,
+   "scenes": 9,
+   "quiz": 12,
+   "items": 12,
+   "lines": 34,
+   "cover": ""
+  },
+  {
+   "id": "07",
+   "title": "病人輪椅、病床間移位技術",
+   "story_title": "阿嬤想去曬太陽",
+   "summary": "住院一星期的張阿嬤好想去交誼廳曬太陽。新進照服員王建民在護理師林曉晴的指導下，學會固定輪椅、四十五度擺位、坐床緣等步驟，平安完成移位。",
+   "cast": [
+    "cg_m",
+    "nurse_f",
+    "patient_f",
+    "family_f"
+   ],
+   "chapters": 4,
+   "scenes": 11,
+   "quiz": 12,
+   "items": 15,
+   "lines": 42,
+   "cover": ""
+  },
+  {
+   "id": "08",
+   "title": "洗手技術",
+   "story_title": "孫子探病前的一課",
+   "summary": "李阿公因肺炎住院，孫子俊傑來探病。護理師林曉晴趁機帶著新進照服員王建民複習洗手，從去除飾物、搓洗到洗手五時機，一步都不馬虎。",
+   "cast": [
+    "cg_m",
+    "nurse_f",
+    "patient_m",
+    "family_m"
+   ],
+   "chapters": 4,
+   "scenes": 9,
+   "quiz": 12,
+   "items": 12,
+   "lines": 35,
+   "cover": ""
+  },
+  {
+   "id": "09",
+   "title": "翻身護理",
+   "story_title": "阿嬤背上的紅印子",
+   "summary": "張阿嬤中風後長時間躺在床上，背上出現紅印子，孫女雅婷好擔心。新進照服員王建民在護理師和黃美玲的指導下，學會左右側臥、仰臥擺位與記錄，守住阿嬤的皮膚。",
+   "cast": [
+    "cg_m",
+    "cg_f",
+    "patient_f",
+    "family_f",
+    "nurse_f"
+   ],
+   "chapters": 6,
+   "scenes": 12,
+   "quiz": 12,
+   "items": 20,
+   "lines": 54,
+   "cover": ""
+  },
+  {
+   "id": "10",
+   "title": "背部護理",
+   "story_title": "幫阿公拍出那口痰",
+   "summary": "李阿公肺炎剛退燒，痰又黏又咳不出來，孫子俊傑急著幫他用力拍背。護理師陳宇翔與照服員們示範溫暖、安全、有步驟的背部護理，讓阿公終於輕鬆咳出痰。",
+   "cast": [
+    "cg_m",
+    "cg_f",
+    "patient_m",
+    "family_m",
+    "nurse_m"
+   ],
+   "chapters": 6,
+   "scenes": 11,
+   "quiz": 12,
+   "items": 14,
+   "lines": 47,
+   "cover": ""
+  },
+  {
+   "id": "11",
+   "title": "鼻胃管灌食",
+   "story_title": "阿嬤的營養生命線",
+   "summary": "張阿嬤腦中風後吞嚥困難，只能靠鼻胃管獲得營養。孫女雅婷心疼阿嬤吃不到東西，偷偷想餵她喝果汁。照服員們用安全的灌食程序，讓雅婷明白這條管子是阿嬤的生命線。",
+   "cast": [
+    "cg_m",
+    "cg_f",
+    "patient_f",
+    "family_f",
+    "nurse_m"
+   ],
+   "chapters": 6,
+   "scenes": 12,
+   "quiz": 12,
+   "items": 18,
+   "lines": 52,
+   "cover": ""
+  },
+  {
+   "id": "12",
+   "title": "餵食",
+   "story_title": "李阿公的第一口粥",
+   "summary": "李阿公中風後吞嚥變差，新進照服員王建民第一次餵食，差點因為心急讓阿公嗆到。在林曉晴與黃美玲的指導下，他學會十四個步驟，讓阿公安心吃完一碗粥。",
+   "cast": [
+    "cg_m",
+    "cg_f",
+    "nurse_f",
+    "patient_m"
+   ],
+   "chapters": 5,
+   "scenes": 11,
+   "quiz": 12,
+   "items": 14,
+   "lines": 47,
+   "cover": ""
+  },
+  {
+   "id": "13",
+   "title": "指（趾）甲護理",
+   "story_title": "阿嬤的手要上鏡頭",
+   "summary": "孫女雅婷明天就要畢業，說好要和張阿嬤在病房合照。阿嬤卻因為指甲又長又黃而不好意思伸手，王建民在黃美玲的指導下，完成一次溫暖又標準的指甲護理。",
+   "cast": [
+    "cg_m",
+    "cg_f",
+    "patient_f",
+    "family_f",
+    "nurse_m"
+   ],
+   "chapters": 6,
+   "scenes": 12,
+   "quiz": 12,
+   "items": 16,
+   "lines": 51,
+   "cover": ""
+  },
+  {
+   "id": "14",
+   "title": "保護性約束",
+   "story_title": "深夜裡那條不得已的約束帶",
+   "summary": "手術後的李阿公夜裡意識混亂，一直想拔管下床，孫子俊傑捨不得讓阿公被綁住。護理師陳宇翔與照服員王建民一步一步依規定處理，守住阿公的安全，也守住他的尊嚴。",
+   "cast": [
+    "cg_m",
+    "cg_f",
+    "nurse_m",
+    "patient_m",
+    "family_m"
+   ],
+   "chapters": 6,
+   "scenes": 10,
+   "quiz": 12,
+   "items": 10,
+   "lines": 43,
+   "cover": ""
+  },
+  {
+   "id": "15",
+   "title": "會陰沖洗護理",
+   "story_title": "簾子後面的溫柔照護",
+   "summary": "髖部手術後的張阿嬤很怕麻煩別人，新進照服員王建民第一次獨自做會陰沖洗。在護理師與資深照服員的提醒下，他學會守住隱私、依序沖洗，也守住阿嬤的尊嚴。",
+   "cast": [
+    "cg_m",
+    "cg_f",
+    "patient_f",
+    "nurse_m"
+   ],
+   "chapters": 5,
+   "scenes": 11,
+   "quiz": 12,
+   "items": 10,
+   "lines": 47,
+   "cover": ""
+  },
+  {
+   "id": "16",
+   "title": "導尿管清潔",
+   "story_title": "阿公的五公分防線",
+   "summary": "李阿公攝護腺手術後留置導尿管，孫子李俊傑看見尿袋就心慌。照服員王建民在護理師林曉晴的指導下，用細心與耐心守住阿公那五公分的防線，也讓俊傑學會安心陪伴。",
+   "cast": [
+    "cg_m",
+    "nurse_f",
+    "patient_m",
+    "family_m"
+   ],
+   "chapters": 6,
+   "scenes": 10,
+   "quiz": 12,
+   "items": 11,
+   "lines": 43,
+   "cover": ""
+  },
+  {
+   "id": "17",
+   "title": "協助病人下床（病人下床技術）",
+   "story_title": "阿嬤走向夕陽的第一步",
+   "summary": "中風後躺了一週的張阿嬤想走到窗邊看夕陽，孫女雅婷又期待又害怕。資深照服員黃美玲帶著王建民，一步一步，從核對、坐起、觀察到走動，穩穩陪阿嬤走出重新站起來的第一步。",
+   "cast": [
+    "cg_f",
+    "cg_m",
+    "patient_f",
+    "family_f",
+    "nurse_m"
+   ],
+   "chapters": 6,
+   "scenes": 11,
+   "quiz": 12,
+   "items": 11,
+   "lines": 47,
+   "cover": ""
+  }
+ ],
+ "pass_rate": 0.8
+}

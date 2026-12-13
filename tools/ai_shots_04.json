@@ -1,0 +1,182 @@
+{
+ "unit": "04",
+ "scenes": {
+  "s1": {
+   "wide": "In the bright ward the elderly man lies propped in bed with a light blue blanket over his legs, looking shy and uncomfortable, a call bell clipped near his hand, while the young man stands at the bedside talking to a young male nurse. The nurse is the young MAN of the reference in light blue scrubs.",
+   "wide_motion": "the young man gestures toward the old man, the nurse listens kindly and nods, the old man looks away shyly, slow camera push-in",
+   "pose": {
+    "family_m": "standing by the bed, worried and a little awkward, speaking quietly",
+    "nurse_m": "standing at the bedside, kind and reassuring, calmly explaining",
+    "patient_m": "lying in bed propped on a pillow, shy and uneasy, glancing sideways"
+   },
+   "retake": 1
+  },
+  "s2": {
+   "wide": "At the hand-washing sink the male caregiver washes his hands with soap while the young male nurse stands beside him checking the supplies; a clean bedpan and a roll of toilet paper sit on the counter.",
+   "wide_motion": "the caregiver rubs his soapy hands under running water, the nurse points to the bedpan and nods, slow camera push-in",
+   "pose": {
+    "nurse_m": "asking a question with a teaching smile, pointing at the supplies, wearing LIGHT BLUE scrubs exactly like the reference (not teal, not green)",
+    "cg_m": "holding a roll of toilet paper, answering confidently and nodding"
+   },
+   "inserts": {
+    "1": {
+     "ref": {
+      "file": "便盆與尿管、尿袋(鼻胃管)的處理：老師示範.mp4",
+      "start": 22.0,
+      "end": 26.0,
+      "crop": [
+       0.3,
+       0.15,
+       0.6,
+       0.55
+      ]
+     }
+    }
+   },
+   "retakes": {
+    "nurse_m": 1
+   }
+  },
+  "s3": {
+   "wide": "In the ward the male caregiver stands at the bedside reading the identity wristband on the elderly man's wrist, and a privacy curtain is being drawn around the bed.",
+   "wide_motion": "the caregiver reads the wristband then pulls the privacy curtain closed around the bed, the old man relaxes, slow camera push-in",
+   "pose": {
+    "cg_m": "standing at the bedside, reading a wristband, polite and reassuring, one hand on the curtain",
+    "patient_m": "lying in bed propped on a pillow, answering clearly, relieved"
+   },
+   "retake": 1
+  },
+  "s4": {
+   "wide": "Behind a drawn privacy curtain the elderly man lies in bed covered up to his chest with a blanket, his left arm weak at his side; the male caregiver stands on the left side of the bed (the old man's weak side) and the female caregiver stands on the other side raising a hand to pause him. Both the male caregiver and the female caregiver are present.",
+   "wide_motion": "the female caregiver raises a hand and points to the old man's stronger right side, the male caregiver nods in understanding, the blanket stays tucked over the old man, slow camera push-in",
+   "pose": {
+    "cg_m": "standing at the bedside, a little unsure, then understanding",
+    "cg_f": "raising one hand to pause, pointing, firm but kind",
+    "patient_m": "lying in bed covered with a blanket, calm and trusting"
+   },
+   "retake": 1
+  },
+  "s5": {
+   "wide": "Behind the curtain the elderly man lies on his back covered by a blanket with one knee raised under the blanket, while the female caregiver supports his weaker leg and a pillow rests at the head of the bed.",
+   "wide_motion": "the female caregiver gently supports the weaker leg through the blanket, the old man presses his foot on the bed, slow camera push-in",
+   "pose": {
+    "cg_f": "bending over the bed supporting the leg, calm and encouraging",
+    "patient_m": "lying in bed covered with a blanket, uncertain then reassured"
+   },
+   "inserts": {
+    "2": {
+     "svg": "u04_knees"
+    },
+    "0": {
+     "ref": {
+      "file": "便盆與尿管、尿袋(鼻胃管)的處理：老師示範.mp4",
+      "start": 49.5,
+      "end": 54.0,
+      "crop": [
+       0.35,
+       0.0,
+       0.65,
+       0.75
+      ]
+     }
+    }
+   }
+  },
+  "s6": {
+   "wide": "Behind the curtain the elderly man lies under a blanket while the male caregiver holds a clean bedpan in his gloved hands at the bedside, ready to slide it into place.",
+   "wide_motion": "the caregiver positions the bedpan carefully while the old man lifts slightly, the blanket stays in place, slow camera push-in",
+   "pose": {
+    "cg_m": "holding a clean bedpan in gloved hands, careful and gentle",
+    "patient_m": "lying in bed covered with a blanket, relieved, a slight nod"
+   },
+   "inserts": {
+    "1": {
+     "svg": "u04_bedpan"
+    },
+    "0": {
+     "ref": {
+      "file": "便盆與尿管、尿袋(鼻胃管)的處理：老師示範.mp4",
+      "start": 44.5,
+      "end": 48.5,
+      "crop": [
+       0.2,
+       0.25,
+       0.8,
+       0.75
+      ]
+     }
+    }
+   }
+  },
+  "s7": {
+   "wide": "Behind the curtain the elderly man lies in bed covered with a blanket while the male caregiver places a call bell within reach of his right hand and raises the side bed rail.",
+   "wide_motion": "the caregiver places the call bell in the old man's right hand and then raises the bed rail with a click, slow camera push-in",
+   "pose": {
+    "cg_m": "placing a call bell in the patient's hand, gentle and reassuring",
+    "patient_m": "lying in bed holding the call bell, trusting and calm"
+   },
+   "retake": 1
+  },
+  "s8": {
+   "wide": "Behind the curtain the elderly man lies in bed covered with a blanket while the male caregiver stands at the bedside with a bedpan ready and the female caregiver steadies the old man's back with one hand.",
+   "wide_motion": "the old man lifts slightly, the female caregiver supports his back, the male caregiver carefully draws the bedpan out under the blanket, slow camera push-in",
+   "pose": {
+    "cg_m": "holding a bedpan, careful and steady, speaking softly",
+    "cg_f": "supporting the patient's back with one hand, calm and instructive",
+    "patient_m": "lying in bed covered with a blanket, comfortable and relieved"
+   },
+   "inserts": {
+    "1": {
+     "svg": "u04_remove"
+    }
+   }
+  },
+  "s9": {
+   "wide": "In the ward the male caregiver smooths the blanket and tidies the bed while the elderly man lies in bed looking grateful, and the young man stands at the bedside holding a small trash bag.",
+   "wide_motion": "the caregiver tucks the blanket in neatly and arranges the pillow, picks up the covered bedpan, the young man watches in admiration, slow camera push-in",
+   "pose": {
+    "cg_m": "tidying the bed gently, caring and thorough",
+    "patient_m": "lying in bed propped on a pillow, grateful and smiling shyly",
+    "family_m": "standing by the bed, impressed"
+   },
+   "inserts": {
+    "2": {
+     "ref": {
+      "file": "便盆與尿管、尿袋(鼻胃管)的處理：老師示範.mp4",
+      "start": 112.0,
+      "end": 118.0,
+      "crop": [
+       0.45,
+       0.0,
+       0.55,
+       0.7
+      ]
+     }
+    }
+   },
+   "retake": 1
+  },
+  "s10": {
+   "wide": "At the nursing station the male caregiver writes a care record at the counter while the young male nurse reads over it; a wall clock hangs behind them.",
+   "wide_motion": "the caregiver writes in the record and the nurse points to the lines and nods approvingly, gentle camera pan",
+   "pose": {
+    "cg_m": "writing a care record, focused, speaking clearly",
+    "nurse_m": "reading the record, pointing at it, then giving an approving smile, wearing LIGHT BLUE scrubs exactly like the reference (not teal, not green)"
+   },
+   "retakes": {
+    "nurse_m": 1
+   }
+  },
+  "s11": {
+   "wide": "At the nursing station the young male nurse and the female caregiver face the camera reviewing the key points, with a clean bedpan and a care record on the counter.",
+   "wide_motion": "they take turns talking and counting steps on their fingers, then smile at each other, gentle camera arc",
+   "pose": {
+    "nurse_m": "summarizing confidently, friendly, wearing LIGHT BLUE scrubs exactly like the reference (not teal, not green)",
+    "cg_f": "summarizing warmly, giving a thumbs-up at the end"
+   },
+   "retakes": {
+    "nurse_m": 1
+   }
+  }
+ }
+}

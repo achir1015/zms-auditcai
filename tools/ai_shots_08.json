@@ -1,0 +1,233 @@
+{
+ "unit": "08",
+ "scenes": {
+  "s1": {
+   "wide": "The elderly man sits propped up in the hospital bed looking worried and tired; the young man stands at the bedside leaning in toward him.",
+   "wide_motion": "the young man leans closer to the old man, the old man waves a hand gently, slow camera push-in",
+   "pose": {
+    "family_m": "standing by the bed, caring and slightly worried, speaking warmly",
+    "patient_m": "lying in bed propped on a pillow, tired but firm, gently waving his hand"
+   }
+  },
+  "s2": {
+   "wide": "At the hand-washing sink, the young female nurse points to the caregiver's hands while the male caregiver stands with a watch on his wrist and a ring; a soap dispenser is on the wall.",
+   "wide_motion": "the caregiver takes off his wristwatch and ring and puts them aside, the nurse nods and points, gentle camera push-in",
+   "pose": {
+    "nurse_f": "standing at the sink, pointing at his hands, instructing kindly",
+    "cg_m": "standing at the sink looking at his watch and ring, sheepish"
+   },
+   "inserts": {
+    "0": {
+     "swap": {
+      "file": "洗手技術教學.mp4",
+      "t": 109.6,
+      "crop": [
+       0,
+       0.2,
+       0.72,
+       0.8
+      ],
+      "who": [
+       "cg_m"
+      ],
+      "motion": "the man at the sink slides the wristwatch off his wrist before washing, slow push-in"
+     }
+    }
+   }
+  },
+  "s3": {
+   "wide": "At the sink the male caregiver turns on the tap and wets his hands under running water while the young female nurse watches beside him; a soap dispenser is nearby.",
+   "wide_motion": "the caregiver wets his hands under the running water, then presses a little soap onto his palm, the nurse nods approvingly, gentle camera push-in",
+   "pose": {
+    "cg_m": "standing at the sink, hands under the running tap, polite and attentive",
+    "nurse_f": "standing beside him, approving smile, nodding, alone in frame, no other person visible, empty corridor behind her"
+   },
+   "inserts": {
+    "0": {
+     "ref": {
+      "file": "洗手技術教學.mp4",
+      "start": 137.5,
+      "end": 143.0,
+      "crop": [
+       0.22,
+       0.28,
+       0.5,
+       0.5
+      ]
+     }
+    },
+    "1": {
+     "ref": {
+      "file": "洗手技術教學.mp4",
+      "start": 142.8,
+      "end": 146.0,
+      "crop": [
+       0.22,
+       0.25,
+       0.45,
+       0.45
+      ]
+     }
+    }
+   },
+   "retakes": {
+    "nurse_f": 3
+   }
+  },
+  "s4": {
+   "wide": "At the sink the male caregiver rubs soapy hands under the tap, the young female nurse explains beside him while the young man watches from behind; a wall clock shows the time.",
+   "wide_motion": "the caregiver rubs palms, backs of hands, between fingers and wrists with lather, the young man watches, the nurse points, gentle camera arc",
+   "pose": {
+    "nurse_f": "standing at the sink, listing steps with her fingers, clear and kind",
+    "cg_m": "rubbing his lathered hands at the sink, concentrating",
+    "family_m": "standing behind them, watching with interest, nodding"
+   },
+   "inserts": {
+    "0": {
+     "ref": {
+      "file": "洗手技術教學.mp4",
+      "start": 149.0,
+      "end": 155.3,
+      "crop": [
+       0.22,
+       0.0,
+       0.4,
+       0.4
+      ]
+     }
+    },
+    "1": {
+     "ref": {
+      "file": "洗手技術教學.mp4",
+      "start": 158.5,
+      "end": 164.8,
+      "crop": [
+       0.22,
+       0.12,
+       0.4,
+       0.4
+      ]
+     }
+    },
+    "2": {
+     "svg": "u08_elbow"
+    },
+    "3": {
+     "svg": "u08_steps"
+    }
+   }
+  },
+  "s5": {
+   "wide": "At the sink the male caregiver rinses his soapy hands under running water with his hands lower than his elbows, then reaches for paper towels; the young female nurse watches.",
+   "wide_motion": "the caregiver rinses his fingertips down under the flowing water, then pulls paper towel and dries his hands fully, the nurse nods, gentle camera push-in",
+   "pose": {
+    "cg_m": "standing at the sink, hands under the water pointing downward, careful",
+    "nurse_f": "standing beside him, nodding, supportive"
+   },
+   "inserts": {
+    "0": {
+     "ref": {
+      "file": "洗手技術教學.mp4",
+      "start": 212.5,
+      "end": 215.8,
+      "crop": [
+       0.22,
+       0.0,
+       0.5,
+       0.5
+      ]
+     }
+    },
+    "1": {
+     "ref": {
+      "file": "洗手技術教學.mp4",
+      "start": 215.8,
+      "end": 217.6,
+      "crop": [
+       0.22,
+       0.0,
+       0.5,
+       0.5
+      ]
+     }
+    },
+    "2": {
+     "ref": {
+      "file": "洗手技術教學.mp4",
+      "start": 218.7,
+      "end": 222.0,
+      "crop": [
+       0.22,
+       0.0,
+       0.5,
+       0.5
+      ]
+     }
+    }
+   }
+  },
+  "s6": {
+   "wide": "At the hand-washing area the young female nurse points to a torn sign on the wall while the male caregiver checks an almost empty soap dispenser and a paper towel holder.",
+   "wide_motion": "the caregiver points at the torn sign and lifts the soap dispenser to show it is nearly empty, the nurse points to the pull-down paper towel holder, gentle camera pan",
+   "pose": {
+    "nurse_f": "standing at the sink, asking a question, pointing at the sign",
+    "cg_m": "holding the almost empty soap dispenser, sheepish, then determined, alone in frame, no other person visible"
+   },
+   "retakes": {
+    "cg_m": 1
+   }
+  },
+  "s7": {
+   "wide": "In the corridor the young man asks the young female nurse a question while the male caregiver listens beside them; a wall-mounted hand rub dispenser and a clock are nearby.",
+   "wide_motion": "the nurse holds up fingers while explaining and rubs her hands with hand rub to demonstrate, the caregiver and the young man listen and nod, gentle camera pan",
+   "pose": {
+    "family_m": "standing in the corridor, curious, asking a question, alone in frame, no other person visible",
+    "nurse_f": "standing in the corridor, explaining clearly, holding up fingers",
+    "cg_m": "standing beside them, thoughtful, nodding, alone in frame, no other person visible"
+   },
+   "inserts": {
+    "1": {
+     "svg": "u08_time"
+    },
+    "2": {
+     "ref": {
+      "file": "洗手技術教學.mp4",
+      "start": 231.8,
+      "end": 234.6,
+      "crop": [
+       0.43,
+       0.07,
+       0.4,
+       0.4
+      ]
+     }
+    }
+   },
+   "retakes": {
+    "family_m": 1,
+    "cg_m": 1
+   }
+  },
+  "s8": {
+   "wide": "In the ward the male caregiver stands at the bedside using hand rub, the elderly man lies propped in bed, and the young man stands on the other side watching.",
+   "wide_motion": "the caregiver rubs hand rub into his hands then reaches his hands toward the old man's hands, counting steps with his fingers, the young man rubs his hands too, gentle camera push-in",
+   "pose": {
+    "cg_m": "standing at the bedside, explaining, counting on his fingers, hand rub bottle nearby",
+    "family_m": "standing by the bed, understanding, rubbing his own hands"
+   },
+   "inserts": {
+    "0": {
+     "svg": "u08_moments"
+    }
+   }
+  },
+  "s9": {
+   "wide": "At the nursing station counter the young female nurse stands with a chart explaining to the male caregiver who holds a record sheet.",
+   "wide_motion": "the nurse points down the chart, the caregiver nods and writes, gentle camera pan",
+   "pose": {
+    "nurse_f": "holding a chart, explaining the key points, one finger raised",
+    "cg_m": "holding a record sheet, nodding, determined"
+   }
+  }
+ }
+}

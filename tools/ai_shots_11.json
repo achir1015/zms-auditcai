@@ -1,0 +1,308 @@
+{
+ "unit": "11",
+ "scenes": {
+  "s1": {
+   "wide": "The elderly woman lies in the hospital bed propped on pillows, looking weak; the young woman stands at the bedside holding a cup of juice with a straw, and the young male nurse stands on the other side raising a hand to stop her.",
+   "wide_motion": "the nurse gently stops the young woman from lifting the cup, the old woman watches quietly, slow push-in",
+   "pose": {
+    "nurse_m": "standing at the bedside, calm and firm, one hand raised in a gentle stop",
+    "family_f": "standing by the bed holding a cup with a straw, worried and tearful"
+   }
+  },
+  "s2": {
+   "wide": "The male caregiver stands at the bedside checking the identity wristband and a diet record sheet while the elderly woman lies propped in bed; the female caregiver stands on the other side watching.",
+   "wide_motion": "the male caregiver reads the wristband then the diet sheet, the old woman speaks, the female caregiver nods, gentle camera pan",
+   "pose": {
+    "cg_f": "standing at the bedside, instructing and kind",
+    "cg_m": "holding a diet record sheet, careful and polite",
+    "patient_f": "lying in bed propped on pillows, gentle and cooperative"
+   },
+   "inserts": {
+    "0": {
+     "ref": {
+      "file": "鼻胃管灌食衛教影片-(國語版)20250701.mp4",
+      "start": 116.0,
+      "end": 122.0,
+      "crop": [
+       0.34,
+       0.02,
+       0.64,
+       0.64
+      ]
+     }
+    }
+   }
+  },
+  "s3": {
+   "wide": "In the utility room the male caregiver holds a container of liquid formula and a thermometer, and the female caregiver stands beside him, a feeding syringe on the counter.",
+   "wide_motion": "the caregiver dips the thermometer into the formula cup and checks the reading, the female caregiver nods, gentle camera push-in",
+   "pose": {
+    "cg_m": "holding a cup of formula and a thermometer, a little eager then satisfied",
+    "cg_f": "standing at the counter, explaining firmly but kindly"
+   }
+  },
+  "s4": {
+   "wide": "The male caregiver cranks up the head of the bed with a hand crank while the elderly woman lies in bed with her upper body being raised about 30 to 45 degrees on pillows; the female caregiver stands on the other side supervising.",
+   "wide_motion": "the head of the bed slowly rises and the caregiver places a pillow behind the old woman's back, she settles comfortably, slow camera push-in",
+   "pose": {
+    "cg_m": "at the bed foot cranking the bed up, attentive",
+    "cg_f": "standing at the bedside, instructing with one hand raised",
+    "patient_f": "sitting up in bed propped on pillows, comfortable and relieved"
+   },
+   "inserts": {
+    "1": {
+     "svg": "u11_bed30"
+    },
+    "2": {
+     "swap": {
+      "file": "鼻胃管灌食衛教影片-(國語版)20250701.mp4",
+      "t": 124.5,
+      "crop": [
+       0.33,
+       0.05,
+       0.62,
+       0.62
+      ],
+      "who": [
+       "cg_m",
+       "patient_f"
+      ],
+      "motion": "the caregiver stands beside the bed where the elderly woman rests with the head of the bed raised, and settles the pillow behind her, slow push-in",
+      "mannequin": true
+     }
+    }
+   }
+  },
+  "s5": {
+   "wide": "The young male nurse stands at the bedside pointing at a feeding syringe held by the male caregiver; the elderly woman sits propped up in bed under the blanket.",
+   "wide_motion": "the nurse points at the syringe and speaks, the male caregiver holds the syringe and listens carefully, gentle camera push-in",
+   "pose": {
+    "nurse_m": "standing at the bedside, serious and explaining, pointing at the syringe",
+    "cg_m": "holding a feeding syringe, asking a careful question then nodding"
+   },
+   "inserts": {
+    "0": {
+     "swap": {
+      "file": "鼻胃管灌食衛教影片-(國語版)20250701.mp4",
+      "t": 141.0,
+      "crop": [
+       0.33,
+       0.0,
+       0.6,
+       0.6
+      ],
+      "who": [
+       "cg_m",
+       "patient_f"
+      ],
+      "motion": "the caregiver leans in and checks the nasogastric tube tape and marking at the elderly woman's nose, gentle slow movement"
+     }
+    }
+   },
+   "retakes": {
+    "cg_m": 1
+   }
+  },
+  "s6": {
+   "wide": "The female caregiver holds a feeding syringe connected to the feeding tube to check the contents while the male caregiver and the young male nurse stand beside her watching; the elderly woman is out of focus in the bed behind.",
+   "wide_motion": "the female caregiver gently pulls back the syringe plunger and shows the small amount to the others, they nod, gentle camera pan",
+   "pose": {
+    "cg_f": "holding a feeding syringe, calm and precise",
+    "cg_m": "leaning in curiously, asking a question",
+    "nurse_m": "standing with arms folded, explaining seriously"
+   },
+   "inserts": {
+    "0": {
+     "ref": {
+      "file": "鼻胃管灌食衛教影片-(國語版)20250701.mp4",
+      "start": 198.0,
+      "end": 202.5,
+      "crop": [
+       0.38,
+       0.15,
+       0.55,
+       0.55
+      ]
+     }
+    }
+   }
+  },
+  "s7": {
+   "wide": "The female caregiver slowly pours warm water into a feeding syringe held above the stomach level of the elderly woman who sits propped up in bed; the male caregiver stands at the other side watching.",
+   "wide_motion": "warm water flows slowly from the raised syringe into the feeding tube, the old woman stays calm, gentle camera push-in",
+   "pose": {
+    "cg_f": "holding the syringe steadily, explaining quietly",
+    "cg_m": "watching closely and nodding with understanding",
+    "patient_f": "sitting propped up in bed, calm and reassuring"
+   }
+  },
+  "s8": {
+   "wide": "The male caregiver holds a feeding syringe filled with formula at a modest height while the female caregiver holds up a hand to correct him; the elderly woman sits propped up in bed, and a wall clock is visible.",
+   "wide_motion": "the female caregiver lowers the syringe a little to the proper height and formula flows slowly, the male caregiver glances at the clock, gentle camera pan",
+   "pose": {
+    "cg_m": "holding a feeding syringe, first impatient then focused and watching the clock",
+    "cg_f": "standing at the bedside, pointing at the right height, patient and firm"
+   },
+   "inserts": {
+    "1": {
+     "svg": "u11_height"
+    },
+    "2": {
+     "ref": {
+      "file": "鼻胃管灌食衛教影片-(國語版)20250701.mp4",
+      "start": 280.3,
+      "end": 285.8,
+      "crop": [
+       0.32,
+       0.0,
+       0.68,
+       0.68
+      ]
+     }
+    },
+    "3": {
+     "swap": {
+      "file": "鼻胃管灌食衛教影片-(國語版)20250701.mp4",
+      "t": 275.4,
+      "crop": [
+       0.33,
+       0.0,
+       0.62,
+       0.62
+      ],
+      "who": [
+       "cg_m",
+       "patient_f"
+      ],
+      "motion": "the caregiver holds the feeding syringe raised steadily above the elderly woman's stomach while the formula flows slowly down the tube, slow push-in",
+      "mannequin": true
+     }
+    }
+   }
+  },
+  "s9": {
+   "wide": "The male caregiver pinches the feeding tube closed with his fingers as the formula drops to the syringe neck, while the female caregiver watches; the elderly woman sits propped up in bed.",
+   "wide_motion": "the caregiver folds the tube end over, then adds a little warm water, and finally closes the tube with its plug, gentle camera push-in",
+   "pose": {
+    "cg_m": "holding the folded feeding tube and syringe, careful and quick",
+    "cg_f": "watching closely, nodding with approval"
+   },
+   "inserts": {
+    "0": {
+     "ref": {
+      "file": "鼻胃管灌食衛教影片-(國語版)20250701.mp4",
+      "start": 296.5,
+      "end": 301.0,
+      "crop": [
+       0.38,
+       0.05,
+       0.55,
+       0.55
+      ]
+     }
+    },
+    "2": {
+     "ref": {
+      "file": "鼻胃管灌食衛教影片-(國語版)20250701.mp4",
+      "start": 392.5,
+      "end": 398.0,
+      "crop": [
+       0.38,
+       0.15,
+       0.5,
+       0.5
+      ]
+     }
+    },
+    "3": {
+     "ref": {
+      "file": "鼻胃管灌食衛教影片-(國語版)20250701.mp4",
+      "start": 398.0,
+      "end": 400.8,
+      "crop": [
+       0.36,
+       0.0,
+       0.64,
+       0.64
+      ]
+     }
+    },
+    "4": {
+     "ref": {
+      "file": "鼻胃管灌食衛教影片-(國語版)20250701.mp4",
+      "start": 429.0,
+      "end": 433.2,
+      "crop": [
+       0.4,
+       0.2,
+       0.5,
+       0.5
+      ]
+     }
+    }
+   }
+  },
+  "s10": {
+   "wide": "The young male nurse stands at the bedside while the young woman asks him a question; the elderly woman sits propped up in bed at about 30 degrees, resting, and a wall clock is visible.",
+   "wide_motion": "the nurse shakes his head gently and points to the clock, the young woman listens and nods, the old woman rests, slow push-in",
+   "pose": {
+    "nurse_m": "standing at the bedside, explaining seriously with a gentle gesture",
+    "family_f": "standing by the bed, concerned, asking then nodding"
+   },
+   "inserts": {
+    "0": {
+     "swap": {
+      "file": "鼻胃管灌食衛教影片-(國語版)20250701.mp4",
+      "t": 441.0,
+      "crop": [
+       0.33,
+       0.05,
+       0.62,
+       0.62
+      ],
+      "who": [
+       "nurse_m",
+       "patient_f"
+      ],
+      "motion": "the elderly woman stays sitting up with the head of the bed raised after feeding while the nurse stands beside her and watches, calm slow push-in",
+      "mannequin": true
+     }
+    }
+   }
+  },
+  "s11": {
+   "wide": "At the nursing station the male caregiver tidies used supplies near a trash bin while the young male nurse holds a record sheet and talks with him.",
+   "wide_motion": "the male caregiver counts items off on his fingers while the nurse nods and writes on the record sheet, gentle camera push-in",
+   "pose": {
+    "cg_m": "standing at the counter, listing items on his fingers, confident",
+    "nurse_m": "holding a record sheet, approving and encouraging"
+   },
+   "inserts": {
+    "0": {
+     "ref": {
+      "file": "鼻胃管灌食衛教影片-(國語版)20250701.mp4",
+      "start": 461.0,
+      "end": 467.0,
+      "crop": [
+       0.36,
+       0.05,
+       0.64,
+       0.64
+      ]
+     }
+    }
+   }
+  },
+  "s12": {
+   "wide": "In the sunny lounge the young male nurse and the female caregiver sit together on a bench, a feeding syringe lying on the table between them.",
+   "wide_motion": "they take turns speaking and nodding, the nurse gestures toward the syringe, gentle camera pan",
+   "pose": {
+    "nurse_m": "sitting on the bench, summarizing calmly",
+    "cg_f": "sitting on the bench, answering confidently with a smile"
+   },
+   "retakes": {
+    "nurse_m": 1
+   }
+  }
+ }
+}

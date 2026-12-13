@@ -1,0 +1,244 @@
+{
+ "unit": "03",
+ "scenes": {
+  "s1": {
+   "wide": "In the bright ward the elderly man lies in the bed propped on a pillow, running a hand through his greasy hair with an embarrassed look, while the young man stands at the bedside reassuring him; a comb lies on the bedside cabinet.",
+   "wide_motion": "the old man touches his hair sheepishly, the young man pats his hand and smiles, slow camera push-in, soft daylight",
+   "pose": {
+    "patient_m": "lying in bed propped on a pillow, a little embarrassed, touching his hair",
+    "family_m": "standing by the bed, reassuring and warm"
+   }
+  },
+  "s2": {
+   "wide": "At the hand-washing sink the female caregiver quizzes the male caregiver while a shampoo bottle, a folded towel and a soap dispenser are on the counter.",
+   "wide_motion": "the male caregiver washes his hands with soap, then points to the shampoo and towel as he lists the supplies, the female caregiver nods, slow camera push-in",
+   "pose": {
+    "cg_f": "asking a question with a teaching smile, pointing at the supplies",
+    "cg_m": "holding a folded towel, answering confidently"
+   },
+   "inserts": {
+    "2": {
+     "ref": {
+      "file": "亞東科技大學居家長照照護技巧教學－床上洗頭護理.mp4",
+      "start": 74.0,
+      "end": 79.5,
+      "crop": [
+       0.03,
+       0.08,
+       0.94,
+       0.42
+      ]
+     }
+    }
+   }
+  },
+  "s3": {
+   "wide": "In the ward the male caregiver stands at the bedside holding a patient wristband gently while the elderly man lies propped in bed; a privacy curtain is half drawn around the bed.",
+   "wide_motion": "the caregiver reads the wristband, then pulls the privacy curtain fully closed around the bed, slow camera push-in",
+   "pose": {
+    "cg_m": "standing at the bedside reading a wristband, polite and reassuring, one hand on the curtain",
+    "patient_m": "lying in bed propped on a pillow, answering clearly, relaxed"
+   }
+  },
+  "s4": {
+   "wide": "Behind a drawn privacy curtain the male caregiver cranks the bed flat and checks the bed wheel brake with his foot while the female caregiver stands at the head of the bed gently lifting the pillow away.",
+   "wide_motion": "the male caregiver lowers the bed and steps on the wheel lock, the female caregiver removes the pillow from under the head of the bed, slow camera push-in",
+   "pose": {
+    "cg_m": "bending to the bed crank, concentrated and careful",
+    "cg_f": "holding a pillow in both hands, nodding, serious and kind"
+   }
+  },
+  "s5": {
+   "wide": "Behind the curtain the elderly man lies flat in bed on his back while the male caregiver spreads a waterproof sheet and a large towel under his head and shoulders.",
+   "wide_motion": "the caregiver slides a waterproof sheet then lays a large clean towel under the old man's head, slow camera push-in",
+   "pose": {
+    "cg_m": "spreading a large towel under the patient's head, careful and gentle The only patient is the elderly Taiwanese grandfather with grey hair and glasses in blue-striped pajamas; no other patient, no woman in the bed.",
+    "patient_m": "lying in bed looking up curiously, relaxed"
+   },
+   "inserts": {
+    "1": {
+     "svg": "u03_layers"
+    }
+   },
+   "retakes": {
+    "cg_m": 1
+   }
+  },
+  "s6": {
+   "wide": "Behind the curtain the elderly man lies back with his head resting on a hair-washing basin at the bed edge, a bucket on the floor below, while the male caregiver supports his neck and the female caregiver adjusts the basin. All three people are clearly visible: the male caregiver at the head of the bed, the female caregiver beside him, and the grandfather lying in bed. Not a close-up of the patient.",
+   "wide_motion": "the male caregiver gently supports the old man's head onto the basin, the female caregiver points to the drain and the bucket, a small towel is tucked around his neck, slow camera push-in",
+   "pose": {
+    "cg_m": "supporting the patient's head with both hands, gentle and attentive The only patient is the elderly Taiwanese grandfather with grey hair and glasses in blue-striped pajamas; no other patient, no woman in the bed.",
+    "cg_f": "pointing at the basin drain and bucket, instructive",
+    "patient_m": "lying back with his head on the basin, comfortable and trusting"
+   },
+   "inserts": {
+    "2": {
+     "svg": "u03_tray"
+    },
+    "1": {
+     "svg": "u03_slant"
+    },
+    "3": {
+     "swap": {
+      "file": "亞東科技大學居家長照照護技巧教學－床上洗頭護理.mp4",
+      "t": 126.0,
+      "who": [
+       "cg_m",
+       "patient_m"
+      ],
+      "motion": "the caregiver wraps a small towel snugly around the patient's neck above the shampoo tray, steady camera",
+      "note": "The patient wears no face mask, no eye cover and no ear plugs; the caregiver wears no face mask.",
+      "crop": [
+       0.14,
+       0.13,
+       0.84,
+       0.84
+      ],
+      "patient": "patient_m"
+     }
+    }
+   },
+   "retake": 1,
+   "retakes": {
+    "cg_m": 1
+   }
+  },
+  "s7": {
+   "wide": "In the ward the female caregiver gently corrects the male caregiver who holds a water jug, while a thermometer for water rests on the bedside cabinet.",
+   "wide_motion": "the female caregiver shakes her head kindly and points to the patient, the male caregiver turns to the bed with the jug and asks, slow camera push-in",
+   "pose": {
+    "cg_m": "holding a water jug, a little sheepish then attentive",
+    "cg_f": "teaching, one finger raised, firm but kind"
+   },
+   "inserts": {
+    "0": {
+     "ref": {
+      "file": "亞東科技大學居家長照照護技巧教學－床上洗頭護理.mp4",
+      "start": 151.8,
+      "end": 155.6,
+      "crop": [
+       0.22,
+       0.05,
+       0.52,
+       0.52
+      ]
+     }
+    }
+   }
+  },
+  "s8": {
+   "wide": "Behind the curtain the elderly man lies with his head on the hair-washing basin while the male caregiver pours warm water over his hair with a ladle and then lathers it with his fingertips.",
+   "wide_motion": "the caregiver wets the hair with warm water, then massages the scalp with the pads of his fingers in slow circles, soap bubbles form, slow camera push-in",
+   "pose": {
+    "cg_m": "massaging the scalp with fingertips, gentle and focused The only patient is the elderly Taiwanese grandfather with grey hair and glasses in blue-striped pajamas; no other patient, no woman in the bed.",
+    "patient_m": "eyes closed, lying back with his head on the basin, blissful and relaxed"
+   },
+   "inserts": {
+    "2": {
+     "ref": {
+      "file": "亞東科技大學居家長照照護技巧教學－床上洗頭護理.mp4",
+      "start": 169.9,
+      "end": 173.5,
+      "crop": [
+       0.57,
+       0.03,
+       0.43,
+       0.43
+      ]
+     }
+    },
+    "1": {
+     "ref": {
+      "file": "亞東科技大學居家長照照護技巧教學－床上洗頭護理.mp4",
+      "start": 158.2,
+      "end": 161.8,
+      "crop": [
+       0.2,
+       0.08,
+       0.5,
+       0.45
+      ]
+     }
+    }
+   },
+   "retakes": {
+    "cg_m": 1
+   }
+  },
+  "s9": {
+   "wide": "Behind the curtain the male caregiver pours clean warm water from a ladle over the elderly man's foamy hair, then helps him lie flat and dries his hair with the large towel.",
+   "wide_motion": "he rinses the foam away slowly with the ladle, then wraps and pats the hair dry with a towel, slow camera push-in",
+   "pose": {
+    "cg_m": "holding a ladle of water, careful and gentle",
+    "patient_m": "lying in bed with wet hair under a towel, refreshed and smiling"
+   },
+   "inserts": {
+    "0": {
+     "swap": {
+      "file": "亞東科技大學居家長照照護技巧教學－床上洗頭護理.mp4",
+      "t": 192.5,
+      "who": [
+       "cg_m",
+       "patient_m"
+      ],
+      "motion": "the caregiver slowly pours warm water from the orange scoop over the patient's hair into the shampoo tray, steady camera",
+      "note": "The patient wears no face mask, no eye cover and no ear plugs; the caregiver wears no face mask. The caregiver is the male caregiver of image 2 exactly: same face, no glasses, orange vest over navy polo.",
+      "crop": [
+       0.3,
+       0.08,
+       0.68,
+       0.68
+      ],
+      "noviggle": true
+     }
+    }
+   },
+   "retakes": {
+    "ins0": 1
+   }
+  },
+  "s10": {
+   "wide": "In the ward the male caregiver dries and combs the elderly man's hair with a hair dryer and comb while the old man lies in bed and the young man watches from the other side; the bed rail is still down. The only patient is the elderly Taiwanese grandfather with grey hair and glasses in blue-striped pajamas; no other patient, no woman in the bed. Exactly three people: male caregiver in orange vest, the grandfather in bed, and the young man in a dark green jacket; no woman, nobody in a red shirt.",
+   "wide_motion": "the caregiver blow-dries the old man's hair and combs it neatly, then raises the bed rail, the young man smiles, slow camera push-in",
+   "pose": {
+    "cg_m": "holding a hair dryer and a comb, careful and pleased",
+    "patient_m": "lying in bed propped on a pillow with neat combed hair, content",
+    "family_m": "standing by the bed, laughing warmly"
+   },
+   "inserts": {
+    "1": {
+     "swap": {
+      "file": "亞東科技大學居家長照照護技巧教學－床上洗頭護理.mp4",
+      "t": 250.5,
+      "who": [
+       "cg_m",
+       "patient_m"
+      ],
+      "motion": "the caregiver slides the pillow back under the patient's head, steady camera",
+      "note": "The patient wears no face mask, no eye cover and no ear plugs; the caregiver wears no face mask.",
+      "crop": [
+       0,
+       0,
+       1,
+       0.85
+      ],
+      "patient": "patient_m"
+     }
+    }
+   },
+   "retake": 2,
+   "retakes": {
+    "ins0": 1
+   }
+  },
+  "s11": {
+   "wide": "At the nursing station the male caregiver writes a care record at the counter and a bottle of hand sanitizer stands beside it, while the young female nurse looks on.",
+   "wide_motion": "he writes in the record, the nurse speaks and nods approvingly, then he pumps hand sanitizer onto his hands, gentle camera pan",
+   "pose": {
+    "cg_m": "writing a care record, focused, then rubbing sanitizer on his hands",
+    "nurse_f": "reading the record, smiling with approval"
+   }
+  }
+ }
+}

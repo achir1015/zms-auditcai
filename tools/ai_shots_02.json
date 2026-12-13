@@ -1,0 +1,325 @@
+{
+ "unit": "02",
+ "scenes": {
+  "s1": {
+   "wide": "In a bright hospital ward the elderly woman sits propped up in the bed with a light blue blanket over her lap, looking tired, with a small lotion tube on the bedside cabinet; the young woman stands at the bedside looking concerned, and the young male nurse stands beside her.",
+   "wide_motion": "the young woman speaks worriedly, the nurse nods and gently checks the old woman's face, slow camera push-in, soft daylight",
+   "pose": {
+    "family_f": "standing by the bed, worried, explaining the situation, wearing a beige knit cardigan over a white top exactly like her character sheet",
+    "nurse_m": "standing at the bedside, calm and caring, explaining gently",
+    "patient_f": "propped up in bed on pillows, tired and a little dry-lipped, soft expression"
+   },
+   "retakes": {
+    "family_f": 1
+   }
+  },
+  "s2": {
+   "wide": "At the hand-washing sink the female caregiver supervises while the male caregiver washes his hands with soap; a toothbrush, a mouthwash bottle and a tray of supplies sit on the counter.",
+   "wide_motion": "the male caregiver rubs soapy hands under running water and then lines up the toothbrush and mouthwash on the tray, the female caregiver points and nods, slow camera push-in",
+   "pose": {
+    "cg_f": "pointing at the supplies tray, patient and instructive",
+    "cg_m": "holding a toothbrush and listing supplies, attentive and satisfied"
+   },
+   "inserts": {
+    "1": {
+     "ref": {
+      "file": "3 口腔護理技術.mp4",
+      "start": 33.5,
+      "end": 40.5,
+      "crop": [
+       0.06,
+       0.07,
+       0.86,
+       0.74
+      ]
+     }
+    },
+    "2": {
+     "ref": {
+      "file": "3 口腔護理技術.mp4",
+      "start": 36.0,
+      "end": 41.0,
+      "crop": [
+       0.25,
+       0.02,
+       0.6,
+       0.6
+      ]
+     }
+    }
+   }
+  },
+  "s3": {
+   "wide": "In the bright ward the male caregiver bends politely beside the bed and looks at the identity wristband on the elderly woman's wrist; she sits propped up on pillows in the bed.",
+   "wide_motion": "he gently lifts her wrist to read the wristband, she answers with a warm smile, slow camera push-in",
+   "pose": {
+    "cg_m": "bending politely by the bed, reading a patient wristband, kind",
+    "patient_f": "propped up in bed on pillows, answering clearly with a gentle smile"
+   }
+  },
+  "s4": {
+   "wide": "In the ward the male caregiver cranks up the head of the bed so the elderly woman sits upright against pillows, while the young woman tucks a pillow behind the old woman's back; a clean towel bib lies ready on the blanket. The patient in the bed is a very old Taiwanese grandmother, about 80, with grey hair in a low bun, wrinkled face, in a white hospital gown with a small blue pattern; she is NOT a young woman. Exactly one man (the male caregiver of image 2, in the orange vest) and exactly one young woman (image 3, beige cardigan) are standing at the bed; the caregiver is a MAN.",
+   "wide_motion": "the head of the bed rises slowly, the young woman places a pillow behind the old woman, the caregiver lays a towel bib under her chin, slow camera push-in",
+   "pose": {
+    "cg_m": "standing at the bedside adjusting the bed, gentle and reassuring, holding a towel bib",
+    "family_f": "leaning over the bed placing a pillow behind the grandmother's back, caring",
+    "cg_f": "standing nearby with a supportive nod, warm and experienced",
+    "patient_f": "sitting upright in bed on pillows, comfortable and trusting"
+   },
+   "inserts": {
+    "0": {
+     "ref": {
+      "file": "口腔護理.mp4",
+      "start": 95.5,
+      "end": 100.0,
+      "crop": [
+       0.3,
+       0.0,
+       0.7,
+       0.78
+      ],
+      "mannequin": true,
+      "who": [
+       "cg_m",
+       "patient_f"
+      ],
+      "inpaint": true
+     }
+    },
+    "2": {
+     "ref": {
+      "file": "口腔護理.mp4",
+      "start": 101.0,
+      "end": 104.0,
+      "crop": [
+       0.33,
+       0.4,
+       0.6,
+       0.45
+      ]
+     }
+    }
+   },
+   "retake": 3
+  },
+  "s5": {
+   "wide": "In the ward the elderly woman sits upright in bed with a towel bib under her chin, and the male caregiver holds a small kidney-shaped basin gently against her cheek.",
+   "wide_motion": "the caregiver adjusts the curved basin snugly under her cheek and asks if it is comfortable, she nods and smiles, slow camera push-in",
+   "pose": {
+    "cg_m": "He holds the small basin down at chest height with both hands and talks; nothing near his mouth, he is not drinking or tasting anything.",
+    "cg_f": "standing beside him pointing at the basin, firm but kind",
+    "patient_f": "sitting upright in bed with a towel bib, comfortable, smiling slightly"
+   },
+   "inserts": {
+    "1": {
+     "svg": "u02_basin"
+    }
+   },
+   "retakes": {
+    "cg_m": 2
+   }
+  },
+  "s6": {
+   "wide": "In the ward the elderly woman sits upright in bed with a towel bib, the male caregiver holds a gauze-wrapped tongue depressor, and the young male nurse stands beside him guiding him with a hand gesture. The patient in the bed is a very old Taiwanese grandmother, about 80, with grey hair in a low bun, wrinkled face, in a white hospital gown with a small blue pattern; she is NOT a young woman.",
+   "wide_motion": "the caregiver dips the gauze swab in water and gently moves it toward the side of her mouth while the nurse points and watches, slow camera push-in",
+   "pose": {
+    "cg_m": "holding a moistened gauze swab carefully, focused and gentle",
+    "nurse_m": "pointing guidance with one hand, patient but firm, shaking head slightly at the wrong way, the only person in this shot besides the patient, no other nurse",
+    "patient_f": "sitting upright in bed, calm and trusting, mouth slightly open"
+   },
+   "inserts": {
+    "1": {
+     "svg": "u02_tongue"
+    },
+    "0": {
+     "ref": {
+      "file": "3 口腔護理技術.mp4",
+      "start": 131.0,
+      "end": 135.5,
+      "crop": [
+       0.0,
+       0.08,
+       0.85,
+       0.72
+      ]
+     }
+    },
+    "2": {
+     "ref": {
+      "file": "3 口腔護理技術.mp4",
+      "start": 161.0,
+      "end": 164.8,
+      "crop": [
+       0.05,
+       0.12,
+       0.85,
+       0.7
+      ],
+      "mannequin": true,
+      "who": [
+       "patient_f"
+      ],
+      "note": "Extreme close-up of the real elderly woman's mouth and lips; only the caregiver's gloved hands with the tool are visible."
+     }
+    }
+   },
+   "retakes": {
+    "nurse_m": 1
+   },
+   "retake": 1
+  },
+  "s7": {
+   "wide": "In a clean hospital bathroom the male caregiver stands at the sink holding a toothbrush and a cup of water, beside the elderly woman who sits on a shower chair wearing a hospital gown and a towel bib. Only two people: the male caregiver in the orange vest and the grey-haired grandmother; no other woman, no second caregiver, setting is the bathroom, not the ward.",
+   "wide_motion": "she rinses her mouth with water from the cup, then the caregiver gently brushes her teeth with a soft toothbrush, slow camera push-in",
+   "pose": {
+    "cg_m": "holding a soft toothbrush and a cup, gentle and patient",
+    "cg_f": "standing in the doorway giving a reassuring nod, experienced",
+    "patient_f": "sitting on a chair with a towel bib, cooperative and calm"
+   },
+   "inserts": {
+    "1": {
+     "ref": {
+      "file": "口腔護理.mp4",
+      "start": 133.0,
+      "end": 141.0,
+      "crop": [
+       0.26,
+       0.05,
+       0.74,
+       0.76
+      ]
+     }
+    },
+    "2": {
+     "svg": "u02_brush"
+    },
+    "0": {
+     "ref": {
+      "file": "口腔護理.mp4",
+      "start": 151.5,
+      "end": 156.0,
+      "crop": [
+       0.08,
+       0.0,
+       0.92,
+       0.82
+      ],
+      "mannequin": true,
+      "who": [
+       "cg_m",
+       "patient_f"
+      ]
+     }
+    },
+    "3": {
+     "ref": {
+      "file": "3 口腔護理技術.mp4",
+      "start": 177.0,
+      "end": 190.0,
+      "crop": [
+       0.0,
+       0.1,
+       0.92,
+       0.7
+      ],
+      "mannequin": true,
+      "who": [
+       "patient_f"
+      ],
+      "note": "Extreme close-up of the real elderly woman's mouth and lips; only the caregiver's gloved hands with the tool are visible."
+     }
+    }
+   },
+   "retake": 1
+  },
+  "s8": {
+   "wide": "In the ward the female caregiver holds a cotton swab and a cup of water beside the elderly woman who lies propped in bed with a towel bib; a straw and a small tray sit on the bedside cabinet.",
+   "wide_motion": "she gently wipes the inside of the old woman's mouth with a moistened cotton swab and repeats it with a fresh one, slow camera push-in",
+   "pose": {
+    "cg_f": "holding a cotton swab and a straw, explaining calmly and clearly",
+    "cg_m": "standing beside the bed, nodding to show understanding",
+    "patient_f": "lying in bed propped on a pillow, relaxed and trusting"
+   },
+   "inserts": {
+    "1": {
+     "ref": {
+      "file": "口腔護理.mp4",
+      "start": 229.5,
+      "end": 241.5,
+      "crop": [
+       0.4,
+       0.14,
+       0.6,
+       0.62
+      ]
+     }
+    },
+    "0": {
+     "ref": {
+      "file": "3 口腔護理技術.mp4",
+      "start": 164.5,
+      "end": 172.5,
+      "crop": [
+       0.0,
+       0.08,
+       0.86,
+       0.72
+      ],
+      "mannequin": true,
+      "who": [
+       "patient_f"
+      ],
+      "note": "Extreme close-up of the real elderly woman's mouth and lips; only the caregiver's gloved hands with the tool are visible."
+     }
+    }
+   }
+  },
+  "s9": {
+   "wide": "In the ward the male caregiver gently applies lip balm with a small cotton swab to the elderly woman's lips while she sits propped in bed; the young woman stands by the bed smiling. The patient in the bed is a very old Taiwanese grandmother, about 80, with grey hair in a low bun, wrinkled face, in a white hospital gown with a small blue pattern; she is NOT a young woman.",
+   "wide_motion": "he dabs lip balm on her lips with a small cotton swab, she smiles with relief, the young woman nods, slow camera push-in",
+   "pose": {
+    "cg_m": "holding a small cotton swab with lip balm, gentle and attentive",
+    "cg_f": "standing nearby holding a denture cup, friendly and explanatory",
+    "patient_f": "propped up in bed, smiling gratefully, lips moist",
+    "family_f": "standing by the bed, nodding and smiling warmly"
+   },
+   "inserts": {
+    "0": {
+     "ref": {
+      "file": "3 口腔護理技術.mp4",
+      "start": 196.8,
+      "end": 201.8,
+      "crop": [
+       0.36,
+       0.3,
+       0.55,
+       0.55
+      ],
+      "mannequin": true,
+      "who": [
+       "patient_f"
+      ],
+      "note": "Extreme close-up of the real elderly woman's mouth and lips; only the caregiver's gloved hands with the tool are visible."
+     }
+    }
+   },
+   "retake": 1
+  },
+  "s10": {
+   "wide": "At the nursing station the male caregiver writes a care record on a form at the counter while the young male nurse looks over it and points to the lines; a clean basin sits on the counter.",
+   "wide_motion": "the caregiver writes in the record, the nurse points at the items and gives an approving nod, gentle camera pan",
+   "pose": {
+    "cg_m": "writing a care record at the counter, focused and proud",
+    "nurse_m": "reading the record, pointing at it, then smiling with approval"
+   }
+  },
+  "s11": {
+   "wide": "At the nursing station the young male nurse and the female caregiver stand together facing the camera reviewing the key points, with a toothbrush and a care record on the counter.",
+   "wide_motion": "they take turns talking and counting steps on their fingers, then smile at each other, gentle camera arc",
+   "pose": {
+    "nurse_m": "summarizing confidently, friendly",
+    "cg_f": "summarizing warmly, giving a thumbs-up at the end"
+   }
+  }
+ }
+}

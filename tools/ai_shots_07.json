@@ -1,0 +1,158 @@
+{
+ "unit": "07",
+ "scenes": {
+  "s1": {
+   "wide": "The elderly woman sits propped up in the hospital bed looking out the window with longing; the young woman stands beside the bed smiling and about to leave to ask the nurse. The young woman appears only ONCE.",
+   "wide_motion": "the old woman turns her head toward the sunny window, the young woman pats her hand and walks off, slow camera push-in",
+   "pose": {
+    "patient_f": "sitting propped in bed, wistful and hopeful, gazing toward the window",
+    "family_f": "standing by the bed, kind and encouraging, turning to leave"
+   },
+   "retake": 1
+  },
+  "s2": {
+   "wide": "The male caregiver stands at the bedside of the elderly woman who sits propped up in bed; he gently looks at the identity wristband on her wrist.",
+   "wide_motion": "the caregiver lifts her wrist lightly to read the wristband and nods, she answers with a smile, gentle camera move",
+   "pose": {
+    "cg_m": "standing at the bedside, polite and clear, looking at her wristband Only one patient in the whole picture; no other bed with a person, no other woman in a hospital gown.",
+    "patient_f": "sitting propped in bed, cooperative, smiling and answering"
+   },
+   "retakes": {
+    "cg_m": 1
+   }
+  },
+  "s3": {
+   "wide": "At the nursing station counter the male caregiver speaks with the young female nurse who holds a chart.",
+   "wide_motion": "the nurse looks at the chart and explains, the caregiver listens and nods, gentle camera pan",
+   "pose": {
+    "cg_m": "standing at the counter, respectful, asking a question, then nodding",
+    "nurse_f": "holding a chart, calm and professional, giving advice"
+   }
+  },
+  "s4": {
+   "wide": "In the ward the male caregiver in the orange vest stands at the bedside of the elderly woman, a bedpan stands on the cabinet.",
+   "wide_motion": "the caregiver bends slightly to ask her kindly, she smiles and nods, the young woman nods, gentle camera push-in",
+   "pose": {
+    "cg_m": "standing at the bedside, kind and attentive, asking politely",
+    "patient_f": "sitting propped in bed, amused, nodding",
+    "family_f": "standing beside the bed, agreeable, smiling"
+   },
+   "retake": 3,
+   "wide_refs": [
+    "cg_m"
+   ]
+  },
+  "s5": {
+   "wide": "In the ward the male caregiver parks a wheelchair at the foot of the bed, its backrest level with the foot end of the bed, facing toward the bedside table at a 45-degree angle to the bed, and the young female nurse checks the wheels and the bed.",
+   "wide_motion": "the caregiver parks the wheelchair at the foot of the bed at a 45-degree angle and locks the wheel brake, lifts the footrests up, the nurse points to check, gentle camera pan",
+   "pose": {
+    "cg_m": "standing beside a wheelchair, a bit unsure then understanding, hand on the wheel lock",
+    "nurse_f": "standing at the foot of the bed, teaching, pointing at the wheelchair"
+   },
+   "inserts": {
+    "2": {
+     "svg": "u07_wheelchair"
+    },
+    "3": {
+     "svg": "u07_brake"
+    },
+    "4": {
+     "svg": "u07_wheelchair"
+    }
+   }
+  },
+  "s6": {
+   "wide": "In the ward the male caregiver stands at the foot of the bed folding the blanket into neat fan folds while the elderly woman sits propped up in bed watching curiously.",
+   "wide_motion": "the caregiver folds the blanket in fan pleats down toward the foot of the bed, she watches, gentle camera push-in",
+   "pose": {
+    "cg_m": "standing at the bed, friendly, folding the blanket in neat fan folds",
+    "patient_f": "sitting propped in bed, curious, tilting her head"
+   },
+   "inserts": {
+    "0": {
+     "svg": "u07_fanfold"
+    }
+   }
+  },
+  "s7": {
+   "wide": "In the ward the elderly woman lies on her side in bed with the head of the bed rising slowly, covered with the blanket; the male caregiver stands at the bedside beside the raised side rail.",
+   "wide_motion": "the caregiver helps her turn to rest on her side, raises the side rail and turns the bed crank to raise the head of the bed slowly, gentle camera push-in",
+   "pose": {
+    "cg_m": "standing at the bedside, gentle and careful, hand on the bed crank or side rail",
+    "patient_f": "lying in bed propped on a pillow, relaxed, calm expression"
+   }
+  },
+  "s8": {
+   "wide": "In the ward the elderly woman sits on the edge of the bed with her feet hanging down and wearing a cardigan; the male caregiver stands close beside her supporting her, slippers on the floor, the young female nurse stands nearby, a clock on the wall.",
+   "wide_motion": "the caregiver lowers the side rail and supports her shoulder as she sits up and lets her feet hang down, he puts slippers on her feet, the nurse explains, gentle camera arc",
+   "pose": {
+    "cg_m": "standing beside her at the bed edge, supportive and patient",
+    "patient_f": "sitting on the edge of the bed, a little impatient, slightly smiling, rubbing her knee Only one patient in the whole picture; no other bed with a person, no other woman in a hospital gown. The background behind her is an empty wall and window; the neighbouring bed is empty.",
+    "nurse_f": "standing nearby, explaining calmly, hands clasped"
+   },
+   "inserts": {
+    "0": {
+     "ref": {
+      "file": "【片段】照護基本功 -抱病人上下床和移位 教學影片.mp4",
+      "start": 73.8,
+      "end": 81.0,
+      "crop": [
+       0.09,
+       0.38,
+       0.48,
+       0.48
+      ]
+     }
+    },
+    "1": {
+     "ref": {
+      "file": "【片段】照護基本功 -抱病人上下床和移位 教學影片.mp4",
+      "start": 92.3,
+      "end": 98.6,
+      "crop": [
+       0.2,
+       0.08,
+       0.7,
+       0.7
+      ]
+     }
+    }
+   },
+   "retakes": {
+    "patient_f": 2
+   }
+  },
+  "s9": {
+   "wide": "In the ward the elderly woman sits in the wheelchair beside the bed, the male caregiver crouches beside her lowering the footrests, the young female nurse stands watching; a drip stand stands beside the wheelchair.",
+   "wide_motion": "the caregiver lowers the footrests and places her feet flat on them, checks that the drip tubing is straight, the nurse nods, gentle camera pan",
+   "pose": {
+    "cg_m": "crouching beside the wheelchair, attentive, hand on the footrest or drip tubing",
+    "nurse_f": "standing by, approving smile, nodding"
+   }
+  },
+  "s10": {
+   "wide": "In a sunny lounge by the large window the elderly woman sits in the wheelchair in the warm sunlight, the male caregiver stands beside her and the young woman stands behind smiling, a call bell in her hand.",
+   "wide_motion": "the old woman turns her face toward the sunshine and smiles, the caregiver bends to ask kindly, the young woman smiles warmly, slow camera push-in",
+   "pose": {
+    "cg_m": "standing beside the wheelchair, caring, bending slightly to ask",
+    "patient_f": "sitting in the wheelchair in warm sunlight, happy, eyes bright Only one patient in the whole picture; no other bed with a person, no other woman in a hospital gown.",
+    "family_f": "standing behind the wheelchair, touched and smiling, wearing the beige knit cardigan over a cream top exactly like the reference"
+   },
+   "retakes": {
+    "patient_f": 1,
+    "family_f": 1
+   }
+  },
+  "s11": {
+   "wide": "At the nursing station counter the young female nurse stands with a chart explaining to the male caregiver who holds a record sheet.",
+   "wide_motion": "the nurse points down the chart, the caregiver nods and writes, gentle camera pan",
+   "pose": {
+    "nurse_f": "holding a chart, explaining the key points, one finger raised, she is the only nurse in the frame, alone",
+    "cg_m": "holding a record sheet, nodding thoughtfully"
+   },
+   "retakes": {
+    "nurse_f": 1
+   }
+  }
+ }
+}

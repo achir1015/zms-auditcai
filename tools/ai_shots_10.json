@@ -1,0 +1,187 @@
+{
+ "unit": "10",
+ "scenes": {
+  "s1": {
+   "wide": "The elderly man lies on his side in the hospital bed at night under the blanket, coughing weakly; the young man stands at the bedside looking anxious and the young male nurse stands on the other side calmly raising a hand to slow him down.",
+   "wide_motion": "the young man lifts his hand as if to pat hard, the nurse gently stops his wrist, the old man coughs softly, slow push-in, warm lamp glow",
+   "pose": {
+    "family_m": "standing by the bed at night, anxious and eager, hand raised",
+    "nurse_m": "standing at the bedside at night, calm and explaining, one hand raised in a gentle stop gesture"
+   },
+   "retake": 2,
+   "retakes": {
+    "nurse_m": 1
+   }
+  },
+  "s2": {
+   "wide": "The male caregiver stands at the bedside checking the identity wristband on the elderly man's wrist, who lies propped on a pillow under the blanket; the female caregiver stands on the other side watching and nodding. Each person appears only once; there is only one female caregiver.",
+   "wide_motion": "the male caregiver rubs hand sanitizer on his hands then gently reads the wristband, the old man smiles and speaks, gentle camera pan",
+   "pose": {
+    "cg_f": "standing at the bedside, kind and instructing like a mentor",
+    "cg_m": "standing at the bedside after cleaning his hands, polite and attentive",
+    "patient_m": "lying in bed propped on a pillow under the blanket, friendly and a little curious"
+   },
+   "retake": 1
+  },
+  "s3": {
+   "wide": "In the utility room the female caregiver points at a basin of water on the counter while the male caregiver holds a thermometer over the basin.",
+   "wide_motion": "the male caregiver dips the thermometer into the basin of water and reads it, the female caregiver nods, gentle camera push-in",
+   "pose": {
+    "cg_f": "pointing at the basin, firm but kind",
+    "cg_m": "holding a thermometer, first a bit careless then satisfied"
+   },
+   "inserts": {
+    "1": {
+     "svg": "u10_basin"
+    }
+   }
+  },
+  "s4": {
+   "wide": "In the ward the male caregiver pulls a privacy curtain around the bed while the elderly man lies in bed under the blanket; the young male nurse stands at the foot of the bed watching approvingly.",
+   "wide_motion": "the caregiver slides the curtain closed around the bed and adjusts the bed height with the control, slow camera pan",
+   "pose": {
+    "cg_m": "standing beside the bed holding the curtain edge, considerate",
+    "patient_m": "lying in bed propped on a pillow under the blanket, grateful",
+    "nurse_m": "standing near the bed, pleased and nodding"
+   }
+  },
+  "s5": {
+   "wide": "The male caregiver stands at the bedside with the side rail lowered on his side, the elderly man lies on his side facing away toward the edge of the bed covered by a sheet, and the female caregiver stands at the other side guiding.",
+   "wide_motion": "the caregiver gently helps the old man turn onto his side near the bed edge, the female caregiver supports a pillow behind him, slow camera move",
+   "pose": {
+    "cg_m": "bending slightly at the bedside, gentle and careful",
+    "cg_f": "standing at the bedside, instructing and nodding",
+    "patient_m": "lying on his side in bed covered by a sheet, relaxed and breathing easier"
+   },
+   "inserts": {
+    "0": {
+     "swap": {
+      "file": "12 背部護理.mp4",
+      "t": 57.5,
+      "crop": [
+       0.15,
+       0.22,
+       0.63,
+       0.63
+      ],
+      "who": [
+       "cg_m",
+       "patient_m"
+      ],
+      "motion": "the caregiver lowers the near bed rail beside the elderly man lying under the blanket, slow push-in",
+      "patient": "patient_m"
+     }
+    }
+   }
+  },
+  "s6": {
+   "wide": "The male caregiver holds a large bath towel over the elderly man who lies on his side in bed fully covered by the towel and sheet; the female caregiver raises a hand to stop him.",
+   "wide_motion": "the female caregiver lifts a hand to pause, the male caregiver spreads the large towel over the old man to keep him fully covered, gentle camera push-in",
+   "pose": {
+    "cg_m": "holding a large towel, apologetic and realising",
+    "cg_f": "raising a hand in a stop gesture, patient and firm",
+    "patient_m": "lying on his side covered by a sheet and towel, relieved and smiling"
+   },
+   "inserts": {
+    "1": {
+     "ref": {
+      "file": "12 背部護理.mp4",
+      "start": 91.4,
+      "end": 94.6,
+      "crop": [
+       0.05,
+       0.13,
+       0.7,
+       0.7
+      ]
+     }
+    }
+   }
+  },
+  "s7": {
+   "wide": "The male caregiver wraps a damp towel around his hand and wipes the upper back area of the elderly man, who lies on his side covered from neck to hips by a large bath towel and a sheet; the young male nurse watches from the other side of the bed.",
+   "wide_motion": "the caregiver's towel-wrapped hand wipes slowly in long strokes over the towel-covered back from neck to lower back, the old man relaxes, gentle camera pan",
+   "pose": {
+    "cg_m": "focused, wiping with a towel-wrapped hand",
+    "patient_m": "lying on his side in bed covered by a bath towel and sheet, relaxed and comfortable",
+    "nurse_m": "standing at the bedside, nodding in approval"
+   },
+   "inserts": {
+    "0": {
+     "ref": {
+      "file": "12 背部護理.mp4",
+      "start": 110.5,
+      "end": 118.3,
+      "crop": [
+       0.1,
+       0.07,
+       0.74,
+       0.74
+      ]
+     }
+    }
+   }
+  },
+  "s8": {
+   "wide": "The female caregiver demonstrates a gentle hand massage motion over the sheet-covered back of the elderly man lying on his side, while the male caregiver stands beside her learning, a bottle of lotion on the bedside cabinet.",
+   "wide_motion": "the female caregiver's hands glide in slow strokes along the towel-covered back, then a cupped hand pats lightly over the bath towel, the male caregiver imitates in the air, gentle camera pan",
+   "pose": {
+    "cg_f": "explaining while demonstrating a gentle hand motion, patient and clear",
+    "cg_m": "watching closely, cupping his own hand in a small gesture"
+   },
+   "inserts": {
+    "0": {
+     "svg": "u10_stroke"
+    },
+    "3": {
+     "svg": "u10_cup"
+    }
+   }
+  },
+  "s9": {
+   "wide": "The young male nurse explains beside the bed while the young man listens; the elderly man lies resting on his side covered by the blanket, and a wall clock is visible.",
+   "wide_motion": "the nurse shows a gentle stroking motion in the air with his open hand and points to the clock, the young man nods, slow camera push-in",
+   "pose": {
+    "nurse_m": "standing at the bedside, serious and explaining, one hand gesturing",
+    "family_m": "standing by the bed, listening and understanding, nodding"
+   },
+   "inserts": {
+    "2": {
+     "ref": {
+      "file": "【翻身拍背全攻略】褥瘡、痰咳不出？都是因為沒做這件事！.mp4",
+      "start": 197.0,
+      "end": 201.6,
+      "crop": [
+       0.14,
+       0.1,
+       0.66,
+       0.66
+      ]
+     }
+    },
+    "4": {
+     "svg": "u10_avoid"
+    }
+   }
+  },
+  "s10": {
+   "wide": "At the nursing station the male caregiver stands with a record sheet in his hand while the young male nurse beside him points at it; a basin sits on the counter.",
+   "wide_motion": "the male caregiver writes on the record sheet and the nurse nods, gentle camera push-in",
+   "pose": {
+    "cg_m": "holding a pen and a record sheet, diligent",
+    "nurse_m": "standing at the counter, approving and emphasising with a finger"
+   },
+   "retakes": {
+    "nurse_m": 1
+   }
+  },
+  "s11": {
+   "wide": "In the sunny lounge the young male nurse and the female caregiver sit on a bench reviewing a record sheet together.",
+   "wide_motion": "they take turns speaking and nodding, the nurse points at the sheet, gentle camera pan",
+   "pose": {
+    "nurse_m": "sitting on a bench holding a record sheet, summarizing calmly",
+    "cg_f": "sitting on a bench, answering confidently with a smile"
+   }
+  }
+ }
+}

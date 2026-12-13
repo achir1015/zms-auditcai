@@ -1,0 +1,253 @@
+{
+ "unit": "09",
+ "scenes": {
+  "s1": {
+   "wide": "The elderly woman lies on her back in the hospital bed under the blanket with a pillow beside her, looking uncomfortable; the young woman stands at the bedside pointing worriedly toward the elderly woman's back area over the blanket and the young female nurse stands on the other side.",
+   "wide_motion": "the young woman gestures worriedly, the nurse smiles reassuringly and puts a gentle hand on the blanket by the old woman's shoulder, slow camera push-in",
+   "pose": {
+    "family_f": "standing at the bedside, worried, pointing at the bed gently",
+    "nurse_f": "standing at the bedside, calm and reassuring, gentle explaining"
+   }
+  },
+  "s2": {
+   "wide": "At the hand-washing sink the male caregiver stands next to the female caregiver who raises a hand to stop him; hand soap and hand rub are on the wall.",
+   "wide_motion": "the female caregiver shakes her head kindly, then shows him how to wash, he washes hands with soap under running water rubbing palms and fingers, gentle camera push-in",
+   "pose": {
+    "cg_m": "standing at the sink, eager and a little sheepish, then nodding",
+    "cg_f": "standing at the sink, raising a hand, firm but kind, teaching"
+   },
+   "inserts": {
+    "2": {
+     "ref": {
+      "file": "如何協助病人翻身.mp4",
+      "start": 47.0,
+      "end": 50.6,
+      "crop": [
+       0.1,
+       0.05,
+       0.45,
+       0.45
+      ]
+     }
+    }
+   }
+  },
+  "s3": {
+   "wide": "Behind the privacy curtain the male caregiver stands at the bedside checking the wristband of the elderly woman who lies in bed under the blanket; the female caregiver stands at the foot of the bed watching with a raised side rail.",
+   "wide_motion": "the caregiver gently reads the wristband, draws the privacy curtain closed and then lowers the bed to a comfortable working height, the female caregiver nods, smooth camera follow",
+   "pose": {
+    "cg_m": "standing at the bedside, polite, looking at her wristband",
+    "patient_f": "lying in bed propped on a pillow, friendly, answering",
+    "cg_f": "standing at the foot of the bed, approving, nodding"
+   },
+   "retakes": {
+    "cg_f": 1
+   }
+  },
+  "s4": {
+   "wide": "In the ward the male caregiver stands at the right side of the bed with a side rail lowered while the elderly woman lies on her back under the blanket, the female caregiver stands at the foot of the bed; a pillow is ready.",
+   "wide_motion": "the caregiver helps the old woman move toward the right edge of the bed under the blanket, crosses her legs gently and raises the side rail, the female caregiver nods, gentle camera arc",
+   "pose": {
+    "cg_m": "standing at the right side of the bed, concentrating, hand on the side rail",
+    "cg_f": "standing at the foot of the bed, teaching, nodding"
+   },
+   "inserts": {
+    "0": {
+     "swap": {
+      "file": "如何協助病人翻身.mp4",
+      "t": 88.5,
+      "crop": [
+       0.13,
+       0.1,
+       0.74,
+       0.74
+      ],
+      "who": [
+       "cg_m",
+       "patient_f"
+      ],
+      "motion": "the caregiver stands at the patient's right side and lowers the right bed rail, the patient lies on her back, slow push-in",
+      "patient": "patient_f"
+     }
+    },
+    "1": {
+     "swap": {
+      "file": "如何協助病人翻身.mp4",
+      "t": 97.0,
+      "crop": [
+       0.13,
+       0.05,
+       0.74,
+       0.74
+      ],
+      "who": [
+       "cg_m",
+       "patient_f"
+      ],
+      "motion": "the caregiver bends over and slides the patient's upper body toward the right edge of the bed, slow steady movement",
+      "patient": "patient_f"
+     }
+    },
+    "2": {
+     "ref": {
+      "file": "如何協助病人翻身.mp4",
+      "start": 157.3,
+      "end": 159.2,
+      "crop": [
+       0.15,
+       0.12,
+       0.56,
+       0.56
+      ]
+     }
+    },
+    "3": {
+     "svg": "u09_cross_left"
+    }
+   }
+  },
+  "s5": {
+   "wide": "In the ward the male caregiver stands at the left side of the bed supporting the elderly woman, who is being gently turned onto her side under the blanket; a pillow is placed behind her back and the female caregiver places a pillow under her bent upper leg.",
+   "wide_motion": "the caregiver supports her shoulder and hip gently and turns her slowly onto her side, the female caregiver places a pillow behind her back and another under her bent upper leg, the side rail is raised, slow camera arc",
+   "pose": {
+    "cg_m": "standing at the bedside, gentle and focused, hands supporting the blanket",
+    "cg_f": "standing at the bedside holding a pillow, instructing calmly",
+    "patient_f": "lying on her side in bed under the blanket, relaxed and comfortable, smiling"
+   },
+   "inserts": {
+    "0": {
+     "ref": {
+      "file": "如何協助病人翻身.mp4",
+      "start": 134.4,
+      "end": 137.6,
+      "crop": [
+       0.16,
+       0.12,
+       0.68,
+       0.68
+      ]
+     }
+    },
+    "2": {
+     "ref": {
+      "file": "如何協助病人翻身.mp4",
+      "start": 187.4,
+      "end": 189.7,
+      "crop": [
+       0.15,
+       0.15,
+       0.6,
+       0.6
+      ]
+     }
+    },
+    "3": {
+     "ref": {
+      "file": "如何協助病人翻身.mp4",
+      "start": 194.5,
+      "end": 200.5,
+      "crop": [
+       0.22,
+       0.3,
+       0.53,
+       0.53
+      ]
+     }
+    }
+   }
+  },
+  "s6": {
+   "wide": "In the ward the male caregiver stands at the left side of the bed with a side rail lowered, the elderly woman lies on her back under the blanket, the female caregiver stands at the foot of the bed pointing at the correct side.",
+   "wide_motion": "the female caregiver gestures to the left side, the caregiver moves to the correct side, lowers the left side rail and prepares the old woman, gentle camera pan",
+   "pose": {
+    "cg_m": "standing at the bedside, unsure then understanding, hand on the side rail",
+    "cg_f": "standing at the foot of the bed, explaining with a gesture, patient and kind"
+   },
+   "inserts": {
+    "3": {
+     "svg": "u09_cross_right"
+    }
+   }
+  },
+  "s7": {
+   "wide": "In the ward the male caregiver stands at the right side of the bed supporting the elderly woman who is being gently turned onto her right side under the blanket with a pillow at her back and another under her bent upper leg; the young female nurse stands at the foot of the bed watching.",
+   "wide_motion": "the caregiver supports her shoulder and hip and turns her slowly onto her right side, places a pillow behind her back and raises the side rail, the nurse nods, slow camera arc",
+   "pose": {
+    "cg_m": "standing at the bedside, concentrating, hands supporting the blanket gently",
+    "nurse_f": "standing at the foot of the bed, approving, nodding"
+   },
+   "inserts": {
+    "1": {
+     "svg": "u09_lateral_right"
+    }
+   }
+  },
+  "s8": {
+   "wide": "In the ward the young female nurse stands at the bedside holding a pillow, explaining to the male caregiver while the elderly woman lies tilted on her side under the blanket with pillows behind her back.",
+   "wide_motion": "the nurse demonstrates with her hands the slanted angle and tucks a pillow behind the old woman's back, the caregiver listens and nods, gentle camera push-in",
+   "pose": {
+    "nurse_f": "standing at the bedside holding a pillow, teaching, making an angle gesture with her hand",
+    "cg_m": "standing at the bedside, asking a question, then understanding"
+   },
+   "inserts": {
+    "2": {
+     "svg": "u09_tilt"
+    },
+    "3": {
+     "ref": {
+      "file": "如何協助病人翻身.mp4",
+      "start": 211.3,
+      "end": 217.3,
+      "crop": [
+       0.14,
+       0.0,
+       0.72,
+       0.72
+      ]
+     }
+    }
+   }
+  },
+  "s9": {
+   "wide": "In the ward the female caregiver stands at the head of the bed placing a pillow under the head of the elderly woman who lies on her back under the blanket; the male caregiver stands at the other side of the bed.",
+   "wide_motion": "the female caregiver slips a pillow under the old woman's head and shoulders, slides her hand gently under the neck area to check for gaps, the male caregiver checks the lower back area over the blanket and nods, gentle camera pan",
+   "pose": {
+    "cg_f": "standing at the head of the bed, gently checking support, instructing",
+    "cg_m": "standing at the other side of the bed, learning, nodding"
+   },
+   "inserts": {
+    "1": {
+     "svg": "u09_supine"
+    }
+   }
+  },
+  "s10": {
+   "wide": "In the ward the female caregiver stands at the foot of the bed placing small pillows under the knees and calves of the elderly woman who lies on her back under the blanket; the male caregiver helps from the other side.",
+   "wide_motion": "the female caregiver slides a small pillow under the knees over the blanket, the male caregiver places one under the calves, then they place pillows beside her feet, the old woman smiles, slow camera arc",
+   "pose": {
+    "cg_f": "standing at the foot of the bed holding a small pillow, kind, explaining",
+    "cg_m": "standing at the other side of the bed holding a small pillow, nodding",
+    "patient_f": "lying in bed under the blanket, comfortable, smiling gratefully"
+   }
+  },
+  "s11": {
+   "wide": "At the nursing station counter the male caregiver uses hand rub and the young female nurse stands beside him with a chart while he writes on a record sheet.",
+   "wide_motion": "the caregiver rubs his hands with hand rub then writes on the record sheet, the nurse nods and points at the chart, gentle camera pan",
+   "pose": {
+    "cg_m": "standing at the counter, holding a pen and record sheet, determined",
+    "nurse_f": "standing beside him holding a chart, instructing, nodding"
+   },
+   "retakes": {
+    "nurse_f": 2
+   }
+  },
+  "s12": {
+   "wide": "At the nursing station counter the young female nurse stands with a chart explaining to the female caregiver who holds a record sheet and listens.",
+   "wide_motion": "the nurse points down the chart while the caregiver nods and adds comments, gentle camera pan",
+   "pose": {
+    "nurse_f": "holding a chart, explaining the key points, one finger raised",
+    "cg_f": "holding a record sheet, thoughtful, nodding, adding a point"
+   }
+  }
+ }
+}

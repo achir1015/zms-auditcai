@@ -1,0 +1,119 @@
+{
+ "unit": "01",
+ "scenes": {
+  "s1": {
+   "wide": "The elderly man lies in the hospital bed on his back under the blanket, eyes half closed, looking feverish and tired; the young man stands at the bedside looking worried at him.",
+   "wide_motion": "the young man leans closer and touches the old man's arm, the old man breathes heavily and turns his head slightly, slow camera push-in, lamp light glows",
+   "pose": {
+    "family_m": "standing by the bed at night, worried, pleading",
+    "nurse_f": "standing at the bedside at night, calm and reassuring, holding an ice pack, wearing light blue scrubs exactly like her character sheet"
+   },
+   "retakes": {
+    "nurse_f": 1
+   }
+  },
+  "s2": {
+   "wide": "Medium-wide shot at the nursing station counter, camera two meters away at eye level: the female caregiver explains something to the male caregiver while the young nurse stands beside them holding a chart; all three are seen from head to knees with their whole faces visible.",
+   "wide_motion": "they talk and nod, the nurse flips the chart, gentle camera pan",
+   "pose": {
+    "cg_f": "explaining patiently like a mentor",
+    "cg_m": "listening and asking a question, slightly unsure",
+    "nurse_f": "explaining while holding a chart"
+   },
+   "retake": 3
+  },
+  "s3": {
+   "wide": "At the hand-washing sink, the male caregiver holds an ice pack and is about to leave, the female caregiver raises a hand to stop him and points to the sink.",
+   "wide_motion": "the male caregiver puts down the ice pack and washes his hands carefully with hand soap under running water, rubbing palms and fingers",
+   "pose": {
+    "cg_m": "holding an ice pack, embarrassed",
+    "cg_f": "pointing at the sink, firm but kind"
+   }
+  },
+  "s4": {
+   "wide": "In the night ward the male caregiver stands at the bedside and politely checks the identity wristband on the elderly man's wrist while the young man watches from the other side. The patient in the bed is the elderly Taiwanese man with grey hair and glasses in striped pajamas (not a woman, not young).",
+   "wide_motion": "the caregiver gently lifts the old man's wrist and reads the wristband, the old man speaks, the young man nods",
+   "pose": {
+    "cg_m": "bending politely by the bed, reading a patient wristband",
+    "patient_m": "lying in bed propped on the pillow, speaking clearly",
+    "family_m": "standing by the bed, impressed and relieved"
+   },
+   "retake": 2
+  },
+  "s5": {
+   "wide": "In the utility room the male caregiver holds a frosty ice pack in his bare hands, and the female caregiver stops him and holds up a towel.",
+   "wide_motion": "the female caregiver wraps the frosty ice pack in a towel, the male caregiver watches and nods",
+   "pose": {
+    "cg_m": "holding a frosty ice pack, realizing his mistake",
+    "cg_f": "holding a folded towel, serious and caring"
+   },
+   "inserts": {
+    "2": {
+     "svg": "u01_wrap"
+    },
+    "0": {
+     "ref": {
+      "file": "自製尿布冰寶，效果到底好不好？實際DIY試試看就知道！【露營中毒本鋪】.mp4",
+      "start": 161.5,
+      "end": 167.5,
+      "crop": [
+       0.15,
+       0.0,
+       0.75,
+       0.72
+      ]
+     }
+    }
+   }
+  },
+  "s6": {
+   "wide": "In the night ward the female caregiver gently places a towel-wrapped ice pack under the elderly man's armpit as he lies in bed.",
+   "wide_motion": "she gently tucks the towel-wrapped ice pack under his armpit, he relaxes and smiles, slow push-in",
+   "pose": {
+    "cg_f": "leaning over the bed gently, kind smile",
+    "patient_m": "lying in bed, relieved and comfortable"
+   },
+   "inserts": {
+    "2": {
+     "svg": "u01_place"
+    }
+   }
+  },
+  "s7": {
+   "wide": "In the night ward the male caregiver stands beside the bed holding a clipboard and looks up at the wall clock; the elderly grandfather lies in the bed under the blanket. Exactly two people in the room.",
+   "wide_motion": "the clock second hand moves, the caregiver writes on the clipboard and then looks at the old man",
+   "pose": {
+    "cg_m": "holding a clipboard, attentive and caring, alone in frame, no other person visible, empty background",
+    "patient_m": "lying in bed, more comfortable, smiling gratefully"
+   },
+   "retake": 6,
+   "retakes": {
+    "cg_m": 1
+   }
+  },
+  "s8": {
+   "wide": "In the utility room the female caregiver rinses the ice pack in a basin of clean water while the male caregiver holds an alcohol bottle and a cloth.",
+   "wide_motion": "she rinses the ice pack, he wipes its surface with alcohol and puts it back into the small fridge",
+   "pose": {
+    "cg_f": "rinsing an ice pack, teaching",
+    "cg_m": "wiping an ice pack with alcohol, attentive"
+   }
+  },
+  "s9": {
+   "wide": "At the nursing station the male caregiver writes a care record while the young nurse looks over the record and smiles.",
+   "wide_motion": "he writes in the record, she reads it and gives an approving nod",
+   "pose": {
+    "cg_m": "writing a care record at the counter, focused",
+    "nurse_f": "reading the record, smiling with approval"
+   }
+  },
+  "s10": {
+   "wide": "At the nursing station the young nurse and the female caregiver face the camera together reviewing the key points, an ice pack and a record on the counter.",
+   "wide_motion": "they talk to each other and smile, gentle camera arc",
+   "pose": {
+    "nurse_f": "summarizing confidently, friendly",
+    "cg_f": "summarizing warmly, giving a thumbs-up at the end"
+   }
+  }
+ }
+}

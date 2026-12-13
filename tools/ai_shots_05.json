@@ -1,0 +1,188 @@
+{
+ "unit": "05",
+ "scenes": {
+  "s1": {
+   "wide": "In the bright ward the elderly woman lies propped in bed under a light blue blanket looking shy, the young woman stands at the bedside speaking to the female caregiver who smiles reassuringly.",
+   "wide_motion": "the young woman gestures to her grandmother, the caregiver nods kindly and pats the old woman's hand, slow camera push-in, soft daylight",
+   "pose": {
+    "family_f": "standing by the bed, hopeful and polite, asking a favor",
+    "patient_f": "lying in bed propped on a pillow, shy and a little embarrassed",
+    "cg_f": "standing at the bedside, warm and reassuring, nodding"
+   }
+  },
+  "s2": {
+   "wide": "At the hand-washing sink the male caregiver holds a wash basin about to fill it, and the female caregiver stands beside him pointing to the water level; a towel and soap are on the counter.",
+   "wide_motion": "the male caregiver washes his hands, then fills the basin with warm water to about half, the female caregiver points and nods, slow camera push-in",
+   "pose": {
+    "cg_m": "holding a wash basin, asking an honest question, thoughtful",
+    "cg_f": "pointing at the water level in the basin, kind and teaching"
+   },
+   "inserts": {
+    "0": {
+     "ref": {
+      "file": "亞東科技大學居家長照照護技巧教學－床上沐浴.mp4",
+      "start": 79.8,
+      "end": 85.2,
+      "crop": [
+       0.26,
+       0.26,
+       0.56,
+       0.57
+      ]
+     }
+    },
+    "2": {
+     "svg": "u05_basin"
+    },
+    "3": {
+     "ref": {
+      "file": "亞東科技大學居家長照照護技巧教學－床上沐浴.mp4",
+      "start": 362.5,
+      "end": 366.2,
+      "crop": [
+       0.3,
+       0.28,
+       0.62,
+       0.55
+      ]
+     }
+    }
+   }
+  },
+  "s3": {
+   "wide": "In the ward the male caregiver stands at the bedside reading the wristband on the elderly woman's wrist while the young woman watches; the privacy curtain is half drawn.",
+   "wide_motion": "the caregiver reads the wristband, pulls the privacy curtain closed around the bed and adjusts the bed height, slow camera push-in",
+   "pose": {
+    "cg_m": "standing at the bedside reading a wristband, polite, one hand on the curtain",
+    "patient_f": "lying in bed propped on a pillow, answering with a light smile",
+    "cg_f": "standing by the bed pointing to the bed height handle, caring"
+   },
+   "inserts": {
+    "3": {
+     "swap": {
+      "file": "亞東科技大學居家長照照護技巧教學－床上沐浴.mp4",
+      "t": 88.0,
+      "who": [
+       "cg_m",
+       "patient_f"
+      ],
+      "motion": "the caregiver adjusts the bed to a comfortable working height at the bedside, steady camera",
+      "note": "The patient is an elderly woman fully covered by the blanket. The caregiver wears no face mask.",
+      "crop": [
+       0,
+       0,
+       1,
+       0.84
+      ],
+      "mannequin": true
+     }
+    }
+   }
+  },
+  "s4": {
+   "wide": "Behind the curtain the elderly woman lies in bed completely covered by a large bed sheet, only her face visible, while the male caregiver wipes her face with a small warm towel.",
+   "wide_motion": "the caregiver gently wipes her eyes, face and neck with a small warm towel, she smiles and relaxes, slow camera push-in",
+   "pose": {
+    "cg_m": "holding a small towel, gentle and attentive, speaking softly",
+    "cg_f": "standing nearby giving an approving nod",
+    "patient_f": "lying in bed under a sheet, face only, relaxed and comfortable"
+   },
+   "inserts": {
+    "2": {
+     "svg": "u05_face"
+    },
+    "0": {
+     "swap": {
+      "file": "亞東科技大學居家長照照護技巧教學－床上沐浴.mp4",
+      "t": 96.0,
+      "who": [
+       "cg_m",
+       "patient_f"
+      ],
+      "motion": "the caregiver spreads a large bath sheet over the patient and draws the blanket out from underneath it, steady camera",
+      "note": "The patient is an elderly woman, fully covered at all times. The caregiver wears no face mask.",
+      "crop": [
+       0,
+       0,
+       1,
+       0.84
+      ],
+      "mannequin": true
+     }
+    }
+   }
+  },
+  "s5": {
+   "wide": "Behind the curtain the elderly woman lies covered by a large sheet while the male caregiver holds a towel over a basin of warm water with a bar of soap beside it and the female caregiver points to the basin.",
+   "wide_motion": "the male caregiver wrings out a towel over the basin and wipes the old woman's covered arm with a gentle motion, the female caregiver checks the water with her hand, slow camera push-in",
+   "pose": {
+    "cg_m": "holding a towel over a basin, unsure then understanding, polite",
+    "cg_f": "testing the water temperature with her hand, instructive and kind",
+    "patient_f": "lying in bed under a sheet, calm and comfortable"
+   },
+   "inserts": {
+    "0": {
+     "svg": "u05_wash"
+    },
+    "3": {
+     "ref": {
+      "file": "亞東科技大學居家長照照護技巧教學－床上沐浴.mp4",
+      "start": 257.0,
+      "end": 261.8,
+      "crop": [
+       0.28,
+       0.4,
+       0.44,
+       0.43
+      ]
+     }
+    }
+   }
+  },
+  "s6": {
+   "wide": "Behind the curtain the female caregiver explains the order of steps with a large towel in her hands beside the covered elderly woman, while the male caregiver listens holding a basin.",
+   "wide_motion": "the female caregiver points through the steps in sequence and nods, the male caregiver nods back, slow camera push-in",
+   "pose": {
+    "cg_f": "holding a large towel, explaining steps clearly, calm",
+    "patient_f": "lying in bed under a sheet, relaxed",
+    "cg_m": "holding a basin, listening and nodding, understanding"
+   },
+   "inserts": {
+    "0": {
+     "svg": "u05_route"
+    },
+    "1": {
+     "svg": "u05_route"
+    }
+   }
+  },
+  "s7": {
+   "wide": "In the ward the elderly woman sits on the edge of the bed in clean hospital clothes while the male caregiver combs her hair neatly and a folded fresh bed sheet lies on the bedside cabinet.",
+   "wide_motion": "the caregiver combs her hair gently, she smiles and touches her hair, then he lifts the damp bed sheet and replaces it with a fresh one, slow camera push-in",
+   "pose": {
+    "cg_m": "holding a comb, gentle and caring, speaking softly",
+    "patient_f": "sitting on the bed in a clean hospital gown with combed hair, delighted and refreshed"
+   }
+  },
+  "s8": {
+   "wide": "In the ward the elderly woman lies comfortably in bed under a fresh blanket with the side bed rail raised, the male caregiver holds a clipboard at the bedside and the young woman stands smiling beside the bed.",
+   "wide_motion": "the caregiver tucks the blanket, places the call bell on her right, raises the bed rail and writes on a clipboard, the young woman smiles, slow camera push-in",
+   "pose": {
+    "cg_m": "holding a clipboard at the bedside, pleased and attentive",
+    "patient_f": "lying in bed under a fresh blanket, content and relaxed",
+    "family_f": "standing by the bed, smiling gratefully, wearing the beige knit cardigan over a cream top and jeans exactly like the reference"
+   },
+   "retakes": {
+    "family_f": 1
+   }
+  },
+  "s9": {
+   "wide": "At the nursing station the female caregiver and the male caregiver stand together at the counter reviewing a care record, a clipboard in front of them.",
+   "wide_motion": "the female caregiver counts the key steps on her fingers while the male caregiver nods and writes notes, then they smile at each other, gentle camera arc",
+   "pose": {
+    "cg_f": "reviewing points warmly, counting on her fingers, proud of him",
+    "cg_m": "holding a clipboard, nodding with determination"
+   }
+  }
+ }
+}

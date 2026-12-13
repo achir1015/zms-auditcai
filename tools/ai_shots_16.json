@@ -1,0 +1,173 @@
+{
+ "unit": "16",
+ "scenes": {
+  "s1": {
+   "wide": "In the evening ward, the elderly man lies in the hospital bed under the blanket, calm and smiling; the young man stands anxiously at the bedside and the young female nurse stands opposite him; a clear drainage bag hangs on the bed frame below the mattress.",
+   "wide_motion": "the worried young man points toward the drainage bag, the nurse explains reassuringly with open hands, the old man pats the young man's hand, slow camera push-in with warm light",
+   "pose": {
+    "family_m": "standing by the bed, anxious and worried, asking a question",
+    "nurse_f": "standing by the bed, calm and reassuring",
+    "patient_m": "lying in bed propped on a pillow, gentle and reassuring smile"
+   }
+  },
+  "s2": {
+   "wide": "In a clean utility room, the male caregiver arranges gloves, sterile cotton swabs, two small bottles, a bedpan and a waterproof pad on a trolley while the young female nurse watches and quizzes him.",
+   "wide_motion": "the caregiver lists the items and places each one on the trolley, the nurse nods and smiles, gentle camera pan",
+   "pose": {
+    "nurse_f": "standing by the trolley, teacher-like, asking a question",
+    "cg_m": "arranging supplies on a trolley, confident and orderly"
+   },
+   "inserts": {
+    "3": {
+     "ref": {
+      "file": "亞東科技大學居家長照照護技巧教學－尿管照護.mp4",
+      "start": 58,
+      "end": 61.8,
+      "crop": [
+       0.14,
+       0.15,
+       0.72,
+       0.72
+      ]
+     }
+    },
+    "1": {
+     "ref": {
+      "file": "亞東科技大學居家長照照護技巧教學－尿管照護.mp4",
+      "start": 53.5,
+      "end": 58.3,
+      "crop": [
+       0.3,
+       0.04,
+       0.44,
+       0.44
+      ]
+     }
+    }
+   }
+  },
+  "s3": {
+   "wide": "At the hand-washing sink, the male caregiver with a supply trolley washes his hands with soap under running water while the young female nurse stands beside him holding a patient wristband card.",
+   "wide_motion": "the caregiver rubs soap on his palms and between his fingers, the nurse nods and talks to him, gentle camera push-in",
+   "pose": {
+    "cg_m": "washing his hands at the sink, careful and focused",
+    "nurse_f": "standing at the sink, supportive, nodding"
+   },
+   "inserts": {
+    "1": {
+     "ref": {
+      "file": "亞東科技大學居家長照照護技巧教學－尿管照護.mp4",
+      "start": 67,
+      "end": 76.5,
+      "crop": [
+       0.2,
+       0.1,
+       0.7,
+       0.7
+      ]
+     }
+    }
+   }
+  },
+  "s4": {
+   "wide": "In the ward, the elderly man lies in bed with the blanket up to his chest; the male caregiver stands at the bedside checking his wristband while pulling a privacy curtain across; the young man steps toward the curtain edge to wait outside.",
+   "wide_motion": "the caregiver reads the wristband and then draws the privacy curtain, the young man nods and steps outside the curtain, slow camera push-in",
+   "pose": {
+    "cg_m": "at the bedside, polite and gentle, checking the wristband",
+    "patient_m": "lying in bed propped on a pillow, smiling kindly",
+    "family_m": "standing near the curtain, cooperative and respectful"
+   }
+  },
+  "s5": {
+   "wide": "Inside the privacy curtain, the elderly man lies in bed fully covered by the blanket; the male caregiver wearing gloves crouches beside the bed observing a clear drainage bag hanging on the bed frame below the mattress while the young female nurse stands behind him guiding. The caregiver in the orange vest is a MAN; there is no woman in an orange vest. Each person appears only once.",
+   "wide_motion": "the caregiver holds the clear bag still and checks it at eye level, the nurse points and nods, slow camera push-in",
+   "pose": {
+    "nurse_f": "standing by the bed, playful teacher, asking a question",
+    "cg_m": "crouching beside the bed wearing gloves, studying the drainage bag attentively"
+   },
+   "retake": 1
+  },
+  "s6": {
+   "wide": "Inside the privacy curtain, the elderly man lies in bed fully covered by a blanket and speaks calmly; the male caregiver wearing gloves holds a sterile cotton swab beside the bed while the young female nurse stands on the other side guiding; swabs and small bottles are on a tray.",
+   "wide_motion": "the caregiver takes a swab from the tray with gloved hands, the old man nods and smiles, the nurse points to the tray and gestures a gentle downward direction, slow camera push-in",
+   "pose": {
+    "cg_m": "wearing gloves holding a sterile cotton swab, careful and gentle, speaking softly",
+    "patient_m": "lying in bed propped on a pillow, relaxed and trusting",
+    "nurse_f": "standing by the bed, guiding, making a gentle downward hand gesture"
+   },
+   "inserts": {
+    "3": {
+     "svg": "u16_clean5cm"
+    },
+    "4": {
+     "svg": "u16_clean5cm"
+    }
+   }
+  },
+  "s7": {
+   "wide": "Inside the privacy curtain, the elderly man lies in bed; the male caregiver in the orange vest, wearing gloves, neatly pulls the blanket up and smooths it over the old man's chest, while the young female nurse stands opposite explaining. No tape on the blanket.",
+   "wide_motion": "the caregiver gently pulls the blanket up over the old man's chest and smooths it flat with both hands, tucking the edge neatly; nothing is stuck on the blanket; the old man smiles and nods, gentle camera push-in",
+   "pose": {
+    "cg_m": "holding a roll of medical tape, gentle and attentive, asking about comfort",
+    "patient_m": "lying in bed propped on a pillow, comfortable and nodding",
+    "nurse_f": "standing by the bed, explaining and approving"
+   },
+   "inserts": {
+    "1": {
+     "svg": "u16_fixation"
+    }
+   },
+   "retake": 1
+  },
+  "s8": {
+   "wide": "In the ward the male caregiver in the orange vest (a MAN) and the young female nurse in light blue scrubs make the bed together, smoothing a clean sheet.",
+   "wide_motion": "the nurse gestures to lower the bag, the young man lowers it and hangs it on the bed frame below the mattress, he bows apologetically, gentle camera push-in",
+   "pose": {
+    "family_m": "holding the clear drainage bag too high, wanting to help then apologetic and understanding",
+    "nurse_f": "gesturing to stop, gentle but firm, pointing downward",
+    "cg_m": "pointing to the bed frame where the bag should hang, kindly reminding"
+   },
+   "inserts": {
+    "1": {
+     "svg": "u16_bag_below"
+    }
+   },
+   "retake": 2,
+   "wide_refs": [
+    "cg_m",
+    "nurse_f"
+   ]
+  },
+  "s9": {
+   "wide": "In the utility room, the male caregiver drops used gloves and swabs into a lidded infectious-waste bin while the young female nurse watches him and asks a question; soap sits beside the sink.",
+   "wide_motion": "the caregiver tosses the used items into the lidded bin, rinses a tray at the sink and washes his hands, the nurse nods, gentle camera pan",
+   "pose": {
+    "cg_m": "standing by the waste bin, explaining his tidy-up steps confidently",
+    "nurse_f": "standing in the utility room, teaching, asking and then approving"
+   },
+   "inserts": {
+    "3": {
+     "ref": {
+      "file": "亞東科技大學居家長照照護技巧教學－尿管照護.mp4",
+      "start": 254,
+      "end": 258.8,
+      "crop": [
+       0.16,
+       0.07,
+       0.74,
+       0.74
+      ]
+     }
+    }
+   }
+  },
+  "s10": {
+   "wide": "At the nursing station, the male caregiver writes a care record on a clipboard while the young female nurse stands next to him with a wall clock behind them, smiling.",
+   "wide_motion": "the caregiver finishes writing, the nurse taps the record and counts key points on her fingers, gentle camera arc",
+   "pose": {
+    "cg_m": "writing a care record at the counter, focused and sincere",
+    "nurse_f": "at the counter, encouraging, summarizing key points"
+   }
+  }
+ }
+}

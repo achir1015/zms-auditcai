@@ -1,0 +1,222 @@
+{
+ "unit": "17",
+ "scenes": {
+  "s1": {
+   "wide": "In the early-evening ward, the elderly woman sits propped up in the hospital bed looking longingly at the window with warm sunset light; the female caregiver stands beside the bed and the young woman stands on the other side, both smiling encouragingly.",
+   "wide_motion": "the old woman looks toward the window, the caregiver speaks gently, the young woman holds her hand, slow camera push-in with warm golden light",
+   "pose": {
+    "patient_f": "sitting propped in bed, longing for the sunset, warm and hopeful",
+    "cg_f": "standing by the bed, gentle and encouraging, smiling",
+    "family_f": "standing by the bed holding the old woman's hand, caring and reassuring"
+   }
+  },
+  "s2": {
+   "wide": "In the ward, the male caregiver stands politely at the bedside comparing the elderly woman's wristband with the bed card on the bed head, while she sits in bed smiling.",
+   "wide_motion": "the caregiver gently reads the wristband and looks at the bed card then smiles, the old woman answers, slow camera push-in",
+   "pose": {
+    "cg_m": "bending politely by the bed, reading the wristband and bed card, courteous",
+    "patient_f": "sitting in bed propped on a pillow, answering clearly with a warm smile"
+   }
+  },
+  "s3": {
+   "wide": "At the hand-washing sink, the male caregiver turns to rush away but the female caregiver raises a hand to stop him and points at the sink, then he washes his hands with soap.",
+   "wide_motion": "the female caregiver stops him with a hand, he apologizes and rubs soap over his palms and fingers under running water, gentle camera push-in",
+   "pose": {
+    "cg_m": "embarrassed, apologizing and washing his hands",
+    "cg_f": "pointing at the sink, firm but kind"
+   },
+   "inserts": {
+    "2": {
+     "ref": {
+      "file": "07協助上下床及坐輪椅.mp4",
+      "start": 174,
+      "end": 186,
+      "crop": [
+       0.05,
+       0.09,
+       0.64,
+       0.64
+      ]
+     }
+    },
+    "3": {
+     "ref": {
+      "file": "07協助上下床及坐輪椅.mp4",
+      "start": 132,
+      "end": 137.5,
+      "crop": [
+       0.04,
+       0.09,
+       0.7,
+       0.7
+      ]
+     }
+    }
+   }
+  },
+  "s4": {
+   "wide": "In the bright corridor, the male caregiver presses down the foot brake of a wheelchair while the female caregiver watches him; a walker stands beside them.",
+   "wide_motion": "the caregiver pushes the wheelchair, tests it, locks the brake with his foot and shakes the chair gently to check it is stable, the female caregiver nods approvingly, gentle camera pan",
+   "pose": {
+    "cg_m": "checking a wheelchair brake, first unsure then relieved and confident",
+    "cg_f": "standing in the corridor, supervising kindly, nodding"
+   },
+   "inserts": {
+    "1": {
+     "ref": {
+      "file": "07協助上下床及坐輪椅.mp4",
+      "start": 50.5,
+      "end": 58,
+      "crop": [
+       0.04,
+       0.09,
+       0.7,
+       0.7
+      ]
+     }
+    },
+    "0": {
+     "ref": {
+      "file": "07協助上下床及坐輪椅.mp4",
+      "start": 44,
+      "end": 50,
+      "crop": [
+       0.04,
+       0.09,
+       0.7,
+       0.7
+      ]
+     }
+    },
+    "3": {
+     "ref": {
+      "file": "07協助上下床及坐輪椅.mp4",
+      "start": 73,
+      "end": 78.5,
+      "crop": [
+       0.04,
+       0.09,
+       0.7,
+       0.7
+      ]
+     }
+    }
+   }
+  },
+  "s5": {
+   "wide": "In the ward, the male caregiver turns the crank at the foot of the bed to raise the head of the bed while the elderly woman lies propped on pillows and the female caregiver stands on the other side watching closely.",
+   "wide_motion": "the caregiver slowly cranks the bed head upward, the old woman rises to a sitting posture and smiles, the female caregiver gestures to go slowly, slow camera push-in",
+   "pose": {
+    "cg_f": "standing by the bed, patient and instructive, gesturing to go slowly",
+    "cg_m": "turning the bed crank, careful, asking kindly",
+    "patient_f": "sitting up on pillows in bed, comfortable and reassuring"
+   },
+   "inserts": {
+    "0": {
+     "svg": "u17_headup"
+    }
+   }
+  },
+  "s6": {
+   "wide": "In the ward, the elderly woman sits upright in bed looking relaxed; the male caregiver gently holds her wrist to feel her pulse while the female caregiver stands on the other side watching, a stethoscope and thermometer on the bedside cabinet.",
+   "wide_motion": "the caregiver checks her pulse and looks at her face, the female caregiver counts three fingers, both nod, slow camera push-in",
+   "pose": {
+    "cg_f": "standing by the bed, asking carefully, counting on three fingers",
+    "cg_m": "at the bedside checking the pulse, attentive and confident",
+    "patient_f": "sitting up in bed, relaxed and healthy-looking"
+   },
+   "inserts": {}
+  },
+  "s7": {
+   "wide": "In the ward, the male caregiver begins to pull the elderly woman up from the middle of the bed, and the female caregiver raises a hand to stop him and gestures toward the bed edge; slippers sit on the floor and a blanket is folded on the bed.",
+   "wide_motion": "the female caregiver stops him, they help the old woman shift sideways toward the bed edge, then turn and sit up with her feet down, slow camera push-in",
+   "pose": {
+    "cg_m": "at the bedside, eager then thoughtful, learning",
+    "cg_f": "at the bedside, firm but kind, gesturing toward the bed edge",
+    "patient_f": "sitting on the bed, trusting, looking between the two"
+   },
+   "inserts": {}
+  },
+  "s8": {
+   "wide": "At the bedside, the male caregiver carefully secures the tubing on the bed frame and hangs a clear drainage bag on the bed frame below the mattress while the elderly woman sits on the edge of the bed in slippers watching with a smile.",
+   "wide_motion": "the caregiver hangs the bag on the frame, smooths the tubing without kinks and leaves slack, the old woman nods, gentle camera push-in",
+   "pose": {
+    "cg_m": "at the bedside securing a tube to the frame, careful and explaining",
+    "patient_f": "sitting on the edge of the bed in slippers, cooperative, smiling"
+   },
+   "inserts": {
+    "1": {
+     "svg": "u17_bag_waist"
+    }
+   }
+  },
+  "s9": {
+   "wide": "In the bright corridor, the elderly woman in slippers walks slowly toward the window; the male caregiver walks close on her right, strong side, her right arm around his shoulders with her hand holding his hand, and his other arm around her waist, while the female caregiver walks nearby giving guidance. The grandmother appears only ONCE in the picture.",
+   "wide_motion": "the three walk slowly step by step toward the window with warm light, the old woman smiles with growing confidence, gentle camera tracking shot",
+   "pose": {
+    "cg_m": "walking on the old woman's strong right side, her arm over his shoulder holding his hand, his other arm around her waist, attentive",
+    "cg_f": "walking nearby, instructing gently, pointing ahead",
+    "patient_f": "walking with support, strong arm around the caregiver's shoulder holding his hand, stable and encouraged"
+   },
+   "inserts": {
+    "2": {
+     "svg": "u17_walk"
+    }
+   },
+   "retake": 1
+  },
+  "s10": {
+   "wide": "In the ward, the elderly woman lies back in bed with a blanket over her, the side rails raised; the female caregiver tucks the blanket and the young woman stands on the other side smiling gratefully.",
+   "wide_motion": "the female caregiver lowers the old woman onto the bed, raises the side rail and tucks the blanket, the young woman smiles, slow camera push-in with soft warm light",
+   "pose": {
+    "cg_f": "standing by the bed, gentle and professional, tucking the blanket",
+    "family_f": "standing by the bed, grateful and moved, smiling"
+   },
+   "inserts": {
+    "1": {
+     "swap": {
+      "file": "07協助上下床及坐輪椅.mp4",
+      "t": 845,
+      "crop": [
+       0.26,
+       0.1,
+       0.6,
+       0.6
+      ],
+      "who": [
+       "cg_f",
+       "patient_f"
+      ],
+      "motion": "the caregiver supports the patient's shoulders and lifts her legs onto the bed, slowly laying her down"
+     }
+    },
+    "2": {
+     "swap": {
+      "file": "07協助上下床及坐輪椅.mp4",
+      "t": 933,
+      "crop": [
+       0.3,
+       0.1,
+       0.62,
+       0.62
+      ],
+      "who": [
+       "cg_f",
+       "patient_f"
+      ],
+      "motion": "the patient lies covered by the blanket; the caregiver pulls up the bed side rail and checks it is locked",
+      "mannequin": true
+     }
+    }
+   }
+  },
+  "s11": {
+   "wide": "At the nursing station, the young male nurse stands across the counter from the male caregiver, who counts points on his fingers; a record sheet and a wall clock are nearby.",
+   "wide_motion": "the nurse asks a question, the caregiver answers counting steps on his fingers, the nurse gives a thumbs-up, gentle camera arc",
+   "pose": {
+    "nurse_m": "at the counter, asking and praising, thumbs-up",
+    "cg_m": "counting key points on his fingers, confident and recalling"
+   }
+  }
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "unit": "13",
+ "scenes": {
+  "s1": {
+   "wide": "In the evening ward the elderly woman sits propped up in bed with her hands hidden under the blanket; the female caregiver stands at the bedside and the young woman sits close beside her, a towel on the bedside table.",
+   "wide_motion": "the old woman shyly keeps her hands under the blanket, the young woman gently pats her shoulder, the caregiver smiles kindly, slow push-in",
+   "pose": {
+    "patient_f": "sitting propped up in bed, hands tucked under the blanket, shy and a little embarrassed",
+    "cg_f": "standing at the bedside, kind and reassuring",
+    "family_f": "sitting close to the bed, warm and encouraging"
+   },
+   "inserts": {
+    "2": {
+     "ref": {
+      "file": "足部保養｜新手必看前基礎保養步驟.mp4",
+      "start": 823,
+      "end": 828.5,
+      "crop": [
+       0.25,
+       0.1,
+       0.6,
+       0.6
+      ]
+     }
+    }
+   }
+  },
+  "s2": {
+   "wide": "At the hand-washing sink the male caregiver washes his hands with soap while the female caregiver stands beside him; a basin and a nail clipper are laid out on the counter.",
+   "wide_motion": "the male caregiver washes his hands then counts the supplies on the counter, the female caregiver nods, gentle camera pan",
+   "pose": {
+    "cg_m": "washing and preparing supplies, diligent",
+    "cg_f": "standing beside him, approving and teaching, alone in frame, no other person visible"
+   },
+   "retakes": {
+    "cg_f": 1
+   }
+  },
+  "s3": {
+   "wide": "The male caregiver checks the identity wristband on the elderly woman's wrist while she sits propped up in bed; the female caregiver stands at the other side and the side rail on the caregiver's side is lowered.",
+   "wide_motion": "the caregiver lowers the near side rail and politely reads the wristband, the old woman nods, gentle camera pan",
+   "pose": {
+    "cg_m": "standing at the bedside, polite and careful",
+    "patient_f": "sitting propped up in bed, friendly and cooperative",
+    "cg_f": "standing at the bedside, instructing kindly"
+   }
+  },
+  "s4": {
+   "wide": "In the clean bathroom the male caregiver holds a thermometer in a basin of warm water at the sink while the female caregiver watches beside him.",
+   "wide_motion": "the caregiver dips the thermometer into the basin and reads it, steam rises softly, the female caregiver nods, gentle camera push-in",
+   "pose": {
+    "cg_m": "holding a thermometer over a basin, first casual then careful",
+    "cg_f": "standing beside him, firm and teaching, alone in frame, no other person visible"
+   },
+   "inserts": {
+    "2": {
+     "svg": "u13_watertemp"
+    }
+   },
+   "retakes": {
+    "cg_f": 1
+   }
+  },
+  "s5": {
+   "wide": "The elderly woman sits propped up in bed with her hands soaking in a basin of warm water on a waterproof pad on a tray across the bed; the male caregiver sits beside her and the young woman sits on the other side chatting with her, a wall clock behind.",
+   "wide_motion": "the old woman rests her hands in the warm water and smiles, the young woman chats, the caregiver watches the clock, slow camera push-in",
+   "pose": {
+    "cg_m": "sitting at the bedside placing the basin, gentle and attentive",
+    "patient_f": "sitting propped up in bed, hands soaking in warm water, relaxed and content",
+    "family_f": "sitting next to the bed, cheerful, chatting with her grandmother"
+   },
+   "inserts": {
+    "1": {
+     "svg": "u13_soak"
+    }
+   }
+  },
+  "s6": {
+   "wide": "The male caregiver gently wipes the elderly woman's hand with a towel while the female caregiver watches beside him; the old woman sits propped up in bed with a soft smile.",
+   "wide_motion": "the caregiver lightly brushes beside the fingernails with a soft nail brush and then dries her hand with a towel, gentle camera push-in",
+   "pose": {
+    "cg_m": "holding a soft nail brush and a towel, gentle",
+    "cg_f": "standing beside him, instructing with a gentle gesture",
+    "patient_f": "sitting propped up in bed, comfortable and relaxed"
+   },
+   "inserts": {
+    "1": {
+     "ref": {
+      "file": "足部保養｜新手必看前基礎保養步驟.mp4",
+      "start": 718,
+      "end": 733,
+      "crop": [
+       0.3,
+       0.27,
+       0.6,
+       0.6
+      ]
+     }
+    },
+    "3": {
+     "ref": {
+      "file": "足部保養｜新手必看前基礎保養步驟.mp4",
+      "start": 454,
+      "end": 467,
+      "crop": [
+       0.25,
+       0.1,
+       0.6,
+       0.6
+      ]
+     }
+    }
+   }
+  },
+  "s7": {
+   "wide": "The elderly woman sits on the bed with her feet resting in a basin of warm water at the foot of the bed on a waterproof pad, the male caregiver crouches beside it and the female caregiver stands nearby; a wall clock is visible.",
+   "wide_motion": "the caregiver moves the basin to the foot of the bed and the old woman's feet settle in the warm water, gentle camera pan",
+   "pose": {
+    "cg_m": "moving the basin at the foot of the bed, careful",
+    "cg_f": "standing at the bedside, instructing with a smile",
+    "patient_f": "sitting on the bed, relaxed, feeling warm"
+   },
+   "inserts": {
+    "3": {
+     "ref": {
+      "file": "足部保養｜新手必看前基礎保養步驟.mp4",
+      "start": 78,
+      "end": 90,
+      "crop": [
+       0.3,
+       0.18,
+       0.65,
+       0.65
+      ]
+     }
+    }
+   }
+  },
+  "s8": {
+   "wide": "The female caregiver holds up a nail clipper and explains while the male caregiver listens, the elderly woman sits propped up in bed with a hand resting on the blanket.",
+   "wide_motion": "the female caregiver shows a gentle curved trim on a fingernail with a nail clipper and a straight trim on a toenail, the caregiver nods, gentle camera push-in",
+   "pose": {
+    "cg_f": "holding a nail clipper, explaining seriously",
+    "cg_m": "holding a small nail file, curious and thoughtful",
+    "patient_f": "sitting propped up in bed, listening calmly"
+   },
+   "inserts": {
+    "0": {
+     "ref": {
+      "file": "足部保養｜新手必看前基礎保養步驟.mp4",
+      "start": 17,
+      "end": 26,
+      "crop": [
+       0.3,
+       0.18,
+       0.65,
+       0.65
+      ]
+     }
+    },
+    "3": {
+     "svg": "u13_nails"
+    },
+    "2": {
+     "ref": {
+      "file": "足部保養｜新手必看前基礎保養步驟.mp4",
+      "start": 781,
+      "end": 789,
+      "crop": [
+       0.25,
+       0.1,
+       0.6,
+       0.6
+      ]
+     }
+    }
+   }
+  },
+  "s9": {
+   "wide": "The male caregiver holds a nail file to smooth the fingertips of the elderly woman's hand while the female caregiver holds a basin of warm water; the old woman sits propped up in bed. Each person appears only ONCE; only one female caregiver.",
+   "wide_motion": "the caregiver gently files the nail edges smooth and the female caregiver points at the basin to soak the foot first, gentle camera push-in",
+   "pose": {
+    "cg_m": "holding a nail file, gentle and focused",
+    "cg_f": "holding a basin of warm water, nodding in approval",
+    "patient_f": "sitting propped up in bed, delighted and relaxed"
+   },
+   "inserts": {
+    "0": {
+     "ref": {
+      "file": "足部保養｜新手必看前基礎保養步驟.mp4",
+      "start": 600,
+      "end": 615,
+      "crop": [
+       0.22,
+       0.1,
+       0.6,
+       0.6
+      ]
+     }
+    },
+    "1": {
+     "svg": "u13_file"
+    }
+   },
+   "retake": 1
+  },
+  "s10": {
+   "wide": "The male caregiver has a little white lotion in his own palms and is rubbing it from his hands onto the elderly woman's bare hand, holding her hand gently in both of his hands above the blanket; she sits propped up in bed smiling. The lotion is only on hands; the blanket is clean, nothing on it.",
+   "wide_motion": "the caregiver rubs the lotion between his own palms to warm it, then takes her hand in both of his hands and gently massages it into the back of her hand and her fingers one by one; the blanket stays clean; she smiles, gentle camera push-in",
+   "pose": {
+    "cg_m": "a little white lotion in his own palm, about to rub it onto her hand, kind and attentive",
+    "patient_f": "sitting propped up in bed, hand held out, soothed and smiling"
+   },
+   "retake": 1
+  },
+  "s11": {
+   "wide": "At the nursing station the male caregiver holds a record sheet while the young male nurse beside him points at it; a clean basin sits on the counter.",
+   "wide_motion": "the caregiver writes on the record sheet and the nurse nods approvingly, gentle camera push-in",
+   "pose": {
+    "cg_m": "holding a record sheet and pen, confident",
+    "nurse_m": "standing at the counter, approving"
+   }
+  },
+  "s12": {
+   "wide": "The elderly woman sits propped up in bed holding out her neat hands, the young woman sits beside her holding a small camera, and the female caregiver stands nearby smiling; a bottle of lotion is on the bedside cabinet.",
+   "wide_motion": "the old woman proudly shows her hands, the young woman raises a camera, everyone smiles warmly, slow camera pull-back",
+   "pose": {
+    "family_f": "sitting beside the bed, delighted, holding a camera",
+    "patient_f": "sitting propped up in bed, showing her neat hands with a happy smile",
+    "cg_f": "standing at the bedside, warm and proud"
+   }
+  }
+ }
+}

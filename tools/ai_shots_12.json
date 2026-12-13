@@ -1,0 +1,192 @@
+{
+ "unit": "12",
+ "scenes": {
+  "s1": {
+   "wide": "In the daytime ward the male caregiver stands at the bedside next to a tray with a bowl of porridge and a spoon, the elderly man sits propped up in bed, and the young female nurse stands on the other side talking with the caregiver.",
+   "wide_motion": "the nurse speaks and gestures while the caregiver listens, the old man looks on, soft steam rises from the bowl, slow camera push-in",
+   "pose": {
+    "nurse_f": "standing at the bedside, kind and teaching, one hand gesturing",
+    "cg_m": "standing at the bedside, new and a bit nervous, guessing at the answer"
+   },
+   "inserts": {
+    "3": {
+     "ref": {
+      "file": "【舒適護理系列影片】不嗆不咳的細心餵食.mp4",
+      "start": 575.5,
+      "end": 581.5,
+      "crop": [
+       0.15,
+       0.1,
+       0.7,
+       0.7
+      ],
+      "delogo": [
+       [
+        0.005,
+        0.005,
+        0.27,
+        0.13
+       ]
+      ]
+     }
+    }
+   }
+  },
+  "s2": {
+   "wide": "At the hand-washing sink the male caregiver washes his hands with soap while the young female nurse stands beside him watching approvingly.",
+   "wide_motion": "the caregiver rubs soap on his palms and fingers under running water, the nurse nods, gentle camera push-in",
+   "pose": {
+    "cg_m": "washing his hands at the sink, conscientious",
+    "nurse_f": "standing beside the sink, pleased and nodding"
+   }
+  },
+  "s3": {
+   "wide": "The male caregiver stands at the bedside checking the identity wristband on the elderly man's wrist and a meal card, while the elderly man sits propped up in bed and the young female nurse watches.",
+   "wide_motion": "the caregiver politely reads the wristband and the meal card, the old man smiles, the nurse nods, gentle camera pan",
+   "pose": {
+    "cg_m": "standing at the bedside holding a meal card, polite and careful",
+    "patient_m": "sitting propped up in bed, friendly and appreciative",
+    "nurse_f": "standing near the bed, approving"
+   }
+  },
+  "s4": {
+   "wide": "The female caregiver helps the elderly man sit upright in bed and places a pillow behind his back, while the male caregiver stands on the other side watching.",
+   "wide_motion": "the female caregiver gently supports the old man forward and fluffs the pillow behind his back, he settles upright, slow camera push-in",
+   "pose": {
+    "cg_f": "supporting the old man at the bedside, caring and instructing",
+    "patient_m": "sitting upright in bed against a pillow, comfortable",
+    "cg_m": "standing at the bedside, a little sheepish, realising his mistake"
+   },
+   "inserts": {
+    "2": {
+     "ref": {
+      "file": "【舒適護理系列影片】不嗆不咳的細心餵食.mp4",
+      "start": 285.5,
+      "end": 293.5,
+      "crop": [
+       0.3,
+       0.5,
+       0.4,
+       0.4
+      ]
+     }
+    }
+   }
+  },
+  "s5": {
+   "wide": "The female caregiver gently places a small towel as a bib in front of the elderly man's neck over his pajamas while he sits upright in bed smiling.",
+   "wide_motion": "the caregiver tucks the towel neatly at his collar, the old man smiles, gentle camera push-in",
+   "pose": {
+    "cg_f": "smiling kindly while placing a small towel as a bib",
+    "patient_m": "sitting upright in bed, cheerful and dignified"
+   },
+   "inserts": {
+    "0": {
+     "svg": "u12_sit_towel"
+    }
+   }
+  },
+  "s6": {
+   "wide": "The male caregiver holds a bowl of steaming porridge and a spoon while the female caregiver holds up a thermometer and a hand to stop him; they stand at the bedside tray.",
+   "wide_motion": "the female caregiver tests the porridge temperature with the thermometer, steam rises, the male caregiver nods, gentle camera pan",
+   "pose": {
+    "cg_m": "holding a bowl of porridge, rash then understanding",
+    "cg_f": "holding a thermometer, firm and kindly teaching"
+   },
+   "inserts": {
+    "2": {
+     "svg": "u12_temp"
+    }
+   }
+  },
+  "s7": {
+   "wide": "The male caregiver sits at the bedside holding a spoon with a small amount of porridge, feeding the elderly man who sits upright in bed; the young female nurse stands behind watching.",
+   "wide_motion": "the caregiver slowly offers a small spoonful, waits while the old man swallows, then offers the next, gentle camera push-in",
+   "pose": {
+    "cg_m": "holding a spoon with a small spoonful of porridge, gentle and patient",
+    "nurse_f": "standing behind, nodding in approval"
+   },
+   "inserts": {
+    "2": {
+     "ref": {
+      "file": "【舒適護理系列影片】不嗆不咳的細心餵食.mp4",
+      "start": 661,
+      "end": 676,
+      "crop": [
+       0.32,
+       0.48,
+       0.38,
+       0.38
+      ]
+     }
+    },
+    "3": {
+     "ref": {
+      "file": "【舒適護理系列影片】不嗆不咳的細心餵食.mp4",
+      "start": 680.5,
+      "end": 692.5,
+      "crop": [
+       0.1,
+       0.58,
+       0.3,
+       0.3
+      ]
+     }
+    }
+   }
+  },
+  "s8": {
+   "wide": "The elderly man sits upright in bed coughing with a hand at his throat, the male caregiver leans toward him setting the spoon down, and the young female nurse hurries over from the doorway.",
+   "wide_motion": "the old man coughs, the caregiver puts down the spoon and supports his back, the nurse rushes over, slight handheld camera move",
+   "pose": {
+    "patient_m": "sitting upright in bed, coughing with a hand at his throat, pale and uneasy",
+    "cg_m": "leaning toward the old man, alert and worried, setting down the spoon",
+    "nurse_f": "rushing to the bedside, calm and capable"
+   }
+  },
+  "s9": {
+   "wide": "The female caregiver holds a cup of water and a clean swab and helps the elderly man sitting upright clean his mouth, while the male caregiver stands by watching.",
+   "wide_motion": "the female caregiver gently wipes around the old man's mouth with a swab and holds the cup for him to rinse, gentle camera push-in",
+   "pose": {
+    "cg_m": "standing at the bedside, about to lower the bed, then stopping and listening",
+    "cg_f": "holding a cup and swab, patient and instructing",
+    "patient_m": "sitting upright in bed, refreshed and grateful"
+   }
+  },
+  "s10": {
+   "wide": "The female caregiver gestures toward the raised head of the bed while the male caregiver writes on a record sheet next to a wall clock; the elderly man rests propped up in bed. The female caregiver appears only ONCE.",
+   "wide_motion": "the male caregiver glances at the clock and writes on the record sheet, the female caregiver nods, slow camera pan",
+   "pose": {
+    "cg_f": "standing at the bedside, pointing to the raised bed head, teaching",
+    "cg_m": "holding a pen and record sheet, diligent"
+   },
+   "inserts": {
+    "0": {
+     "svg": "u12_after30"
+    },
+    "1": {
+     "ref": {
+      "file": "【舒適護理系列影片】不嗆不咳的細心餵食.mp4",
+      "start": 308,
+      "end": 312.8,
+      "crop": [
+       0.3,
+       0.45,
+       0.42,
+       0.42
+      ]
+     }
+    }
+   },
+   "retake": 1
+  },
+  "s11": {
+   "wide": "At the nursing station the young female nurse reviews a record sheet with the male caregiver, who stands beside her listening.",
+   "wide_motion": "the nurse counts steps on her fingers while the caregiver nods, gentle camera push-in",
+   "pose": {
+    "nurse_f": "standing at the counter, counting steps on her fingers, warm and clear",
+    "cg_m": "holding a record sheet, determined and confident"
+   }
+  }
+ }
+}

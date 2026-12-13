@@ -1,0 +1,159 @@
+{
+ "unit": "06",
+ "scenes": {
+  "s1": {
+   "wide": "The elderly man lies propped on a pillow in the hospital bed under the light blue blanket, looking tired and uncomfortable with a slightly damp forehead; the young man stands at the bedside looking concerned.",
+   "wide_motion": "the young man gently touches the old man's shoulder over the blanket and then turns toward the door, the old man sighs and lifts his right hand slightly, slow camera push-in",
+   "pose": {
+    "family_m": "standing by the hospital bed in daylight, concerned, speaking gently",
+    "patient_m": "lying in bed propped on a pillow under the blanket, tired, sighing, glancing at his weak left hand"
+   }
+  },
+  "s2": {
+   "wide": "At the hand-washing sink, the young male nurse stands beside the male caregiver and points at the wall-mounted hand rub dispenser while the caregiver rubs his hands.",
+   "wide_motion": "the male caregiver pumps hand rub into his palm and rubs palms, backs of hands and fingers together carefully, the nurse nods and points, gentle camera pan",
+   "pose": {
+    "nurse_m": "standing at the sink pointing to the dispenser, serious but friendly, giving instructions",
+    "cg_m": "rubbing his hands with hand rub, nodding, attentive"
+   }
+  },
+  "s3": {
+   "wide": "In the ward the male caregiver stands at the bedside and checks the wristband on the elderly man's wrist while the old man lies propped in bed and the young man waits near the privacy curtain.",
+   "wide_motion": "the caregiver gently holds the old man's wrist to read the identity wristband, then the young man steps out and the caregiver draws the privacy curtain around the bed, then cranks the bed to waist height, smooth camera follow",
+   "pose": {
+    "cg_m": "standing at the bedside, polite and clear, hand near the privacy curtain",
+    "patient_m": "lying in bed propped on a pillow, hand to his ear, listening carefully, friendly"
+   }
+  },
+  "s4": {
+   "wide": "Behind a drawn privacy curtain, the male caregiver stands at the bedside beside the elderly man who lies covered with a blanket, while the young male nurse stands at the foot of the bed watching and teaching; folded clean clothes lie on the bedside cabinet.",
+   "wide_motion": "the caregiver carefully guides the sleeve of the pajama top off the old man's near arm and tucks it under his back, then moves to the other side and gently slides the sleeve off the arm with the IV line, nurse nods, gentle camera move",
+   "pose": {
+    "nurse_m": "standing at the foot of the bed, teaching, raising one finger",
+    "cg_m": "standing at the bedside, concentrating, holding the folded sleeve of a pajama top"
+   },
+   "inserts": {
+    "0": {
+     "svg": "u06_undress"
+    },
+    "1": {
+     "ref": {
+      "file": "如何更換床單及衣服教學.mp4",
+      "start": 640.0,
+      "end": 652.0,
+      "crop": [
+       0.0,
+       0.13,
+       0.83,
+       0.5
+      ]
+     }
+    },
+    "2": {
+     "swap": {
+      "file": "如何更換床單及衣服教學.mp4",
+      "t": 716.0,
+      "who": [
+       "cg_m",
+       "patient_m"
+      ],
+      "motion": "the caregiver gently draws the last sleeve off the patient's arm while he lies on his side under the blanket, steady camera",
+      "note": "The patient is an elderly man with no tubes on his face or neck; his body stays covered by the blanket and shirt.",
+      "crop": [
+       0.13,
+       0.13,
+       0.693,
+       0.52
+      ],
+      "mannequin": true
+     }
+    }
+   }
+  },
+  "s5": {
+   "wide": "Behind the privacy curtain, the male caregiver stands at the bedside helping the elderly man who lies covered with a blanket put on a clean top; clean clothes are laid on the bed edge.",
+   "wide_motion": "the caregiver slides the clean sleeve over the old man's weak arm first, then the other arm, helps him turn gently onto his side facing him, smooths the back of the shirt flat, then helps him lie on his back, slow camera arc",
+   "pose": {
+    "cg_m": "standing at the bedside, gentle and focused, holding a clean pajama sleeve",
+    "patient_m": "lying in bed under the blanket, relaxed, smiling gratefully"
+   },
+   "inserts": {
+    "0": {
+     "svg": "u06_dress"
+    },
+    "3": {
+     "ref": {
+      "file": "如何更換床單及衣服教學.mp4",
+      "start": 841.0,
+      "end": 845.0,
+      "crop": [
+       0.0,
+       0.13,
+       0.83,
+       0.5
+      ]
+     }
+    }
+   }
+  },
+  "s6": {
+   "wide": "Behind the privacy curtain, the male caregiver stands at the bedside while the elderly man lies on his back fully covered by the blanket up to his chest; a folded set of clean pants lies on the bedside cabinet.",
+   "wide_motion": "the old man bends his knees under the blanket and lifts slightly, the caregiver keeps him covered with the blanket and guides his movement carefully, quick and efficient, gentle camera push-in",
+   "pose": {
+    "cg_m": "standing at the bedside, calm and reassuring, hand holding the blanket edge",
+    "patient_m": "lying in bed covered with the blanket, comfortable, nodding"
+   }
+  },
+  "s7": {
+   "wide": "Behind the privacy curtain, the male caregiver stands at the bedside holding clean folded pants with both legs gathered ready, the elderly man lies covered by the blanket, and the young male nurse watches from the foot of the bed.",
+   "wide_motion": "the caregiver gathers the pant legs into his hands, guides the old man's weak leg in first then the other leg under the blanket, the old man lifts slightly, the nurse nods approvingly, gentle camera pan",
+   "pose": {
+    "cg_m": "standing at the bedside holding gathered clean pants, concentrating, then nodding",
+    "nurse_m": "standing at the foot of the bed, approving smile, nodding"
+   },
+   "inserts": {
+    "0": {
+     "svg": "u06_trousers"
+    },
+    "1": {
+     "svg": "u06_legs"
+    }
+   }
+  },
+  "s8": {
+   "wide": "In the ward the privacy curtain is open; the elderly man lies comfortably propped in bed under the blanket with a call bell by his right hand, the male caregiver tidies the bedside and the young man stands smiling at the bed.",
+   "wide_motion": "the caregiver smooths the blanket and places the call bell by the old man's right hand, the young man nods thankfully, the old man smiles, slow camera pull-back",
+   "pose": {
+    "cg_m": "standing at the bedside, polite warm smile, hand on the call bell",
+    "family_m": "standing by the bed, relieved and grateful, smiling"
+   },
+   "inserts": {
+    "0": {
+     "ref": {
+      "file": "如何更換床單及衣服教學.mp4",
+      "start": 598.0,
+      "end": 601.5,
+      "crop": [
+       0.0,
+       0.13,
+       0.83,
+       0.5
+      ]
+     }
+    }
+   }
+  },
+  "s9": {
+   "wide": "At the nursing station counter the young male nurse stands with a chart explaining to the male caregiver, who listens and holds a record sheet. The caregiver is the MAN of the reference (male, short black hair); there is no woman.",
+   "wide_motion": "the nurse points down the chart while the caregiver nods and writes a note, gentle camera pan",
+   "pose": {
+    "nurse_m": "holding a chart, explaining the key points, one finger raised, wearing LIGHT BLUE scrubs exactly like the reference (not teal, not green)",
+    "cg_m": "holding a record sheet, nodding, determined"
+   },
+   "retake": 1,
+   "retakes": {
+    "nurse_m": 1
+   }
+  }
+ }
+}
