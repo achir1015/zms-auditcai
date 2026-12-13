@@ -5,6 +5,7 @@
   const { h } = global.UI;
   const C = global.Course;
   const S = global.Store;
+  const FILM_REMOTE = 'https://achir1015.github.io/zms-auditcai/assets/film/';   // 手機 App 不內附影片，從線上版串流
   const STAGES = [['book', '① 故事學習本'], ['anime', '② 故事影片'], ['quiz', '③ 測驗'], ['audit', '📋 稽核表對照'], ['ref', '🎞️ 參考影片特寫']];
 
   const page = {
@@ -96,7 +97,12 @@
     // AI 寫實故事影片（tools/ai_film.py 做的 assets/film/<單元>.mp4，旁邊的 .json 記每個分鏡的開始秒數）
     async filmInfo() {
       if (this.u._film === undefined) {
-        this.u._film = await fetch('assets/film/' + this.u.id + '.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+        const get = (base) => fetch(base + this.u.id + '.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+        // 手機 App 沒有內附影片（太大），改從線上版串流
+        let film = await get('assets/film/');
+        if (film) film._base = 'assets/film/';
+        else if ((film = await get(FILM_REMOTE))) film._base = FILM_REMOTE;
+        this.u._film = film;
       }
       return this.u._film;
     },
@@ -104,7 +110,7 @@
     filmView(film) {
       const u = this.u;
       const stage = h('div', { class: 'anime-stage film' });
-      const video = h('video', { class: 'anime-canvas', src: 'assets/film/' + u.id + '.mp4', controls: true, playsinline: true, preload: 'auto' });
+      const video = h('video', { class: 'anime-canvas', src: (film._base || 'assets/film/') + u.id + '.mp4', controls: true, playsinline: true, preload: 'auto' });
       stage.append(video);
       const starts = film.scenes || [];
       const list = h('div', { class: 'scene-list' }, h('b', {}, '🎬 分鏡（' + u.scenes.length + '）'),
