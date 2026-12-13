@@ -36,7 +36,7 @@
     const d = load();
     const Cs = global.Course;
     const i = Cs.index(lid);
-    if (i > 0 && (d.progress[Cs.lessons[i - 1].id] || {}).status !== 'passed') throw new Error('要先通過上一課的測驗，才能上這一課');
+    // 稽核單元彼此獨立，任何單元都能直接上課（不用先通過上一單元）
     if (!d.progress[lid]) d.progress[lid] = { status: 'learning', stage: 'explain', attempts: 0, asks: 0, seconds: 0, started_at: now(), passed_at: '' };
     for (const s of d.sessions) if (!s.ended_at) { s.ended_at = now(); s.result = 'break'; }
     const sid = d.seq++;
