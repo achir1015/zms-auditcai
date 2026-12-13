@@ -1,0 +1,44 @@
+{
+ "unit": "01",
+ "pages": [
+  {
+   "say": "Chào các bạn học viên. Hôm nay chúng ta sẽ học kỹ thuật sử dụng gối đá, hay còn gọi là túi chườm đá. Gối đá là cách chườm lạnh phổ biến nhất trong công việc chăm sóc. Dùng đúng thì có thể giúp người bệnh hạ sốt, giảm đau, giảm sưng, nhưng dùng sai lại có thể gây bỏng lạnh. Bài học này sẽ đi theo 10 mục đánh giá, từ nói được mục đích, rửa tay và nhận dạng người bệnh, chuẩn bị và bọc dụng cụ, vị trí đặt, thời gian và theo dõi, những điều cần lưu ý, xử lý sau khi dùng, cho đến ghi chép đầy đủ. Học xong, mong rằng mọi người đều có thể thực hiện toàn bộ quy trình một cách an toàn, chính xác, và đạt điểm tối đa trong kỳ đánh giá."
+  },
+  {
+   "say": "Trước tiên, chúng ta cùng xem bức tranh tổng thể. Mười bước có thể chia thành ba giai đoạn. Thứ nhất là giai đoạn chuẩn bị, gồm xác nhận mục đích, rửa tay, nhận dạng người bệnh, làm rõ lý do sử dụng và chuẩn bị dụng cụ. Thứ hai là giai đoạn thực hiện, đặt gối đá đúng vị trí, tuân theo thời gian trong y lệnh và theo dõi liên tục, đồng thời giữ đúng các điều cần lưu ý. Thứ ba là giai đoạn kết thúc, xử lý dụng cụ đúng cách và hoàn thành ghi chép. Hãy nhớ ba giai đoạn này trước, các chi tiết phía sau sẽ dễ kết nối hơn."
+  },
+  {
+   "say": "Mục 1. Phải nói được mục đích sử dụng gối đá, gồm bốn điều, cầm máu, giảm đau, ngăn ngừa mưng mủ và hạ nhiệt. Nguyên lý là nhiệt độ thấp làm mạch máu tại chỗ co lại, nên giảm chảy máu. Lạnh cũng làm chậm dẫn truyền thần kinh, nên cảm giác đau giảm đi. Chuyển hóa của mô chậm lại, hoạt động của vi khuẩn bị ức chế, nên ngăn được mưng mủ. Ngoài ra, nhờ dẫn nhiệt mà cơ thể tỏa bớt nhiệt, giúp người bệnh đang sốt hạ nhiệt. Khi thi, phải nói đầy đủ cả bốn mục đích."
+  },
+  {
+   "say": "Mục 2. Phải rửa tay trước và sau khi thực hiện. Rửa tay trước khi tiếp xúc người bệnh là để bảo vệ người bệnh, tránh mang vi trùng từ bên ngoài vào. Rửa tay sau khi tiếp xúc người bệnh là để bảo vệ bản thân và môi trường, tránh lây nhiễm chéo. Lỗi bị trừ điểm thường gặp là chăm sóc xong vội dọn đồ mà quên rửa tay sau. Hãy nhớ, rửa tay trước và sau đều không được thiếu, đây là nguyên tắc cơ bản nhất của kiểm soát nhiễm khuẩn."
+  },
+  {
+   "say": "Mục 3. Nhận dạng người bệnh đúng cách. Muốn chăm sóc đúng thì trước hết phải đúng người. Khi nhận dạng, hãy mời người bệnh tự nói họ tên và ngày tháng năm sinh, rồi đối chiếu với vòng tay nhận dạng hoặc y lệnh. Đừng chỉ hỏi một câu bác có phải là ông Vương không, người bệnh gật đầu là xong. Với người bệnh không tỉnh táo, phải kiểm tra vòng tay và nhờ người nhà xác nhận giúp. Chỉ khi chắc chắn hoàn toàn trùng khớp mới được bắt đầu thao tác."
+  },
+  {
+   "say": "Mục 4. Phải giải thích được lý do sử dụng gối đá. Tiêu chuẩn đánh giá nêu hai lý do, thứ nhất là sốt, thứ hai là vết mổ bị sưng sau phẫu thuật. Khi sốt, chườm lạnh giúp tỏa nhiệt và hạ nhiệt độ. Khi vết mổ bị sưng, chườm lạnh làm mạch máu co lại, giúp cầm máu, giảm đau và giảm sưng. Phải giải thích được lý do gắn với mục đích, như vậy mới chứng tỏ bạn thật sự hiểu vì sao phải làm."
+  },
+  {
+   "say": "Mục 5. Chuẩn bị dụng cụ đúng cách. Điểm quan trọng là nhất định phải dùng bao gối đá để bọc gối đá hoặc túi đá. Gối đá rất lạnh, tiếp xúc trực tiếp với da dễ gây bỏng lạnh. Hướng dẫn đào tạo cũng nhắc, cho đá vào khoảng một nửa đến hai phần ba túi, thêm một ít nước lạnh, đẩy hết không khí ra rồi kẹp chặt miệng túi, lau khô bên ngoài và lật ngược lại để kiểm tra xem có rò rỉ không, cuối cùng mới bọc bao gối đá. Không bọc bao gối đá là lý do bị trừ điểm thường gặp ở mục này."
+  },
+  {
+   "say": "Mục 6. Đặt gối đá vào vị trí người bệnh cần. Phải dựa theo y lệnh và tình trạng thực tế của người bệnh để quyết định. Ví dụ khi hạ sốt, có thể đặt ở đầu hoặc những nơi có mạch máu lớn đi qua. Khi sưng sau phẫu thuật, thì đặt tại chỗ gần vết mổ. Đặt xong phải kiểm tra gối đá chắc chắn, không bị trượt, và không đè lên vết mổ. Đặt đúng vị trí thì mới có hiệu quả."
+  },
+  {
+   "say": "Mục 7. Phải sử dụng đúng thời gian theo y lệnh, và theo dõi phản ứng của người bệnh liên tục. Trong lúc chườm, chú ý xem người bệnh có thấy lạnh, run, da tái, tím tái, tê hoặc đau không. Đây đều là dấu hiệu cảnh báo bị lạnh quá mức, nếu xuất hiện phải lập tức lấy gối đá ra và báo cho điều dưỡng. Trước khi tạm rời giường bệnh, cũng phải để chuông gọi ở chỗ người bệnh với tay tới được."
+  },
+  {
+   "say": "Mục 8. Có hai lằn ranh đỏ cần lưu ý. Thứ nhất, túi đá gel có nhiệt độ đặc biệt thấp, nhất định phải bọc khăn trước khi dùng, tuyệt đối không được để tiếp xúc trực tiếp với da. Thứ hai, mỗi lần chườm từ 15 đến 20 phút, không được để đó rồi bỏ mặc. Ngoài ra, hướng dẫn đào tạo cũng nhắc, những vùng tuần hoàn máu kém, vùng bị suy giảm cảm giác, cũng như trẻ sơ sinh, trẻ nhỏ và người già, khi chườm lạnh đều phải đặc biệt cẩn thận để tránh bỏng lạnh."
+  },
+  {
+   "say": "Mục 9. Túi đá gel sau khi dùng phải được xử lý đúng cách, gồm ba thao tác. Trước tiên rửa bằng nước sạch để rửa trôi chất bẩn và dịch cơ thể có thể dính trên bề mặt. Tiếp theo khử khuẩn bề mặt bằng cồn để tiêu diệt vi trùng bám trên đó. Cuối cùng cho lại vào tủ lạnh để làm lạnh lại, lần sau dùng tiếp. Phải nhớ rõ thứ tự ba bước này, bỏ sót bước khử khuẩn bằng cồn là lỗi mất điểm thường gặp."
+  },
+  {
+   "say": "Mục 10. Ghi chép đầy đủ. Ghi chép phải gồm bốn yếu tố, thời gian sử dụng, vị trí chườm lạnh, phản ứng của người bệnh và kết quả sau khi dùng, ví dụ nhiệt độ có giảm không, cơn đau có đỡ không. Lỗi bị trừ điểm thường gặp là chỉ ghi thời gian và vị trí mà quên ghi phản ứng của người bệnh và hiệu quả. Ghi chép đầy đủ là căn cứ quan trọng để bàn giao ca và đánh giá hiệu quả chăm sóc."
+  },
+  {
+   "say": "Cuối cùng, chúng ta dùng sơ đồ ghi nhớ này để ôn tập lại toàn bộ. Mục đích là cầm máu, giảm đau, ngừa mưng mủ và hạ nhiệt. Rửa tay trước và sau khi thao tác, và nhận dạng người bệnh. Lý do là sốt và sưng sau phẫu thuật. Bọc gối đá bằng bao rồi đặt vào vị trí cần chườm, tuân theo thời gian trong y lệnh và theo dõi phản ứng. Túi đá gel phải bọc khăn trước, mỗi lần 15 đến 20 phút. Sau khi dùng, rửa bằng nước sạch, khử khuẩn bằng cồn, rồi cho lại vào tủ lạnh. Cuối cùng ghi lại thời gian, vị trí, phản ứng và kết quả. Tiếp theo, mời các bạn đọc sổ học qua câu chuyện trước, sau đó xem video câu chuyện, cuối cùng làm bài kiểm tra để xem mình đã nắm vững hết chưa."
+  }
+ ]
+}

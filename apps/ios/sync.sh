@@ -4,7 +4,7 @@
 set -e
 cd "$(dirname "$0")"
 python3 -c "import sys; sys.path.insert(0, '../../tools'); import build_windows as b; b.make_site('$(pwd)/web')"
-rm -rf web/assets/film   # 影片太大，App 改從線上版串流
+rm -rf web/assets/film web/assets/voice/s/{en,id,vi,th,ja,ko}   # 影片、外語簡報配音太大，App 改從線上版串流
 V=$(python3 -c 'import re;print(re.search(r"APP_VERSION\s*=\s*\"([^\"]+)\"", open("../../pc/__init__.py", encoding="utf-8").read()).group(1))')
 # 版本號：1.2.3 → build 10203（每次都要比上一次大）
 B=$(python3 -c "a,b,c=(int(x) for x in '$V'.split('.'));print(a*10000+b*100+c)")

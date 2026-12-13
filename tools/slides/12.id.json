@@ -1,0 +1,41 @@
+{
+ "unit": "12",
+ "pages": [
+  {
+   "say": "Halo semuanya, selamat datang di Unit 12, menyuapi pasien. Bagi pasien yang mengalami gangguan menelan, makan bukan hanya untuk memenuhi nutrisi, tetapi juga pekerjaan perawatan yang membutuhkan teknik. Menyuapi terlalu cepat atau posisi yang salah bisa membuat pasien tersedak, bahkan menyebabkan pneumonia aspirasi. Dalam pelajaran ini kita mengikuti 14 standar audit, mulai dari menyebutkan tujuan, cuci tangan, identifikasi, pengecekan diet, sampai mengatur posisi duduk, memasang serbet, mengecek suhu makanan, memberi tahu isi makanan, irama menyuapi, mengamati tersedak, dan terakhir membersihkan mulut, mempertahankan posisi duduk, mengembalikan alat, dan mencatat. Kita akan mempelajarinya secara lengkap."
+  },
+  {
+   "say": "Supaya mudah diingat, 14 poin penilaian kita bagi menjadi empat babak. Babak pertama adalah pengecekan keselamatan, Butir 1 sampai Butir 4, termasuk tujuan, cuci tangan, identifikasi, dan pengecekan diet. Babak kedua adalah martabat dan kesiapan, Butir 5 sampai Butir 7, yaitu posisi duduk, serbet, dan suhu. Babak ketiga adalah menyuapi dan kewaspadaan, Butir 8 sampai Butir 10, yaitu memberi tahu isi makanan, langkah menyuapi, dan mengamati pasien. Babak keempat adalah penanganan akhir dan perlindungan, Butir 11 sampai Butir 14."
+  },
+  {
+   "say": "Babak pertama dimulai dari tujuan. Butir 1 audit, Anda harus bisa menyebutkan tujuan menyuapi, yaitu teknik membantu pasien dengan gangguan menelan untuk makan. Jadi menyuapi bukan sekadar memasukkan makanan ke mulut, tetapi teknik perawatan yang membutuhkan keahlian. Butir 2 adalah cuci tangan sebelum dan sesudah. Cuci tangan sebelum menyuapi supaya kuman tidak masuk ke mulut pasien, dan cuci tangan sesudahnya untuk melindungi diri sendiri dan pasien berikutnya."
+  },
+  {
+   "say": "Halaman ini berisi tiga tindakan pengecekan dan komunikasi. Butir 3 adalah identifikasi pasien, periksa gelang identitas dan panggil namanya. Butir 4 adalah pengecekan diet, cocokkan kartu makan dengan diet sesuai instruksi dokter, misalnya apakah makanan lunak atau cair, kalau ragu tanyakan dulu kepada tenaga medis. Butir 8 adalah panduan menyuapi. Sebelum menyuapi, beri tahu pasien makanan hari ini apa dan rasanya apa, supaya pasien siap dan nafsu makannya bertambah. Untuk pasien yang penglihatannya kurang baik, setiap suapan harus lebih dijelaskan."
+  },
+  {
+   "say": "Babak kedua adalah martabat dan kesiapan. Butir 5 adalah mengatur posisi duduk pasien, bantu pasien duduk dengan kepala sedikit menunduk ke depan. Posisi ini paling baik untuk menjaga saluran napas tetap terbuka dan otot menelan bisa bekerja paling baik. Kalau tidak bisa duduk, paling tidak naikkan kepala tempat tidur dan berikan topangan yang sesuai. Butir 6 adalah membantu memasang serbet atau handuk di dada pasien, supaya makanan tidak mengotori baju dan sprei, sekaligus menjaga harga diri pasien."
+  },
+  {
+   "say": "Butir 7 adalah mengecek suhu makanan, harus dijaga antara 37,8 sampai 40,5 derajat Celsius, mendekati suhu tubuh, yaitu suhu yang paling cocok untuk dimakan. Lebih tinggi dari ini mudah melukai selaput lendir mulut yang rapuh. Lebih rendah dari ini makanan terlalu dingin, bisa membuat perut tidak nyaman dan mengurangi nafsu makan. Sebelum menyuapi harus benar benar dicek, jangan hanya mengira ngira."
+  },
+  {
+   "say": "Babak ketiga adalah menyuapi. Aturan Butir 9 adalah meminta pasien mengunyah perlahan dan menelan pelan pelan, tunggu sampai satu suapan tertelan baru diberi suapan berikutnya. Bayangkan seperti satu siklus, berikan satu suapan secukupnya, biarkan pasien menutup mulut dan mengunyah perlahan, amati gerakan menelan saat tenggorokan naik, pastikan tidak ada sisa di mulut, baru berikan suapan berikutnya. Setiap suapan harus secukupnya, jangan pernah mendesak pasien. Menyuapi terus menerus adalah kesalahan yang paling sering mengurangi nilai."
+  },
+  {
+   "say": "Butir 10 adalah mengamati pasien dan mencegah pasien tersedak makanan. Saat menyuapi, lihat dengan mata dan dengar dengan telinga. Lihat apakah wajah pasien membiru, keluar air mata, atau tampak kesakitan. Dengar apakah ada batuk, berdeham, atau suara napas berbunyi grok grok. Perhatikan juga apakah pasien memegang leher, menolak membuka mulut, atau gelisah. Kalau ada kelainan, segera hentikan menyuapi dan beri tahu perawat."
+  },
+  {
+   "say": "Babak keempat adalah penanganan akhir dan perlindungan. Butir 11, setelah makan bantu pasien membersihkan mulut. Walaupun makanan sudah tertelan semua, sudut sudut mulut masih bisa menyimpan sisa makanan. Kalau tidak dibersihkan, setelah berbaring sisa makanan bisa terhirup ke saluran napas dan menyebabkan tersedak atau pneumonia aspirasi. Jadi membersihkan mulut adalah benteng terakhir untuk mencegah pneumonia."
+  },
+  {
+   "say": "Butir 12, setelah makan pasien harus tetap duduk, atau paling tidak kepala tempat tidur dinaikkan 30 derajat selama 20 sampai 30 menit, jangan langsung berbaring datar. Gravitasi membantu makanan tetap di lambung dan mencegah refluks asam lambung. Kepala tempat tidur kurang dari 30 derajat atau langsung berbaring setelah makan mudah menyebabkan makanan naik dan tersedak, ini poin pengurangan nilai yang sering terjadi."
+  },
+  {
+   "say": "Terakhir adalah penutup. Butir 13, merapikan dan mengembalikan alat, ambil alat makan untuk dicuci, jaga kamar tetap bersih dan rapi. Butir 14, pencatatan yang benar, harus mencakup tiga hal, yaitu jenis makanan, jumlah yang dimakan, dan reaksi pasien, misalnya apakah menelannya lancar, apakah tersedak, dan bagaimana nafsu makannya. Ketiganya harus ditulis, kurang satu akan dikurangi nilainya."
+  },
+  {
+   "say": "Mari kita rangkum poin pentingnya. Sebutkan dulu tujuan, cuci tangan, identifikasi, dan cek diet, lalu atur posisi duduk, pasang serbet, cek suhu 37,8 sampai 40,5 derajat Celsius. Sebelum menyuapi beri tahu isi makanannya. Saat menyuapi, minta pasien mengunyah dan menelan perlahan, satu suapan tertelan baru suapan berikutnya, dan selalu amati apakah tersedak. Setelah makan bersihkan mulut, pertahankan posisi duduk atau kepala tempat tidur 30 derajat selama 20 sampai 30 menit, terakhir kembalikan alat dan catat jenis, jumlah, dan reaksi. Selanjutnya silakan lihat buku cerita dan video cerita, lalu kerjakan kuis untuk memastikan Anda sudah menguasainya."
+  }
+ ]
+}

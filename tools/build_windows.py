@@ -47,7 +47,7 @@ def make_site(site):
     for item in SITE_ITEMS:
         src = os.path.join(HERE, item)
         if os.path.isdir(src):
-            shutil.copytree(src, os.path.join(site, item), ignore=shutil.ignore_patterns("manifest.json", "*.map"))
+            shutil.copytree(src, os.path.join(site, item), ignore=shutil.ignore_patterns("manifest.json", "manifest-*.json", "*.map"))
         elif os.path.isfile(src):
             shutil.copy2(src, site)
     return site

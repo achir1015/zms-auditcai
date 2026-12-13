@@ -26,3 +26,4 @@ tools/src/
 .claude/
 tools/models/
 godot3d/.godot/
+assets/voice/s/manifest*.json

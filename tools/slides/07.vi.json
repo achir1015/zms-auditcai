@@ -1,0 +1,53 @@
+{
+ "unit": "07",
+ "pages": [
+  {
+   "say": "Chào các bạn học viên, chào mừng các bạn đến với Bài 7, kỹ thuật di chuyển người bệnh giữa giường và xe lăn. Di chuyển ở đây là đưa người bệnh từ giường sang xe lăn một cách an toàn. Nhìn qua thì chỉ là đổi chỗ ngồi, nhưng thực ra đây là một trong những lúc chăm sóc có nguy cơ té ngã cao nhất. Trong bài này, chúng ta sẽ đi theo các mục đánh giá, từ giải thích mục đích, nhận diện người bệnh, rửa tay, xác nhận tình trạng người bệnh, đến đặt xe lăn nghiêng 45 độ, gấp chăn hình quạt, hỗ trợ ngồi dậy, cho người bệnh ngồi thích nghi ở mép giường 5 đến 10 phút, và cuối cùng là hạ bàn để chân, kiểm tra các ống dẫn, quan sát phản ứng của người bệnh. Học xong, mong các bạn biến từng bước thành thói quen trôi chảy, giữ an toàn cho người bệnh và bảo vệ lưng của chính mình."
+  },
+  {
+   "say": "Trang này giúp các bạn có cái nhìn tổng thể trước. Toàn bộ quy trình di chuyển có thể chia thành năm giai đoạn. Thứ nhất là chuẩn bị và đánh giá, trò chuyện với người bệnh, xác nhận danh tính và tình trạng cơ thể. Thứ hai là môi trường và dụng cụ hỗ trợ, cố định giường và xe lăn, đặt đúng góc. Thứ ba là chuẩn bị ngồi dậy trên giường, giúp người bệnh từ tư thế nằm từ từ ngồi lên mép giường. Thứ tư là thực hiện di chuyển, thật sự đưa người bệnh sang xe lăn. Thứ năm là hồi phục và quan sát an toàn. Nhớ kỹ năm giai đoạn này thì sẽ khó bỏ sót bước nào."
+  },
+  {
+   "say": "Giai đoạn một bắt đầu từ giao tiếp. Mục 1 là giải thích cho người bệnh mục đích của lần di chuyển này, ví dụ xuống giường ra ngoài vận động hoặc đi làm xét nghiệm. Giải thích rõ ràng giúp giảm lo lắng, người bệnh sẵn sàng hợp tác, nhân viên chăm sóc cũng đỡ tốn sức hơn. Mục 2 là nhận diện người bệnh, kiểm tra vòng tay định danh và mời người bệnh nói tên mình, để chắc chắn đang chăm sóc đúng người. Lỗi bị trừ điểm thường gặp là vừa vào phòng đã làm ngay mà không giải thích, hoặc chỉ gọi số giường mà không đối chiếu danh tính."
+  },
+  {
+   "say": "Tiếp theo là xác nhận tình trạng cơ thể và môi trường. Mục 3 là rửa tay trước và sau, rửa một lần trước khi chạm vào người bệnh và một lần nữa khi kết thúc, để ngăn lây nhiễm chéo. Mục 4 là hỏi điều dưỡng về tình trạng người bệnh trước, ví dụ huyết áp hôm nay, sức khỏe, có điều gì không phù hợp để xuống giường hay không. Mục 5 là hỏi người bệnh có muốn đi vệ sinh trước không, tránh việc đang di chuyển giữa chừng thì phải dừng vì mắc tiểu, đồng thời giữ gìn phẩm giá cho người bệnh. Ba mục này rất dễ bị bỏ qua khi vội, nên phải đặc biệt chú ý."
+  },
+  {
+   "say": "Giai đoạn hai là thiết lập môi trường và dụng cụ hỗ trợ. Mục 6 là kiểm tra chân giường và xe lăn có an toàn, có được cố định chắc chắn hay không. Bánh xe giường phải khóa, phanh xe lăn phải kéo, cả hai phải đứng yên như đóng đinh xuống sàn. Không khóa phanh là nguyên nhân phổ biến nhất gây té ngã khi di chuyển. Mục này là ranh giới an toàn không có ngoại lệ, khi đánh giá nhất định phải dùng tay kiểm tra, đừng chỉ nhìn bằng mắt."
+  },
+  {
+   "say": "Mục 7 là vị trí đặt xe lăn, đây là điểm then chốt của bài này. Đặt xe lăn ở cuối giường, lưng ghế thẳng hàng với cuối giường, mặt trước xe lăn hướng về phía tủ đầu giường, tạo góc 45 độ với giường, sau đó khóa bánh xe và nâng bàn để chân lên. Tại sao là 45 độ? Vì ở góc này, sau khi người bệnh đứng dậy từ mép giường, chỉ cần xoay một chút là ngồi được vào xe lăn, quãng xoay người ngắn nhất, người bệnh cũng nhìn thấy chỗ mình sắp ngồi. Nâng bàn để chân lên là để người bệnh không bị vấp khi đứng dậy và xoay người."
+  },
+  {
+   "say": "Mục 8 là gấp chăn hình quạt về phía cuối giường. Gấp hình quạt là gấp từng lớp từng lớp về cuối giường giống như chiếc quạt giấy. Như vậy chăn sẽ không rủ xuống sàn gây vấp ngã, mặt giường cũng giữ được phẳng, giúp người bệnh dễ trở mình và ngồi dậy. Lỗi thường gặp là đẩy chăn thành một đống, hoặc để góc chăn kéo lê trên sàn, những điều này đều bị trừ điểm."
+  },
+  {
+   "say": "Giai đoạn ba là chuẩn bị ngồi dậy trên giường. Mục 9 là hỗ trợ người bệnh xoay về phía mép giường sẽ ngồi dậy, chuyển sang nằm nghiêng, sau đó kéo thanh chắn giường lên để bảo vệ, rồi mới quay nâng đầu giường. Xin lưu ý, ở đây là nâng đầu giường để phần thân trên của người bệnh được nâng lên trước, tận dụng cơ chế của giường để giảm sức, chứ không phải nâng cả giường lên để nhấc người bệnh. Thứ tự là nằm nghiêng trước, rồi kéo thanh chắn, rồi nâng đầu giường. Sai thứ tự thì người bệnh dễ bị trượt ngã."
+  },
+  {
+   "say": "Mục 10 là hạ thanh chắn giường, hỗ trợ người bệnh ngồi dậy và đưa hai chân xuống giường. Bí quyết là dùng nguyên lý đòn bẩy. Nhân viên chăm sóc một tay đỡ vai và lưng người bệnh, một tay giúp đưa hai chân ra ngoài mép giường. Khi cẳng chân buông xuống, sức nặng của chân sẽ giúp kéo phần thân trên lên, người bệnh có thể thuận đà ngồi dậy. Trọng điểm là mượn lực chứ không kéo mạnh. Kéo mạnh không những làm người bệnh khó chịu mà còn dễ làm tổn thương lưng của nhân viên chăm sóc."
+  },
+  {
+   "say": "Mục 11 là cho người bệnh ngồi ở mép giường 5 đến 10 phút, đồng thời giúp mặc áo khoác và mang giày. Khi chuyển từ nằm sang ngồi, máu dồn xuống chân, não có thể tạm thời thiếu máu, gọi là hạ huyết áp tư thế, người bệnh có thể chóng mặt, thậm chí ngất xỉu. Vì vậy nhất định phải cho người bệnh ngồi vững một lúc cho huyết áp ổn định, trong lúc đó quan sát xem có chóng mặt, mặt tái nhợt hay không. Mặc áo khoác cho ấm, mang giày chống trượt, mới có thể đứng dậy an toàn. Vừa ngồi dậy đã di chuyển ngay là lỗi bị trừ điểm rất phổ biến."
+  },
+  {
+   "say": "Giai đoạn bốn là động tác cốt lõi của việc di chuyển, trước tiên chuẩn bị trước khi đứng dậy. Nhân viên chăm sóc đứng đối diện người bệnh, hai chân chặn vào bàn chân hoặc đầu gối người bệnh, tạo thành tấm chắn chống trượt. Hai tay nắm chắc đai di chuyển, hoặc ôm đỡ vùng eo và hông người bệnh. Tuyệt đối không được kéo vai và cánh tay người bệnh, để tránh trật khớp. Bản thân nhân viên chăm sóc phải giữ lưng thẳng, gập gối để hạ thấp trọng tâm, dùng sức của hai chân, chứ không cúi gập người dùng lưng để kéo."
+  },
+  {
+   "say": "Tiếp theo là chuyển trọng tâm và ngồi xuống. Trước tiên hướng dẫn người bệnh nghiêng người về phía trước, rồi cùng đứng dậy nhờ sức chân của nhân viên chăm sóc. Đứng vững rồi, hai người cùng xoay người bằng những bước nhỏ, lấy cơ thể nhân viên chăm sóc làm trục, cho đến khi bắp chân người bệnh chạm vào mép xe lăn. Sau đó hướng dẫn người bệnh đưa hai tay ra sau vịn tay vịn, từ từ ngồi xuống. Vì xe lăn đã được đặt 45 độ, góc xoay rất nhỏ nên quá trình sẽ vững vàng hơn."
+  },
+  {
+   "say": "Giai đoạn năm là hồi phục và quan sát an toàn. Mục 12, sau khi người bệnh ngồi ổn định, hạ bàn để chân của xe lăn xuống, đặt hai chân người bệnh ở vị trí thoải mái, đặt phẳng trên bàn để chân. Đỡ chân đúng cách giúp xương chậu và cột sống giữ tư thế ngồi ổn định, tránh chân lơ lửng kéo lê trên sàn bị trầy xước, hoặc bị cuốn vào bánh xe khi đẩy. Quên hạ bàn để chân mà đẩy đi luôn là lỗi trừ điểm thường gặp."
+  },
+  {
+   "say": "Mục 13 là kiểm tra các ống dẫn có thông suốt không. Nếu người bệnh có ống thông tiểu, dây truyền dịch hoặc ống thở oxy, phải xác nhận không bị kéo căng, đè gập, cũng không bị cuốn vào trục bánh xe lăn. Túi nước tiểu phải đặt thấp hơn bàng quang. Mục 14 là xử lý và cất dụng cụ về chỗ cũ. Hạ giường xuống thấp nhất, sắp xếp chăn ga gọn gàng, đặt chuông gọi ở nơi người bệnh với tay tới được, để môi trường trở lại an toàn, ngăn nắp."
+  },
+  {
+   "say": "Mục 15 là đánh giá thể trạng cuối cùng, quan sát người bệnh có dấu hiệu khó chịu, mệt mỏi, chóng mặt hay không. Xem nét mặt có đau đớn không, tư thế có bị nghiêng lệch không, hơi thở có trở nên hụt hơi, gấp gáp không, sắc mặt có tái nhợt, ánh mắt có lờ đờ, cơ thể có lắc lư không. Di chuyển là hoạt động rất tốn sức, hạ huyết áp tư thế cũng có thể xuất hiện muộn, nên sau khi ngồi lên xe lăn vẫn phải tiếp tục quan sát, có bất thường phải báo ngay cho điều dưỡng. Không làm bước này thì việc di chuyển chưa được xem là hoàn thành."
+  },
+  {
+   "say": "Cuối cùng, chúng ta cùng tóm tắt trọng điểm của bài này. Về giao tiếp và quan sát, phải giải thích mục đích, nhận diện đúng người bệnh, hỏi nhu cầu đi vệ sinh, cho người bệnh ngồi ở mép giường 5 đến 10 phút, sau khi di chuyển quan sát xem có khó chịu không. Về môi trường và dụng cụ, phải rửa tay, cố định giường và xe lăn, đặt xe lăn ở cuối giường tạo góc 45 độ với giường, gấp chăn hình quạt, kiểm tra ống dẫn, cất dụng cụ về chỗ cũ. Về cơ học cơ thể, phải tận dụng trọng lực và điểm tựa, lưng thẳng, gối gập, bảo vệ người bệnh và cũng bảo vệ chính mình. Tiếp theo, mời các bạn xem sách truyện học tập và video câu chuyện để nối các bước thành tình huống thực tế, cuối cùng làm bài kiểm tra để xem mình đã nắm vững hết chưa."
+  }
+ ]
+}

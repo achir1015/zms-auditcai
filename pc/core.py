@@ -292,7 +292,7 @@ class Base:
         self.db.exec("UPDATE pc_session SET ended_at=NOW(), result=%s WHERE id=%s AND uid=%s AND ended_at IS NULL",
                      (result if result in ("passed", "break") else "break", int(sid), self.uid))
 
-    STAGES = ("explain", "demo", "quiz", "book", "anime")
+    STAGES = ("explain", "demo", "quiz", "book", "anime", "slides")
 
     def draft_save(self, lid, stage="book", step=0, exercise_id=0, code="", chat=None):
         self.db.exec("REPLACE INTO pc_draft (uid, lesson, stage, step, exercise_id, code, chat) VALUES (%s,%s,%s,%s,%s,%s,%s)",

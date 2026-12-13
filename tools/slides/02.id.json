@@ -1,0 +1,53 @@
+{
+ "unit": "02",
+ "pages": [
+  {
+   "say": "Halo semuanya, selamat datang di kelas. Pelajaran hari ini adalah perawatan mulut. Membersihkan mulut kelihatannya mudah, tapi bagi pasien yang tidak bisa menyikat gigi sendiri, ini berhubungan dengan rasa nyaman dan nafsu makan, juga untuk mencegah infeksi. Di kelas ini kita akan mengikuti 15 butir audit, mulai dari tujuan, cuci tangan, menyiapkan alat, identifikasi pasien, posisi dan perlindungan, lalu pemeriksaan mulut, langkah membersihkan gigi, penanganan kondisi khusus, melembapkan bibir, perawatan gigi palsu, sampai membereskan alat dan pencatatan. Setelah selesai, kamu harus bisa melakukan perawatan mulut secara lengkap, dengan lembut dan sesuai standar."
+  },
+  {
+   "say": "Ini gambaran besarnya. Lima belas langkah dibagi menjadi tiga babak. Babak pertama adalah persiapan yang teliti, Butir 1 sampai 6, yaitu menyebutkan tujuan, cuci tangan, menyiapkan alat, identifikasi pasien, mengatur posisi, dan memasang handuk di bawah dagu. Babak kedua adalah keterampilan inti, Butir 7 sampai 13, yaitu meletakkan bengkok, memeriksa mulut, membersihkan gigi, area yang dibersihkan, kondisi khusus, melembapkan bibir, dan perawatan gigi palsu. Babak ketiga adalah penyelesaian, Butir 14 dan 15, yaitu membereskan alat dan pencatatan. Kalau diingat dengan tiga babak ini, langkahnya tidak mudah terlewat."
+  },
+  {
+   "say": "Butir 1. Tujuan perawatan mulut adalah menjaga kondisi mulut tetap baik, serta mencegah dan memperbaiki selaput lendir mulut yang kering dan pecah-pecah. Banyak pasien yang lama terbaring di tempat tidur atau tidak bisa makan lewat mulut, mulutnya mudah kering, bibirnya mudah pecah, bahkan bisa muncul sariawan. Perawatan mulut yang rutin membuat mulut tetap lembap dan bersih, juga mengurangi infeksi. Saat ujian, tujuan ini harus bisa disebutkan dengan lengkap."
+  },
+  {
+   "say": "Butir 2 dan Butir 4 adalah dua garis pertahanan sebelum menyentuh pasien. Pertama, cuci tangan sebelum dan sesudah. Cuci tangan sebelum tindakan untuk melindungi pasien, cuci tangan sesudah tindakan untuk melindungi diri sendiri dan lingkungan. Kedua, identifikasi pasien. Minta pasien menyebutkan nama lengkap dan tanggal lahir, cocokkan dengan gelang identitas, dan baru mulai setelah yakin pasiennya benar. Dua hal ini diuji di setiap keterampilan, sama sekali tidak boleh dilewatkan."
+  },
+  {
+   "say": "Butir 3. Siapkan alat dengan benar. Alat yang biasa dipakai adalah bengkok, kain kasa, cotton bud kecil, handuk atau celemek, gelas air, spatel lidah yang salah satu ujungnya dibungkus kain kasa, dan pelembap bibir seperti vaselin. Obat kumur, sikat spons, dan sedotan juga disiapkan sesuai kondisi pasien. Spatel lidah dan vaselin yang ditandai di layar adalah barang yang paling sering lupa dibawa ke kamar pasien oleh pemula. Sebelum berangkat, tolong periksa satu per satu."
+  },
+  {
+   "say": "Butir 5 dan Butir 6 adalah tentang posisi yang nyaman dan perlindungan. Butir 5, bantu pasien dalam posisi duduk atau setengah duduk, supaya pasien tidak mudah tersedak air kumur. Butir 6, pasang celemek plastik, handuk, atau tisu di bawah dagu dan di depan dada pasien, rapat dengan dagu, supaya air tidak membasahi baju dan seprai. Langsung membersihkan tanpa menaikkan bagian kepala tempat tidur adalah kesalahan yang mudah membuat pasien tersedak dan batuk."
+  },
+  {
+   "say": "Butir 7. Meletakkan bengkok. Letakkan sisi lengkung dalam bengkok, yaitu sisi yang cekung ke dalam, menempel di pipi pasien, supaya saat pasien meludah, airnya langsung masuk ke bengkok. Kalau terbalik, sisi yang cembung menghadap wajah, akan ada celah, air kumur mudah tumpah dan membasahi baju. Ini adalah hal yang sering membuat nilai dipotong saat audit."
+  },
+  {
+   "say": "Butir 8. Cara memeriksa mulut. Minta pasien membuka mulut. Pegang spatel lidah dengan satu tangan, basahi dulu ujung yang dibungkus kain kasa, lalu masukkan pelan-pelan dari samping mulut. Sibakkan pipi bagian dalam, pisahkan gigi atas dan bawah, lalu lihat apakah ada lecet, perdarahan, atau sisa makanan. Memasukkan spatel lidah tanpa dibasahi, atau langsung menusuk dari depan, akan membuat pasien tidak nyaman dan nilainya dipotong banyak. Kalau cahaya kurang, bisa dibantu dengan senter."
+  },
+  {
+   "say": "Butir 10. Kamu harus bisa menyebutkan area yang dibersihkan di dalam mulut. Ada empat, yaitu gigi, selaput lendir mulut, lidah, dan gigi palsu. Banyak orang mengira sudah selesai setelah membersihkan gigi saja, padahal sisa makanan dan bakteri juga menumpuk di selaput lendir dan lidah. Pasien yang memakai gigi palsu, gigi palsunya juga harus dibersihkan. Keempat area harus bisa disebutkan supaya jawabannya benar."
+  },
+  {
+   "say": "Butir 9. Langkah membersihkan gigi. Pertama, minta pasien berkumur untuk membuang sisa makanan di mulut, baru kemudian menyikat gigi. Saat menyikat, harus mencakup permukaan dalam dan luar gigi, permukaan kunyah, rahang atas dan bawah, gusi, pipi bagian dalam, dan lidah. Setiap bagian harus diperhatikan, jangan ada yang terlewat. Pedoman pelatihan juga mengingatkan, jangan lakukan tepat setelah pasien makan, supaya pasien tidak mual dan muntah."
+  },
+  {
+   "say": "Butir 11. Penanganan kondisi khusus. Yang pertama, kalau pasien tidak bisa berkumur, celupkan cotton bud atau sikat spons ke air matang, lalu bersihkan berulang kali. Yang kedua, kalau pasien tidak bisa meludahkan air kotor, bisa memakai sedotan, atau spuit yang disambung dengan selang lembut, untuk menyedot air kotor dari mulut sampai bersih. Memilih alat yang tepat sesuai kondisi pasien adalah penilaian profesional seorang caregiver."
+  },
+  {
+   "say": "Butir 12. Melembapkan bibir. Setelah selesai membersihkan, lap dulu sekitar mulut sampai bersih, lalu oleskan pelembap bibir, misalnya vaselin, dengan cotton bud kecil, supaya bibir tidak kering dan pecah. Pedoman pelatihan mengingatkan untuk menghindari gliserin, karena gliserin menyerap air dan justru membuat bibir lebih kering. Lupa melembapkan bibir lalu langsung selesai adalah kelalaian yang sering terjadi di butir ini."
+  },
+  {
+   "say": "Butir 13. Perawatan gigi palsu. Setelah dilepas, gigi palsu disikat sampai bersih, lalu direndam dalam air bersih untuk disimpan. Konsep yang sangat penting adalah gusi harus diistirahatkan minimal 6 jam setiap hari. Biasanya gigi palsu bisa dilepas dan direndam saat pasien tidur malam. Kalau gigi palsu terus dipakai, gusi mudah lecet karena tertekan. Disikat, direndam, dan gusi diistirahatkan 6 jam, tiga poin ini harus diingat baik-baik."
+  },
+  {
+   "say": "Butir 14. Bereskan dan kembalikan alat ke tempatnya. Setelah selesai, bantu pasien kembali ke posisi yang nyaman, angkat handuknya, cuci dan bereskan bengkok, spatel lidah, dan alat lainnya. Yang harus dibuang dibuang, yang perlu disinfeksi dikirim untuk disinfeksi, lalu kembalikan ke tempat semula. Perawatan baru benar-benar selesai kalau lingkungan sekitar tempat tidur sudah bersih dan rapi kembali. Terakhir, jangan lupa cuci tangan sekali lagi."
+  },
+  {
+   "say": "Butir 15. Pencatatan. Catatan harus berisi tiga hal, yaitu waktu pelaksanaan, jenis obat kumur yang dipakai, dan reaksi pasien, misalnya apakah ada lecet atau perdarahan di mulut, dan apakah pasien merasa nyaman dan mau bekerja sama. Tiga hal ini pasti diperiksa oleh penguji. Kalau kurang satu saja, tidak bisa mendapat nilai penuh."
+  },
+  {
+   "say": "Terakhir, mari kita simpulkan. Lima belas langkah perawatan mulut dimulai dari cuci tangan, identifikasi pasien, menyiapkan alat, mengatur posisi, dan memasang handuk. Lalu letakkan bengkok dengan benar, periksa dari samping dengan spatel lidah yang sudah dibasahi, berkumur dulu baru menyikat gigi, jangan lewatkan empat area yang dibersihkan, dan pilih alat yang tepat untuk kondisi khusus. Kemudian lembapkan bibir dan rawat gigi palsu. Terakhir bereskan alat, lalu catat waktu, obat kumur, dan reaksi pasien. Melakukan semuanya sesuai standar adalah perawatan paling hangat untuk pasien. Selanjutnya, silakan baca dulu buku cerita belajar dan tonton video ceritanya, lalu kerjakan kuisnya."
+  }
+ ]
+}

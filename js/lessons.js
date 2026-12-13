@@ -1,6 +1,6 @@
 /* 語音動態教學的內容（tools/make_voice.py 也會讀這個檔，產生每一句的真人語音 MP3：assets/voice/<主題>-<第幾句>.mp3）。
  * sel：聚光框指出的地方；do：講這一句之前先做的動作
- *   go:頁面[:參數]、stage:book|anime|quiz|audit（上課畫面切換）、sub:子分頁、click:選擇器 */
+ *   go:頁面[:參數]、stage:slides|book|anime|quiz|audit（上課畫面切換）、sub:子分頁、click:選擇器 */
 window.PC_LESSONS = [
   { id: 'start', title: '認識畫面', desc: '分頁、首頁、出場人物', steps: [
     { sel: '.brand', do: 'go:home', say: '歡迎使用資料助秘照顧服務員稽核動漫CAI！我是小柯，接下來用語音帶你認識這套系統。' },
@@ -15,15 +15,17 @@ window.PC_LESSONS = [
     { sel: 'input[type=search]', do: '', say: '可以打關鍵字搜尋，例如冰枕、翻身、鼻胃管，馬上找到要學的單元。' },
     { sel: '.ucard', do: '', say: '單元彼此獨立，可以依照工作需要挑著學。學過的會標示學習中，測驗通過會打勾。' },
   ] },
-  { id: 'learn', title: '怎麼上一個單元', desc: '故事學習本、故事影片、測驗', steps: [
+  { id: 'learn', title: '怎麼上一個單元', desc: '單元簡報、故事學習本、故事影片、測驗', steps: [
     { sel: '.unit-head', do: 'go:classroom:01', say: '進到單元，上面是故事名稱、稽核項目，還有這個故事的出場人物。' },
-    { sel: '.stage-tabs', do: 'stage:book', say: '學習分成三步：第一步故事學習本，第二步故事影片，第三步測驗，另外還有稽核表對照。' },
-    { sel: '.book-page', do: '', say: '故事學習本像小說一樣，一章一章讀。每一章最後有本章的稽核重點和題號。' },
+    { sel: '.stage-tabs', do: 'stage:slides', say: '學習分成四步：第一步單元簡報，第二步故事學習本，第三步故事影片，第四步測驗，另外還有稽核表對照。' },
+    { sel: '.slide-stage', do: '', say: '第一步單元簡報：按講師講解，講師會一頁一頁說明這堂課的重點和學習方向，講完自動翻到下一頁。' },
+    { sel: '.anime-bar', do: '', say: '講師語音可以切換成台灣華語、美語、印尼語、越南語、泰語、日語和韓語，下面的字幕也會跟著換。' },
+    { sel: '.book-page', do: 'stage:book', say: '第二步故事學習本像小說一樣，一章一章讀。每一章最後有本章的稽核重點和題號。' },
     { sel: '.book-key', do: '', say: '點開對照稽核表原文，就能看到這一章對應的正式稽核條文。' },
-    { sel: '.anime-stage', do: 'stage:anime', say: '第二步故事影片：用寫實畫面演出每個稽核步驟，重點位置會切到真實操作特寫，每一句都是真人配音，畫面左上角會標出稽核重點。' },
+    { sel: '.anime-stage', do: 'stage:anime', say: '第三步故事影片：用寫實畫面演出每個稽核步驟，重點位置會切到真實操作特寫，每一句都是真人配音，畫面左上角會標出稽核重點。' },
     { sel: '.anime-bar', do: '', say: '下面可以播放、暫停、跳到下一句或下一個分鏡、調整速度，也可以切換動漫風或寫實風，還能全螢幕。' },
     { sel: '.scene-list', do: '', say: '右邊是分鏡清單，想複習哪一段，點一下就從那裡開始演。' },
-    { sel: '.qcard', do: 'stage:quiz', say: '第三步測驗：有單選也有複選，題目和選項每次順序都不一樣。答對八成就通過。' },
+    { sel: '.qcard', do: 'stage:quiz', say: '第四步測驗：有單選也有複選，題目和選項每次順序都不一樣。答對八成就通過。' },
     { sel: '.audit-table', do: 'stage:audit', say: '稽核表對照列出這個單元的每一項稽核，旁邊的按鈕可以直接跳回故事章節或故事影片複習。' },
   ] },
   { id: 'studio', title: '人物與分鏡', desc: '分鏡腳本、角色扮演劇本、重畫背景', steps: [

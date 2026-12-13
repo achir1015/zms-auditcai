@@ -1,0 +1,44 @@
+{
+ "unit": "03",
+ "pages": [
+  {
+   "say": "Halo semuanya, selamat datang di kelas. Pelajaran kali ini adalah cara mengeramas rambut pasien di tempat tidur. Bagi pasien yang lama terbaring dan tidak bisa turun dari tempat tidur, rambut yang bersih bukan hanya soal kebersihan, tapi juga membuat pasien merasa nyaman dan kembali percaya diri. Keterampilan ini punya 17 butir audit, meliputi pengaturan tempat tidur, pemasangan alas tahan air, suhu air dan cara mencuci, serta perlindungan keselamatan. Di kelas ini kita akan membahas setiap poin penting dan jebakan yang sering terjadi, langkah demi langkah. Setelah selesai, kamu harus bisa mengeramas rambut pasien di tempat tidur dengan lengkap, tanpa membasahi seprai dan tanpa membuat pasien kedinginan."
+  },
+  {
+   "say": "Pertama, kita susun 17 butir ini menjadi lima tahap. Tahap pertama adalah persiapan dan menjaga martabat, Butir 1 sampai 4, yaitu cuci tangan, identifikasi pasien, menyiapkan alat, dan menutup tirai. Tahap kedua adalah pengaturan lingkungan dan posisi, Butir 5 sampai 9. Tahap ketiga adalah inti pencucian, Butir 10 sampai 12. Tahap keempat adalah pemulihan dan kenyamanan, Butir 13 sampai 16. Tahap kelima adalah pencatatan di Butir 17, ditambah cuci tangan sesudahnya. Kalau diingat mengikuti logika di lapangan, akan lebih mudah daripada menghafal mati."
+  },
+  {
+   "say": "Tahap pertama, membangun kepercayaan dan keamanan. Butir 1, cuci tangan sebelum tindakan sebagai garis pertahanan pengendalian infeksi. Butir 2, identifikasi pasien dengan benar, minta pasien menyebutkan nama lengkap dan tanggal lahir, lalu cocokkan dengan gelang identitas. Butir 4, tutup tirai untuk menjaga privasi pasien, supaya pasien merasa tenang. Setelah semua ini dilakukan, baru boleh mulai bekerja."
+  },
+  {
+   "say": "Butir 3, menyiapkan alat. Bisa diingat dalam tiga area. Area perlindungan berisi perlak, handuk besar, dan handuk kecil. Area pencucian berisi talang keramas, gayung atau teko bilas, sampo, dan air hangat. Area penyelesaian berisi pengering rambut, sisir, dan ember air kotor. Siapkan semuanya sekaligus dengan teratur, supaya tidak perlu meninggalkan pasien di tengah tindakan untuk mengambil barang. Lebih aman dan lebih lancar."
+  },
+  {
+   "say": "Butir 5, pengaturan tempat tidur, ada empat langkah. Pertama, atur tinggi tempat tidur supaya caregiver tidak perlu membungkuk saat bekerja, untuk melindungi pinggang. Kedua, kunci roda tempat tidur supaya tempat tidur tidak bergeser selama tindakan. Ketiga, datarkan bagian kepala tempat tidur supaya ada ruang kerja yang rata untuk kepala. Keempat, ambil bantalnya supaya talang keramas bisa dipasang. Lupa mengunci roda tempat tidur adalah hal yang sering membuat nilai dipotong, jadi pastikan selalu diperiksa."
+  },
+  {
+   "say": "Halaman ini adalah gambar pengaturan untuk keramas. Butir 6, pertama bentangkan perlak dan handuk besar di bawah kepala pasien, supaya baju dan seprai tidak basah. Butir 7, bantu pasien berbaring miring serong, geser kepala sedekat mungkin ke tepi tempat tidur, letakkan talang keramas di bawah kepala, dan sandarkan leher pada bagian cekung talang. Butir 8, lubang pembuangan talang keramas harus melewati tepi tempat tidur, dan di bawahnya diletakkan ember air kotor, supaya air mengalir turun karena gravitasi. Butir 9, lilitkan handuk di leher supaya lebih nyaman dan bisa menahan aliran air."
+  },
+  {
+   "say": "Tahap ketiga, inti pencucian. Butir 10, suhu air harus 41 sampai 43 derajat Celsius, dan kamu harus bertanya langsung kepada pasien apakah suhu airnya pas, jangan hanya mengandalkan rasa di tanganmu sendiri. Butir 11, basahi rambut dulu dengan air, ambil sampo secukupnya di telapak tangan, lalu gosok kulit kepala dan rambut dengan ujung jari kedua tangan. Sama sekali tidak boleh menggaruk dengan kuku, supaya kulit kepala tidak tergores. Sambil mencuci, perhatikan juga apakah ada kelainan pada kulit kepala."
+  },
+  {
+   "say": "Butir 12, ambil air dengan gayung atau teko bilas, lalu bilas rambut sampai bersih, hilangkan semua kotoran dan sampo. Saat membilas, arahkan aliran air ke lubang pembuangan supaya air tidak memercik ke mana-mana. Gerakan harus stabil supaya pasien tidak kaget. Hati-hati juga jangan sampai air masuk ke telinga dan mata. Bisa menutup lubang telinga dengan daun telinga untuk melindunginya. Kalau belum bersih, ulangi menggosok dan membilas sampai bersih."
+  },
+  {
+   "say": "Tahap keempat, dari basah dan dingin kembali menjadi kering dan nyaman. Butir 13, setelah talang keramas diangkat, bantu pasien berbaring datar, lalu keringkan rambut dengan handuk besar yang tadi dibentangkan di bawah kepala. Butir 14, kemudian keringkan rambut dengan pengering rambut dan sisir dengan rapi. Setelah keramas, rambut harus segera dikeringkan supaya pasien tidak masuk angin. Rambut yang rapi juga merupakan langkah penting untuk mengembalikan rasa percaya diri pasien."
+  },
+  {
+   "say": "Butir 15, angkat perlak, pasang kembali bantal, dan kembalikan tempat tidur ke keadaan biasa. Butir 16, bantu pasien berbaring dengan posisi yang nyaman, lalu naikkan pagar tempat tidur. Menaikkan pagar tempat tidur adalah garis pertahanan keselamatan yang terakhir. Sebelum pergi, pastikan sudah terpasang supaya pasien tidak jatuh. Banyak orang merasa lega setelah selesai keramas lalu lupa pagar tempat tidur. Ini adalah kesalahan yang sering membuat nilai berkurang."
+  },
+  {
+   "say": "Tahap kelima, pencatatan dan cuci tangan sesudahnya. Butir 17, catatan harus berisi dua hal utama. Pertama, waktu pelaksanaan. Kedua, reaksi pasien, misalnya apakah pasien merasa nyaman, ada keluhan, atau ada kelainan pada kulit kepala. Terakhir, cuci tangan sekali lagi, sesuai dengan cuci tangan sesudah tindakan di Butir 1, untuk memutus jalur penularan infeksi. Barulah seluruh perawatan dianggap selesai."
+  },
+  {
+   "say": "Halaman ini merangkum empat jebakan audit. Pertama, lupa mengunci roda tempat tidur, atau tidak menaikkan pagar tempat tidur sebelum pergi, ini terkait Butir 5 dan Butir 16. Kedua, mengecek suhu air hanya dengan tangan sendiri tanpa bertanya kepada pasien, ini terkait Butir 10. Ketiga, menggaruk kulit kepala dengan kuku sampai ada luka kecil, ini terkait Butir 11. Keempat, lubang pembuangan talang keramas tidak melewati tepi tempat tidur, sehingga air balik dan membasahi seprai, ini terkait Butir 8. Tolong perhatikan empat hal ini baik-baik."
+  },
+  {
+   "say": "Terakhir, mari kita simpulkan. Tujuh belas langkah keramas di tempat tidur dimulai dari cuci tangan, identifikasi pasien, menyiapkan alat, dan menutup tirai. Atur tinggi tempat tidur, kunci roda, datarkan bagian kepala tempat tidur, dan ambil bantal. Bentangkan alas tahan air, pasang talang keramas dan ember air kotor, lalu tanyakan suhu air. Gosok dengan ujung jari, bilas sampai bersih, lalu keringkan dengan handuk, keringkan dengan pengering rambut, dan sisir dengan rapi. Terakhir angkat perlak, pasang kembali bantal, naikkan pagar tempat tidur, dan buat catatan. Semua detail ini supaya pasien tetap bisa menjaga martabat dan kenyamanannya, bahkan saat sedang lemah. Selanjutnya, silakan baca dulu buku cerita belajar dan tonton video ceritanya, lalu kerjakan kuisnya."
+  }
+ ]
+}

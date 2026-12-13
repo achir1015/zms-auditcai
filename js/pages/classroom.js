@@ -1,4 +1,4 @@
-/* 上課：① 故事學習本（像小說一章一章讀）→ ② 故事影片（寫實演出、真實特寫、真人配音）→ ③ 測驗（單選＋複選，80 分通過）；另有「稽核表」對照。
+/* 上課：① 單元簡報（講師配音，七種語言）→ ② 故事學習本（像小說一章一章讀）→ ③ 故事影片（寫實演出、真實特寫、真人配音）→ ④ 測驗（單選＋複選，80 分通過）；另有「稽核表」對照。
  * 上課時間、讀到第幾章、看到第幾個分鏡、測驗結果都記在學習紀錄。 */
 (function (global) {
   'use strict';
@@ -6,7 +6,10 @@
   const C = global.Course;
   const S = global.Store;
   const FILM_REMOTE = 'https://achir1015.github.io/zms-auditcai/assets/film/';   // 手機 App 不內附影片，從線上版串流
-  const STAGES = [['book', '① 故事學習本'], ['anime', '② 故事影片'], ['quiz', '③ 測驗'], ['audit', '📋 稽核表對照'], ['ref', '🎞️ 參考影片特寫']];
+  const STAGES = [['slides', '① 單元簡報'], ['book', '② 故事學習本'], ['anime', '③ 故事影片'], ['quiz', '④ 測驗'], ['audit', '📋 稽核表對照'], ['ref', '🎞️ 參考影片特寫']];
+  // 簡報講師配音語言：中文、英文、日文用 IndexTTS 真人聲；印尼、越南、泰、韓文 IndexTTS 不支援，改用免費神經語音
+  const VOICE_REMOTE = 'https://achir1015.github.io/zms-auditcai/assets/voice/s/';
+  const SLIDE_LANGS = [['zh', '台灣華語'], ['en', 'English（美語）'], ['id', 'Bahasa Indonesia'], ['vi', 'Tiếng Việt'], ['th', 'ภาษาไทย'], ['ja', '日本語'], ['ko', '한국어']];
 
   const page = {
     async render(main, arg) {
@@ -19,6 +22,7 @@
       this.secs = 0;
       const dr = this.open.draft || {};
       this.chapter = dr.step && dr.stage === 'book' ? dr.step : 0;
+      this.slide = dr.step && dr.stage === 'slides' ? dr.step : 0;
       this.startTimer();
       const u = this.u;
       const prog = this.open.progress || {};
@@ -35,7 +39,7 @@
         .map(([k, t]) => h('button', { 'data-k': k, onclick: () => this.go(k) }, t)));
       this.box = h('div', { class: 'stage-box' });
       main.append(this.head, this.tabs, this.box);
-      await this.go(stage || (dr.stage && dr.stage !== 'explain' ? dr.stage : 'book'));
+      await this.go(stage || (dr.stage && dr.stage !== 'explain' ? dr.stage : 'slides'));
     },
 
     leave() {
@@ -53,8 +57,8 @@
         if (this.secs >= 30) this.flush();
       }, 1000);
     },
-    flush() { if (this.secs > 0 && this.sid) { S.tick(this.sid, this.L.id, this.secs, this.stage === 'book' || this.stage === 'anime' ? (this.stage === 'book' ? 'explain' : 'demo') : 'quiz'); this.secs = 0; } },
-    saveDraft() { S.saveDraft(this.L.id, { stage: this.stage, step: this.stage === 'book' ? this.chapter : (this.player ? this.player.scene : 0), exercise_id: 0, code: '', chat: [] }); },
+    flush() { if (this.secs > 0 && this.sid) { S.tick(this.sid, this.L.id, this.secs, this.stage === 'book' || this.stage === 'anime' || this.stage === 'slides' ? (this.stage === 'anime' ? 'demo' : 'explain') : 'quiz'); this.secs = 0; } },
+    saveDraft() { S.saveDraft(this.L.id, { stage: this.stage, step: this.stage === 'book' ? this.chapter : this.stage === 'slides' ? this.slide : (this.player ? this.player.scene : 0), exercise_id: 0, code: '', chat: [] }); },
 
     async go(k) {
       if (this.player) { this.player.destroy(); this.player = null; }
@@ -66,7 +70,94 @@
       if (k !== 'audit' && k !== 'ref') this.saveDraft();
     },
 
-    // ================================================================ ① 故事學習本
+    // ================================================================ ① 單元簡報（講師配音）
+    // assets/slides/<單元>/<頁>.webp＋assets/slides/<單元>.json（每頁講稿，七種語言）；
+    // 配音 assets/voice/s/<語言>/<單元>-<頁>.mp3（tools/make_slides_voice.py 產生）
+    async slides() {
+      const u = this.u;
+      if (this.u._slides === undefined) this.u._slides = await fetch('assets/slides/' + u.id + '.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+      const data = this.u._slides;
+      if (!data || !data.pages || !data.pages.length) { this.box.append(h('p', {}, '這個單元的簡報還沒有準備好。')); return; }
+      const pages = data.pages;
+      const n = pages.length;
+      const pp = (k) => String(k + 1).padStart(2, '0');
+      let lang = global.localStorage.getItem('ac.slang') || 'zh';
+      if (!SLIDE_LANGS.some(([k]) => k === lang)) lang = 'zh';
+      let i = Math.max(0, Math.min(n - 1, this.slide || 0));
+      let auto = false;
+      const audio = new Audio();
+      const img = h('img', { class: 'slide-img', alt: '' });
+      const stage = h('div', { class: 'slide-stage', onclick: () => toggle() }, img);
+      const sub = h('div', { class: 'slide-sub' });
+      const no = h('span', { class: 'slide-no' });
+      const btnPlay = h('button', { class: 'primary', onclick: () => toggle() }, '▶ 講師講解');
+      const langSel = h('select', { title: '講師語音語言 / Narration language', onchange: () => { lang = langSel.value; global.localStorage.setItem('ac.slang', lang); show(i, auto); } },
+        SLIDE_LANGS.map(([k, t]) => h('option', { value: k, selected: k === lang }, '🌐 ' + t)));
+      const rate = h('select', { title: '語速', onchange: () => { audio.playbackRate = Number(rate.value); } },
+        [['0.8', '0.8 倍'], ['1', '正常語速'], ['1.25', '1.25 倍'], ['1.5', '1.5 倍']].map(([v, t]) => h('option', { value: v, selected: v === '1' }, t)));
+      const thumbs = h('div', { class: 'slide-thumbs' }, pages.map((p, k) => h('button', { 'data-i': k, title: '第 ' + (k + 1) + ' 頁', onclick: () => show(k, auto) },
+        h('img', { src: 'assets/slides/' + u.id + '/' + pp(k) + '.webp', loading: 'lazy', alt: '' }), h('span', {}, k + 1))));
+      const bar = h('div', { class: 'anime-bar' },
+        h('button', { title: '上一頁', onclick: () => show(i - 1, auto) }, '◀ 上一頁'), btnPlay,
+        h('button', { title: '下一頁', onclick: () => show(i + 1, auto) }, '下一頁 ▶'), no, langSel, rate,
+        h('button', { title: '全螢幕', onclick: () => this.fullscreen(stage) }, '⛶ 全螢幕'),
+        h('span', { class: 'grow' }),
+        h('button', { onclick: () => this.go('book') }, '看完了，讀故事學習本 ▶'));
+      this.box.append(h('div', { class: 'slide-wrap' }, stage, bar, sub, thumbs));
+      const seen = new Set();
+      const setBtn = () => { btnPlay.textContent = auto && !audio.paused ? '⏸ 暫停講解' : '▶ 講師講解'; };
+      const show = (k, play) => {
+        if (k < 0 || k >= n) return;
+        i = k; this.slide = k;
+        img.src = 'assets/slides/' + u.id + '/' + pp(k) + '.webp';
+        no.textContent = '第 ' + (k + 1) + '／' + n + ' 頁';
+        sub.textContent = pages[k][lang] || pages[k].zh || '';
+        sub.lang = lang === 'zh' ? 'zh-Hant-TW' : lang;
+        global.UI.$$('button', thumbs).forEach((b) => b.classList.toggle('on', Number(b.dataset.i) === k));
+        const tb = thumbs.children[k]; if (tb) thumbs.scrollLeft = Math.max(0, tb.offsetLeft - thumbs.clientWidth / 2 + tb.clientWidth / 2);
+        if (!seen.has(k)) { seen.add(k); S.event(this.sid, this.L.id, 'explain', '看簡報第 ' + (k + 1) + ' 頁'); }
+        this.saveDraft();
+        audio.pause();
+        auto = !!play;
+        if (auto) {
+          // 手機 App 只內附台灣華語配音，其他語言從線上版串流
+          const file = lang + '/' + u.id + '-' + pp(k) + '.mp3';
+          const fail = () => { if (i === k) { auto = false; setBtn(); global.UI.toast('這一頁的配音還沒有產生（或沒有網路）', 'err'); } };
+          audio.src = 'assets/voice/s/' + file;
+          audio.playbackRate = Number(rate.value);
+          audio.play().catch(() => {
+            if (i !== k || !auto) return;
+            audio.src = VOICE_REMOTE + file;
+            audio.playbackRate = Number(rate.value);
+            audio.play().catch(fail);
+          });
+        }
+        setBtn();
+      };
+      const toggle = () => {
+        if (auto && !audio.paused) { audio.pause(); return; }
+        if (auto && audio.currentTime > 0 && !audio.ended) { audio.play().catch(() => 0); return; }
+        show(i, true);
+      };
+      audio.addEventListener('play', setBtn);
+      audio.addEventListener('pause', setBtn);
+      audio.addEventListener('ended', () => {
+        if (!auto) return;
+        if (i < n - 1) setTimeout(() => { if (auto && this.stage === 'slides') show(i + 1, true); }, 700);
+        else { auto = false; setBtn(); S.event(this.sid, this.L.id, 'explain', '聽完整份單元簡報'); global.UI.toast('簡報講解完了！接下來讀「② 故事學習本」', 'ok'); }
+      });
+      this.onKey = (e) => {
+        if (e.target && /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+        if (e.key === 'ArrowRight' || e.key === 'PageDown') { show(i + 1, auto); e.preventDefault(); }
+        else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { show(i - 1, auto); e.preventDefault(); }
+        else if (e.key === ' ') { toggle(); e.preventDefault(); }
+      };
+      document.addEventListener('keydown', this.onKey);
+      this.player = { get scene() { return i; }, pause() { audio.pause(); }, destroy() { auto = false; audio.pause(); audio.removeAttribute('src'); } };
+      show(i, false);
+    },
+
+    // ================================================================ ② 故事學習本
     book() {
       const u = this.u;
       const n = u.book.length;
@@ -93,7 +184,7 @@
       pageEl.scrollIntoView({ block: 'nearest' });
     },
 
-    // ================================================================ ② 故事影片
+    // ================================================================ ③ 故事影片
     // AI 寫實故事影片（tools/ai_film.py 做的 assets/film/<單元>.mp4，旁邊的 .json 記每個分鏡的開始秒數）
     async filmInfo() {
       if (this.u._film === undefined) {
@@ -135,7 +226,7 @@
         if (!seen.has(k)) { seen.add(k); S.event(this.sid, this.L.id, 'demo', '看故事影片分鏡 ' + (k + 1) + '：' + (s ? s.title : '')); }
         this.saveDraft();
       });
-      video.addEventListener('ended', () => { S.event(this.sid, this.L.id, 'demo', '看完整部故事影片'); global.UI.toast('影片看完了！接下來可以到「③ 測驗」', 'ok'); });
+      video.addEventListener('ended', () => { S.event(this.sid, this.L.id, 'demo', '看完整部故事影片'); global.UI.toast('影片看完了！接下來可以到「④ 測驗」', 'ok'); });
       this.player = {
         get scene() { return Math.max(0, cur); }, ready: Promise.resolve(),
         play() { video.play().catch(() => 0); }, pause() { video.pause(); }, toggle() { if (video.paused) video.play(); else video.pause(); },
@@ -195,7 +286,7 @@
           if (!seen.has(k)) { seen.add(k); S.event(this.sid, this.L.id, 'demo', '看分鏡 ' + (k + 1) + '：' + s.title); }
           this.saveDraft();
         },
-        onEnd: () => { S.event(this.sid, this.L.id, 'demo', '看完整部故事影片'); global.UI.toast('影片看完了！接下來可以到「③ 測驗」', 'ok'); },
+        onEnd: () => { S.event(this.sid, this.L.id, 'demo', '看完整部故事影片'); global.UI.toast('影片看完了！接下來可以到「④ 測驗」', 'ok'); },
       });
       this.onKey = (e) => {
         if (e.target.closest('input,select,textarea')) return;
@@ -230,7 +321,7 @@
       } catch (e) { close(); global.UI.toast(e.message, 'err'); }
     },
 
-    // ================================================================ ③ 測驗
+    // ================================================================ ④ 測驗
     quiz() {
       const u = this.u;
       const qs = C.makeQuiz(u);
@@ -247,7 +338,7 @@
       const result = h('div', { class: 'quiz-result' });
       const submit = h('button', { class: 'primary big', onclick: () => grade() }, '交卷');
       this.box.append(h('section', { class: 'card' },
-        h('h2', {}, '③ 測驗：' + u.title),
+        h('h2', {}, '④ 測驗：' + u.title),
         h('p', { class: 'hint' }, '共 ' + qs.length + ' 題（單選、複選都有，複選要全部選對才算對），答對 ' + need + ' 題以上（' + Math.round(C.passRate * 100) + ' 分）就通過。題目和選項每次順序都不一樣。'),
         cards, h('div', { class: 'acts' }, submit), result));
       const grade = async () => {

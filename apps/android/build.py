@@ -93,7 +93,7 @@ def main():
     import build_windows
     build_windows.make_site(WWW)
     assets = os.path.join(BUILD, "assets")
-    shutil.copytree(WWW, os.path.join(assets, "web"), ignore=shutil.ignore_patterns("*.md", "film"))   # 影片太大，App 改從線上版串流
+    shutil.copytree(WWW, os.path.join(assets, "web"), ignore=shutil.ignore_patterns("*.md", "film", "en", "id", "vi", "th", "ja", "ko"))   # 影片、外語簡報配音太大，App 改從線上版串流
     gen_pkg = os.path.join(BUILD, "gen", *PKG.split("."))
     os.makedirs(gen_pkg, exist_ok=True)
     open(os.path.join(gen_pkg, "BuildFlags.java"), "w", encoding="utf-8").write(

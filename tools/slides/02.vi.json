@@ -1,0 +1,53 @@
+{
+ "unit": "02",
+ "pages": [
+  {
+   "say": "Chào các bạn học viên. Bài học hôm nay là kỹ thuật chăm sóc răng miệng. Vệ sinh răng miệng trông có vẻ đơn giản, nhưng với người bệnh không tự đánh răng được, nó liên quan đến sự thoải mái, cảm giác ăn ngon, và cả việc phòng ngừa nhiễm khuẩn. Bài học này sẽ đi theo 15 mục đánh giá, từ mục đích, rửa tay, chuẩn bị dụng cụ, nhận dạng người bệnh, tư thế và bảo vệ, đến kiểm tra khoang miệng, các bước làm sạch răng, xử lý tình huống đặc biệt, làm ẩm môi, chăm sóc răng giả, cuối cùng là dọn dẹp dụng cụ và ghi chép. Học xong, bạn phải thực hiện được trọn bộ chăm sóc răng miệng một cách nhẹ nhàng và đúng chuẩn."
+  },
+  {
+   "say": "Đây là bức tranh tổng thể, 15 bước chia thành ba màn. Màn thứ nhất là chuẩn bị chu đáo, từ Mục 1 đến Mục 6, gồm nói được mục đích, rửa tay, chuẩn bị dụng cụ, nhận dạng người bệnh, đặt tư thế và trải khăn dưới cằm. Màn thứ hai là kỹ thuật cốt lõi, từ Mục 7 đến Mục 13, gồm đặt khay hạt đậu, kiểm tra khoang miệng, làm sạch răng, phạm vi làm sạch, tình huống đặc biệt, làm ẩm môi và chăm sóc răng giả. Màn thứ ba là kết thúc, Mục 14 và Mục 15, dọn dẹp dụng cụ và ghi chép. Nhớ theo ba màn này thì sẽ không dễ bỏ sót bước nào."
+  },
+  {
+   "say": "Mục 1. Mục đích của chăm sóc răng miệng là giữ cho khoang miệng ở tình trạng tốt, phòng ngừa và cải thiện tình trạng niêm mạc miệng bị khô, nứt nẻ. Nhiều người bệnh nằm lâu trên giường hoặc không ăn được bằng miệng, miệng rất dễ khô, môi dễ nứt, thậm chí bị loét. Chăm sóc răng miệng đều đặn giúp khoang miệng luôn ẩm và sạch, đồng thời giảm nhiễm khuẩn. Khi thi phải nói đầy đủ mục đích này."
+  },
+  {
+   "say": "Mục 2 và Mục 4 là hai lớp phòng vệ trước khi tiếp xúc với người bệnh. Thứ nhất là rửa tay trước và sau. Rửa tay trước khi thao tác để bảo vệ người bệnh, rửa tay sau khi thao tác để bảo vệ bản thân và môi trường. Thứ hai là nhận dạng người bệnh, mời người bệnh nói họ tên và ngày tháng năm sinh, đối chiếu với vòng tay nhận dạng, xác nhận đúng người rồi mới bắt đầu. Hai việc này kỹ thuật nào cũng kiểm tra, tuyệt đối không được bỏ qua."
+  },
+  {
+   "say": "Mục 3. Chuẩn bị dụng cụ đúng cách. Dụng cụ thường dùng gồm khay hạt đậu, gạc, tăm bông nhỏ, khăn hoặc yếm, cốc nước, cây đè lưỡi có một đầu quấn gạc, và kem dưỡng môi như vaseline. Nước súc miệng, que bọt biển và ống hút cũng cần chuẩn bị tùy theo tình trạng người bệnh. Cây đè lưỡi và vaseline được đánh dấu trên màn hình là hai thứ người mới hay quên mang vào phòng bệnh nhất. Trước khi đi, hãy kiểm tra từng món một."
+  },
+  {
+   "say": "Mục 5 và Mục 6 là tạo tư thế thoải mái và bảo vệ. Mục 5, giúp người bệnh ngồi hoặc nửa ngồi nửa nằm, như vậy sẽ ít bị sặc nước súc miệng hơn. Mục 6, trải yếm nhựa, khăn hoặc khăn giấy dưới cằm và trước ngực người bệnh, sát vào cằm, để nước không làm ướt quần áo và ga giường. Chưa nâng đầu giường mà đã làm vệ sinh ngay là lỗi dễ khiến người bệnh bị sặc ho."
+  },
+  {
+   "say": "Mục 7. Đặt khay hạt đậu. Đặt phía lõm vào trong của khay, tức là phía cong vào, áp sát má người bệnh, để khi người bệnh nhổ nước thì chảy thẳng vào khay. Nếu đặt ngược, để phía cong ra ngoài áp vào mặt, sẽ có khe hở, nước súc miệng dễ chảy ra làm ướt quần áo. Đây là lỗi bị trừ điểm thường gặp trong kỳ đánh giá."
+  },
+  {
+   "say": "Mục 8. Cách kiểm tra khoang miệng. Mời người bệnh há miệng, một tay cầm cây đè lưỡi, làm ướt đầu có quấn gạc trước, rồi nhẹ nhàng đưa vào từ phía bên của miệng, vén má trong ra, tách hàm răng trên và dưới, quan sát xem khoang miệng có trầy xước, chảy máu hay thức ăn còn sót không. Đưa cây đè lưỡi vào khi chưa làm ướt, hoặc chọc thẳng từ phía trước vào, đều làm người bệnh khó chịu và bị trừ điểm nặng. Khi thiếu ánh sáng, có thể dùng đèn pin hỗ trợ."
+  },
+  {
+   "say": "Mục 10. Phải nói được phạm vi làm sạch khoang miệng, gồm bốn phần, răng, niêm mạc miệng, lưỡi và răng giả. Nhiều người chỉ làm sạch răng rồi tưởng là xong, thật ra trên niêm mạc và lưỡi cũng tích tụ cặn bẩn và vi khuẩn, người bệnh có đeo răng giả thì càng phải làm sạch cả răng giả. Phải nói được đủ bốn phạm vi mới tính là đúng."
+  },
+  {
+   "say": "Mục 9. Các bước làm sạch răng. Trước tiên cho người bệnh súc miệng để rửa trôi cặn bẩn trong miệng, sau đó mới chải răng. Khi chải phải bao gồm mặt trong và mặt ngoài của răng, mặt nhai, hàm trên và hàm dưới, nướu, má trong và lưỡi, chỗ nào cũng phải được chăm sóc, không để sót góc nào. Hướng dẫn đào tạo cũng nhắc, không làm ngay sau khi người bệnh vừa ăn xong, để tránh người bệnh buồn nôn và nôn."
+  },
+  {
+   "say": "Mục 11. Xử lý tình huống đặc biệt. Trường hợp thứ nhất là người bệnh không súc miệng được, khi đó dùng tăm bông hoặc que bọt biển nhúng nước chín, lau sạch nhiều lần lặp đi lặp lại. Trường hợp thứ hai là người bệnh không nhổ nước bẩn ra được, có thể dùng ống hút, hoặc ống tiêm nối với ống mềm, hút nước bẩn trong miệng ra cho đến khi sạch. Chọn đúng dụng cụ theo tình trạng người bệnh chính là sự phán đoán chuyên môn của người chăm sóc."
+  },
+  {
+   "say": "Mục 12. Làm ẩm môi. Sau khi làm sạch xong, lau sạch vùng quanh miệng trước, rồi dùng tăm bông nhỏ chấm kem dưỡng môi, ví dụ vaseline, thoa lên môi để bảo vệ môi không bị khô nứt. Hướng dẫn đào tạo nhắc nên tránh dùng glycerin, vì glycerin hút nước, ngược lại làm môi khô hơn. Quên làm ẩm môi mà đã kết thúc là lỗi bỏ sót thường gặp ở mục này."
+  },
+  {
+   "say": "Mục 13. Chăm sóc răng giả. Răng giả sau khi tháo ra phải chải rửa sạch, rồi ngâm trong nước sạch để bảo quản. Một khái niệm rất quan trọng là mỗi ngày phải để nướu được nghỉ ít nhất 6 tiếng, thường có thể tháo ra ngâm vào lúc ngủ buổi tối. Nếu đeo răng giả suốt, nướu dễ bị đè ép và trầy loét. Chải rửa, ngâm nước, cho nướu nghỉ 6 tiếng, ba điểm chính này phải nhớ rõ."
+  },
+  {
+   "say": "Mục 14. Dọn dẹp dụng cụ và để lại đúng chỗ. Sau khi thao tác xong, giúp người bệnh trở về tư thế thoải mái, lấy khăn ra, rửa và dọn khay hạt đậu, cây đè lưỡi và các dụng cụ khác. Cái nào cần bỏ thì bỏ, cái nào cần khử khuẩn thì mang đi khử khuẩn, rồi để lại vị trí cũ. Khu vực quanh giường gọn gàng sạch sẽ trở lại thì việc chăm sóc mới thật sự hoàn thành, và cuối cùng đừng quên rửa tay thêm một lần nữa."
+  },
+  {
+   "say": "Mục 15. Ghi chép. Ghi chép phải gồm ba yếu tố, thời gian thực hiện, loại nước súc miệng đã dùng, và phản ứng của người bệnh, ví dụ khoang miệng có trầy xước, chảy máu không, người bệnh có thoải mái và hợp tác không. Ba điều này giám khảo chắc chắn sẽ xem, thiếu một điều là không thể đạt điểm tối đa."
+  },
+  {
+   "say": "Cuối cùng, chúng ta cùng tổng kết. Mười lăm bước chăm sóc răng miệng bắt đầu từ rửa tay, nhận dạng người bệnh, chuẩn bị dụng cụ, đặt tư thế và trải khăn. Tiếp theo đặt khay hạt đậu đúng cách, dùng cây đè lưỡi đã làm ướt để kiểm tra từ phía bên, súc miệng trước rồi mới chải răng, không bỏ sót bốn phạm vi làm sạch, chọn đúng dụng cụ cho tình huống đặc biệt. Sau đó làm ẩm môi, chăm sóc răng giả, cuối cùng dọn dẹp dụng cụ, ghi lại thời gian, nước súc miệng và phản ứng của người bệnh. Làm đúng chuẩn chính là sự chăm sóc ấm áp nhất dành cho người bệnh. Tiếp theo, mời các bạn đọc sổ học qua câu chuyện và xem video câu chuyện trước, rồi làm bài kiểm tra."
+  }
+ ]
+}

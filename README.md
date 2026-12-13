@@ -20,6 +20,7 @@ https://achir1015.github.io/zms-auditcai/
 
 ## 內容
 
+- 每單元先看「單元簡報」：講師真人配音逐頁說明課程重點與學習方向（依稽核表與《照顧服務員訓練指引》撰寫），可切換台灣華語、美語、印尼語、越南語、泰語、日語、韓語，附字幕
 - 17 個單元寫實故事影片（共約 59 分鐘），劇本以原稿「照服技術稽核」為準
 - 每個稽核重點都有教學圖（擺位、方向、距離、角度）
 - 角色固定、全程真人語音（IndexTTS）
@@ -34,5 +35,6 @@ https://achir1015.github.io/zms-auditcai/
 - 電腦版：pywebview＋純 JavaScript＋MariaDB（埠 3858）
 - 影片製作：tools/ai_film.py（Qwen-Image-Edit 關鍵畫面＋Wan2.2 動態＋FFmpeg 合成）
 - 教學圖：tools/diagrams/uNN.py
+- 單元簡報配音：tools/make_slides_voice.py（講稿 tools/slides/NN.json 與各語言翻譯；華語、美語、日語用 IndexTTS，印尼、越南、泰、韓語用微軟神經語音）
 
 開發：吳玉柱 先生 與 Claude AI Opus 5.5

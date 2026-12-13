@@ -583,7 +583,7 @@
       ctx.textAlign = 'center'; ctx.fillStyle = '#f3d9a6'; ctx.font = 'bold 34px ' + FONT;
       ctx.fillText('— 完 —', W / 2, 250);
       ctx.fillStyle = '#fff'; ctx.font = 'bold 52px ' + FONT; ctx.fillText(unit.story_title, W / 2, 330);
-      ctx.font = '26px ' + FONT; ctx.fillText('接下來到「③ 測驗」檢查自己學會了沒有', W / 2, 400);
+      ctx.font = '26px ' + FONT; ctx.fillText('接下來到「④ 測驗」檢查自己學會了沒有', W / 2, 400);
       ctx.restore();
     }
 
