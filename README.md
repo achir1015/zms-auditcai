@@ -1,4 +1,4 @@
-# 資料助秘照顧服務員稽核動漫CAI
+# 資料助秘照顧服務員稽核動漫CAI https://achir1015.github.io/zms-auditcai/
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/fb48cf97-1951-4d14-84fb-682494a1f4fc" />
 
 <img width="2720" height="1530" alt="image" src="https://github.com/user-attachments/assets/516e3d84-3b9f-47b1-b5b4-21288d1137fc" />
